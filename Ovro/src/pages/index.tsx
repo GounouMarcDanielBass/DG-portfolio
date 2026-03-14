@@ -5,7 +5,7 @@ import Loader from "@/components/Loader";
 const Page = () => {
 
     useEffect(() => {
-        navigate("/preview/")
+        navigate("/demo-5/")
     }, [])
 
     return <Loader/>

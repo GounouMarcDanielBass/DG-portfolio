@@ -18,9 +18,9 @@ const SidebarPage = () => {
         <img className="w-100" src={Hero} alt="image" />
       </div>
       <div className="space18" />
-      <h3>Alex Carry</h3>
+      <h3>Gounou Marc Daniel</h3>
       <div className="space16" />
-      <p>Hi, I’m Alex, a dedicated UI/UX Designer with 10 years of experience creating meaningful digital experiences.</p>
+      <p>Hi, I’m Marc Daniel, a passionate Software Engineer and Full Stack Developer with 4 years of experience building robust and scalable applications.</p>
       <div className="space32" />
       <ul>
         <li>

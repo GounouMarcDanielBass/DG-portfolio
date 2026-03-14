@@ -6,14 +6,18 @@ import Logo2 from '@/assets/img/logo/logo2.png'
 import { useState } from 'react'
 import { Col, Container, Form, Offcanvas, Row } from 'react-bootstrap'
 import { FaFacebook, FaInstagram, FaLinkedinIn, FaPinterestP, FaYoutube } from 'react-icons/fa6'
-import ThemeToggle from './ThemeToggle'
-import {Link} from "gatsby"
+import {Link, navigate} from "gatsby"
+
+import { useAuth } from '../lib/AuthContext'
+
 
 const TopNav = () => {
   const [show, setShow] = useState(false)
+  const { user, loading, isAdmin, signOut } = useAuth()
 
   const handleClose = () => setShow(false)
   const handleShow = () => setShow(true)
+
   return (
     <>
       <header>
@@ -27,18 +31,50 @@ const TopNav = () => {
                       <img src={Logo} alt="" />
                     </Link>
                   </div>
-                  <div className="btn-area d-lg-flex">
-                    <ThemeToggle />
-                    <Link to="/" className="vl-btn1">
+                  <div className="btn-area d-lg-flex align-items-center">
+                    
+
+                    
+                    {!loading && (
+                      user ? (
+                        <div className="auth-user-initials ms-3 me-3" 
+                             onClick={() => isAdmin ? navigate('/admin/dashboard') : navigate('/profile')}
+                             style={{
+                               width: '40px',
+                               height: '40px',
+                               borderRadius: '50%',
+                               background: 'var(--ztc-primary-primary-1)',
+                               color: '#fff',
+                               display: 'flex',
+                               alignItems: 'center',
+                               justifyContent: 'center',
+                               cursor: 'pointer',
+                               fontWeight: 'bold',
+                               fontSize: '14px',
+                               border: '2px solid rgba(255,255,255,0.1)',
+                               textTransform: 'uppercase'
+                             }}>
+                          {user.email?.substring(0, 2) || '??'}
+                        </div>
+                      ) : (
+                        <Link to="/login" className="vl-btn1 ms-3 me-3" style={{ padding: '8px 20px' }}>
+                          LOGIN
+                        </Link>
+                      )
+                    )}
+
+                    <a href="#list-item-8" className="vl-btn1">
                       HIRE ME&nbsp;
                       <span>
                         <img src={Mail1} alt="" />
                       </span>
-                    </Link>
+                    </a>
+
                     <button onClick={handleShow} className="hamburger_menu" data-bs-toggle="offcanvas" role="button" aria-controls="offcanvasMenu">
                       <img src={Bars} alt="" />
                     </button>
                   </div>
+
                 </div>
               </Col>
             </Row>

@@ -61,8 +61,8 @@ const Testimonial = () => {
                   </div>
                   <div className="space20" />
                   <p>
-                    "Working with Alex was a game-changer for our brand. Their attention to detail and focus on creating a seamless user experience
-                    truly transformed our website. We’ve seen an incredible boost in user engagement and satisfaction."
+                    "Working with Marc Daniel was a game-changer for our mobile app. His expertise in Flutter helped us launch a high-performance cross-platform app in record time. 
+                    The attention to detail and clean architecture truly set him apart."
                   </p>
                   <div className="space24" />
                   <div className="mans-area">
@@ -105,8 +105,8 @@ const Testimonial = () => {
                   </div>
                   <div className="space20" />
                   <p>
-                    "Alex exceeded all expectations with their innovative designs and collaborative approach. Reality that perfectly resonates with
-                    our audience."
+                    "Marc exceeded all expectations with his Fullstack skills. He built our entire dashboard using React and Node.js, delivering a solution 
+                    that is both visually stunning and technically robust."
                   </p>
                   <div className="space24" />
                   <div className="mans-area">
@@ -149,8 +149,8 @@ const Testimonial = () => {
                   </div>
                   <div className="space20" />
                   <p>
-                    The designs delivered by [Your Name] were intuitive and engaging, making a significant difference in how users interacted with our
-                    platform."
+                    "The Android utility app delivered by Marc Daniel was intuitive and perfectly optimized. His deep understanding of the Android ecosystem 
+                    made a significant difference in our project's success."
                   </p>
                   <div className="space24" />
                   <div className="mans-area">
@@ -193,8 +193,8 @@ const Testimonial = () => {
                   </div>
                   <div className="space20" />
                   <p>
-                    "From wireframes to the final product, Alex brought creativity and functionality together beautifully. The final design not only
-                    looks fantastic but also works flawlessly across devices."
+                    "From system architecture to the final deployment, Marc brought technical excellence and creativity together beautifully. 
+                    Our platform now works flawlessly under heavy load thanks to his backend optimizations."
                   </p>
                   <div className="space24" />
                   <div className="mans-area">

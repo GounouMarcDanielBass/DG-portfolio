@@ -29,7 +29,7 @@ const Skills = () => {
                   </h2>
                   <div className="space24" />
                   <h2 className="head" data-aos="fade-left" data-aos-duration={1100}>
-                    Exceptional <span>Design</span>
+                    My Tech <span>Expertise</span>
                   </h2>
                 </div>
                 <div className="space80" />
@@ -47,7 +47,7 @@ const Skills = () => {
                         %
                       </h3>
                       <div className="space16" />
-                      <p>Figma</p>
+                      <p>React/Next.js</p>
                     </div>
                   </Col>
                   <Col lg={4} md={6} data-aos="zoom-out" data-aos-duration={1000}>
@@ -63,7 +63,7 @@ const Skills = () => {
                         %
                       </h3>
                       <div className="space16" />
-                      <p>Photoshop</p>
+                      <p>Flutter</p>
                     </div>
                   </Col>
                   <Col lg={4} md={6} data-aos="zoom-out" data-aos-duration={1100}>
@@ -79,7 +79,7 @@ const Skills = () => {
                         %
                       </h3>
                       <div className="space16" />
-                      <p>Illustrator</p>
+                      <p>Android (Kotlin/Java)</p>
                     </div>
                   </Col>
                   <Col lg={4} md={6} data-aos="zoom-out" data-aos-duration={1200}>
@@ -90,12 +90,12 @@ const Skills = () => {
                       <div className="space24" />
                       <h3>
                         <span className="counter">
-                          <CountUp duration={3} start={0} end={89} />
+                          <CountUp duration={3} start={0} end={92} />
                         </span>
                         %
                       </h3>
                       <div className="space16" />
-                      <p>Sketch</p>
+                      <p>TypeScript</p>
                     </div>
                   </Col>
                   <Col lg={4} md={6} data-aos="zoom-out" data-aos-duration={1000}>
@@ -106,12 +106,12 @@ const Skills = () => {
                       <div className="space24" />
                       <h3>
                         <span className="counter">
-                          <CountUp duration={3} start={0} end={92} />
+                          <CountUp duration={3} start={0} end={88} />
                         </span>
                         %
                       </h3>
                       <div className="space16" />
-                      <p>Adobe XD</p>
+                      <p>Node.js & Express</p>
                     </div>
                   </Col>
                   <Col lg={4} md={6} data-aos="zoom-out" data-aos-duration={11000}>
@@ -127,7 +127,7 @@ const Skills = () => {
                         %
                       </h3>
                       <div className="space16" />
-                      <p>Wordpress</p>
+                      <p>Firebase/Cloud</p>
                     </div>
                   </Col>
                 </Row>

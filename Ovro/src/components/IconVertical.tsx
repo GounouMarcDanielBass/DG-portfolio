@@ -12,7 +12,7 @@ const IconVertical = () => {
   return (
     <>
       <div id="list-example" className="list-group">
-        <a className="list-group-item list-group-item-action active" href="#list-item-1">
+        <a className="list-group-item list-group-item-action" href="#list-item-1">
           <img src={Home1} alt="" /> <span>Home</span>
         </a>
         <a className="list-group-item list-group-item-action" href="#list-item-2">

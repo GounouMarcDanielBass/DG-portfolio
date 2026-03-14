@@ -15,19 +15,19 @@ const Main = () => {
         <div className="hero-heading-area heading1">
           <h5 data-aos="fade-left" data-aos-duration={800}>
             <img src={Sublogo1} alt="" />
-            Hi, I’m Alex, UI/UX Designer
+            Fullstack & Mobile Developer
           </h5>
           <div className="space24" />
           <h1 data-aos="fade-left" data-aos-duration={900}>
-            Designing Intuitive
+            Building Scalable
           </h1>
           <div className="space24" />
           <h1 className="head" data-aos="fade-left" data-aos-duration={1000}>
-            Experiences <span>Inspire</span>
+            Web & Mobile <span>Apps</span>
           </h1>
           <div className="space24" />
           <p data-aos="fade-left" data-aos-duration={1100}>
-            Your gateway to innovative design, seamless user experiences, and impactful solutions. Turning complex ideas into user-friendly designs.
+            Specializing in React, Flutter, and high-performance backend systems. I transform complex requirements into elegant, user-centric solutions.
           </p>
           <div className="arrow" data-aos="fade-left" data-aos-duration={1200}>
             <Link to="">

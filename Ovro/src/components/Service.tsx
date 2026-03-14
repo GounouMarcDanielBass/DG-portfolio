@@ -18,42 +18,42 @@ const Service = () => {
                   </h5>
                   <div className="space24" />
                   <h2 data-aos="fade-left" data-aos-duration={1000}>
-                    Elevating Brands
+                    Innovative Solutions
                   </h2>
                   <div className="space24" />
                   <h2 className="head" data-aos="fade-left" data-aos-duration={1100}>
-                    Intuitive <span>Design</span>
+                    Modern <span>Tech Stack</span>
                   </h2>
                   <div className="space50" />
                   <div className="div" data-aos="fade-left" data-aos-duration={900}>
                     <div className="service-main-boxes">
-                      <h4>UI/UX Design</h4>
+                      <h4>Web Development</h4>
                       <div className="space24" />
-                      <p>Designing intuitive, user-focused interfaces that prioritize functionality and seamless navigation.</p>
+                      <p>Building high-performance, responsive web applications using React, Next.js, and TypeScript.</p>
                     </div>
                   </div>
                   <div className="space30" />
                   <div className="div" data-aos="fade-left" data-aos-duration={1000}>
                     <div className="service-main-boxes">
-                      <h4>User Research &amp; Prototyping</h4>
+                      <h4>Mobile Apps (Flutter)</h4>
                       <div className="space24" />
-                      <p>Conducting in-depth user research and creating interactive prototypes to validate ideas and refine designs.</p>
+                      <p>Crafting beautiful cross-platform mobile applications for iOS and Android with a single codebase.</p>
                     </div>
                   </div>
                   <div className="space30" />
                   <div className="div" data-aos="fade-left" data-aos-duration={1100}>
                     <div className="service-main-boxes">
-                      <h4>Responsive Web Design</h4>
+                      <h4>Backend & APIs</h4>
                       <div className="space24" />
-                      <p>Crafting designs that adapt seamlessly across all devices, ensuring a consistent user experience.</p>
+                      <p>Developing scalable server-side architectures, RESTful APIs, and database management systems.</p>
                     </div>
                   </div>
                   <div className="space30" />
                   <div className="div" data-aos="fade-left" data-aos-duration={1200}>
                     <div className="service-main-boxes">
-                      <h4>Wireframing &amp; Visual Design</h4>
+                      <h4>DevOps & Cloud</h4>
                       <div className="space24" />
-                      <p>Creating detailed wireframes and visually stunning designs to bring ideas into focus.</p>
+                      <p>Implementing CI/CD pipelines and cloud infrastructure on AWS, Firebase, and Google Cloud.</p>
                     </div>
                   </div>
                 </div>

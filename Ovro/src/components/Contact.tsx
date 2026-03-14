@@ -82,7 +82,7 @@ const Contact = () => {
                       <img src={Logo1} alt="" />
                     </Link>
                   </div>
-                  <p>© {currentYear} OVRO. All Rights Reserved.</p>
+                  <p>© {currentYear} Gounou Marc Daniel. All Rights Reserved.</p>
                 </div>
               </Col>
             </Row>

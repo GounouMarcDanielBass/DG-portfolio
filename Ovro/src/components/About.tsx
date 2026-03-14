@@ -47,12 +47,12 @@ const About = () => {
             <Row>
               <Col lg={12} data-aos="fade-left" data-aos-duration={1200}>
                 <div className="about-main-boxes">
-                  <h4>Alex Carry</h4>
+                  <h4>Gounou Marc Daniel</h4>
                   <div className="space24" />
                   <p>
-                    Hi, I’m Alex Carry, a dedicated UI/UX Designer with 10 years of experience creating meaningful digital experiences. I specialize
-                    in crafting user-centered designs that enhance engagement and drive results. By combining research, creativity, and technical
-                    skills, I deliver solutions that not only look great but also function seamlessly.
+                    Hi, I’m Gounou Marc Daniel, a dedicated Software Engineer with a Bachelor's degree and 4 years of experience in professional software development. 
+                    I specialize in building scalable **Fullstack Web Applications** and high-performance **Mobile Apps** using **React** and **Flutter**. 
+                    My focus is on delivering robust architecture, clean code, and exceptional user experiences across all platforms.
                   </p>
                 </div>
               </Col>
@@ -60,9 +60,9 @@ const About = () => {
                 <div className="about-boxes2">
                   <img src={Home2} alt="" />
                   <div className="content-area">
-                    <h4>UI/UX Design</h4>
+                    <h4>Fullstack Web Dev</h4>
                     <div className="space16" />
-                    <p>Designing intuitive, user-focused interfaces that prioritize functionality &amp; seamless navigation.</p>
+                    <p>Architecting responsive websites using React, Next.js, and modern backend frameworks.</p>
                   </div>
                 </div>
               </Col>
@@ -70,9 +70,9 @@ const About = () => {
                 <div className="about-boxes2">
                   <img src={Home3} alt="" />
                   <div className="content-area">
-                    <h4>User Research &amp; Prototyping</h4>
+                    <h4>Mobile App Development</h4>
                     <div className="space16" />
-                    <p>Conducting in-depth user research and creating interactive prototypes to validate ideas and refine designs.</p>
+                    <p>Creating seamless cross-platform mobile experiences with Flutter and native Android tools.</p>
                   </div>
                 </div>
               </Col>
@@ -80,9 +80,9 @@ const About = () => {
                 <div className="about-boxes2">
                   <img src={Home4} alt="" />
                   <div className="content-area">
-                    <h4>Responsive Web Design</h4>
+                    <h4>API & Backend Services</h4>
                     <div className="space16" />
-                    <p>Crafting designs adapt seamlessly across all devices ensuring and a consistent user experience.</p>
+                    <p>Designing secure, scalable RESTful and GraphQL APIs to power complex digital ecosystems.</p>
                   </div>
                 </div>
               </Col>
@@ -90,9 +90,9 @@ const About = () => {
                 <div className="about-boxes2">
                   <img src={Home5} alt="" />
                   <div className="content-area">
-                    <h4>Wireframing &amp; Visual Design</h4>
+                    <h4>Cloud Integration</h4>
                     <div className="space16" />
-                    <p>Creating detailed wireframes and visually stunning designs to bring ideas into focus.</p>
+                    <p>Deploying and managing applications on AWS, Google Cloud, and Firebase for maximum uptime.</p>
                   </div>
                 </div>
               </Col>
@@ -101,21 +101,21 @@ const About = () => {
                 <h3>Work Experience</h3>
                 <div className="space32" />
                 <div className="about-others-box" data-aos="zoom-in" data-aos-duration={900}>
-                  <Link to="">2015-2020</Link>
+                  <Link to="">2020 - 2024</Link>
                   <div className="space16" />
                   <h4>
-                    <Link to="">UI/UX Designer</Link>
+                    <Link to="">Full Stack Developer</Link>
                   </h4>
                   <div className="space16" />
-                  <p>Creative Spark Agency</p>
+                  <p>Software Solutions & Innovation</p>
                   <div className="space32" />
-                  <Link to="">2020 - Present</Link>
+                  <Link to="">2024 - Present</Link>
                   <div className="space16" />
                   <h4>
-                    <Link to="">Senior UI/UX Designer </Link>
+                    <Link to="">Software Engineer</Link>
                   </h4>
                   <div className="space16" />
-                  <p>Visionary Tech</p>
+                  <p>Tech Excellence Corp</p>
                 </div>
                 <div className="about-others-box text-center" data-aos="zoom-in" data-aos-duration={1000}>
                   <h4>Stay With Me </h4>
@@ -153,21 +153,13 @@ const About = () => {
                 <h3>Education</h3>
                 <div className="space32" />
                 <div className="about-others-box" data-aos="zoom-in" data-aos-duration={1100}>
-                  <Link to="">2010 - 2013</Link>
+                  <Link to="">2021 - 2024</Link>
                   <div className="space16" />
                   <h4>
-                    <Link to="">Bachelor's Degree in Graphic Design</Link>
+                    <Link to="">Bachelor's Degree in Software Engineering</Link>
                   </h4>
                   <div className="space16" />
-                  <p>University of California</p>
-                  <div className="space32" />
-                  <Link to="">2013 - 2015</Link>
-                  <div className="space16" />
-                  <h4>
-                    <Link to="">Master's Degree in User Experience Design</Link>
-                  </h4>
-                  <div className="space16" />
-                  <p>Massachusetts Institute of Technology (MIT)</p>
+                  <p>Higher Institute of Technology</p>
                 </div>
               </Col>
               <div className="space20" />

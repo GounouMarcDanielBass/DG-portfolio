@@ -25,7 +25,7 @@ const BlogDetails = () => {
                     Blog details
                   </h5>
                   <div className="space24" />
-                  <h2>Behind the Pixels: My Favorite Design Projects</h2>
+                  <h2>Architecting Modern Fullstack Applications with React & Node.js</h2>
                 </div>
                 <div className="space48" />
                 <div className="blog-details-content">
@@ -33,12 +33,12 @@ const BlogDetails = () => {
                     <ul>
                       <li>
                         <Link to="">
-                          <img src={BlogImg05} alt="image" /> Alex Carry
+                          <img src={BlogImg05} alt="image" /> Marc Daniel
                         </Link>
                         <span> | </span>
                       </li>
                       <li>
-                        <Link to="">UI/UX</Link>
+                        <Link to="">Fullstack</Link>
                       </li>
                     </ul>
                     <ul className="list1">
@@ -61,9 +61,9 @@ const BlogDetails = () => {
                   </div>
                   <div className="space24" />
                   <p>
-                    Design is more than just visuals; it’s about creating meaningful connections between users and digital platforms. Over the years,
-                    I’ve had the privilege of working on projects that challenged my creativity, enhanced my skills, and left a lasting impact on both
-                    clients and users. Here’s a closer look at some of my favorite design projects and the stories behind them.
+                    Fullstack development is about more than just writing code; it's about building scalable systems that solve real-world problems. 
+                    Throughout my 4 years of experience, I've worked on diverse projects that required a deep understanding of both frontend and backend architectures. 
+                    Here is an overview of my approach to building robust digital solutions.
                   </p>
                   <div className="space48" />
                   <h3>Redefining an E-Commerce Experience</h3>
@@ -183,8 +183,8 @@ const BlogDetails = () => {
                     </div>
                     <div className="space16" />
                     <p>
-                      Before diving into complex design software or frameworks, it's crucial to have a solid understanding of the fundamentals of web
-                      design, including HTML, CSS, and JavaScript. These languages form the backbone of every website and are.
+                      Marc Daniel is an exceptional developer. His approach to modular architecture and clean code in React is exactly what our team needed. 
+                      He doesn't just build features; he builds scalable systems that are easy to maintain.
                     </p>
                   </div>
                   <div className="space30" />
@@ -209,8 +209,8 @@ const BlogDetails = () => {
                     </div>
                     <div className="space16" />
                     <p>
-                      The field of web design is constantly evolving, with new trends and technologies emerging regularly. Make it a habit to stay
-                      updated on the latest design trends by following industry blogs, attending.
+                      The field of mobile development is moving so fast, but Marc's mastery of Flutter is impressive. He helped us migrate our native apps 
+                      to a single codebase without losing any performance. Highly recommended for any Android or cross-platform project.
                     </p>
                   </div>
                 </div>
