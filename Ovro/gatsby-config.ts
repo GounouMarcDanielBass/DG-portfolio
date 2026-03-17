@@ -15,7 +15,7 @@ const config: GatsbyConfig = {
       resolve: "gatsby-plugin-alias-imports",
       options: {
         alias: {
-          "@/*": "./src/*",
+          "@": "./src",
         },
         extensions: [".js", ".jsx", ".ts", ".tsx"],
       },

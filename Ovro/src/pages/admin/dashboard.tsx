@@ -1,8 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { navigate, Link } from 'gatsby'
 import { supabase, API_URL } from '../../lib/supabase'
-import BaseLayout from '../../components/BaseLayout'
-
 
 
 const AdminDashboard = () => {
@@ -79,7 +77,8 @@ const AdminDashboard = () => {
   if (loading) return <div style={styles.loading}>Chargement...</div>
 
   return (
-    <BaseLayout>
+    <>
+
       <div style={styles.container}>
         {/* Sidebar */}
         <aside style={styles.sidebar}>
@@ -170,15 +169,13 @@ const AdminDashboard = () => {
           </section>
         </main>
       </div>
-    </BaseLayout>
-
+    </>
   )
 }
 
 const styles: Record<string, React.CSSProperties> = {
   loading: { minHeight: '100vh', background: '#0f0f1a', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontFamily: 'Inter, sans-serif', fontSize: '18px' },
-  container: { display: 'flex', minHeight: '100vh', background: 'transparent', fontFamily: 'Inter, sans-serif' },
-
+  container: { display: 'flex', minHeight: '100vh', background: '#0a0a14', fontFamily: 'Inter, sans-serif' },
   sidebar: { width: '240px', background: '#111120', borderRight: '1px solid rgba(255,255,255,0.07)', padding: '24px 16px', display: 'flex', flexDirection: 'column', position: 'sticky' as const, top: 0, height: '100vh' },
   sidebarLogo: { display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '32px', padding: '0 8px' },
   logoText: { width: '42px', height: '42px', background: 'linear-gradient(135deg, #00c6a2, #0072ff)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: '800', fontSize: '16px', flexShrink: 0 },

@@ -145,8 +145,7 @@ const styles: Record<string, React.CSSProperties> = {
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
-    background: 'transparent', // Respects site background
-
+    background: 'var(--ztc-bg-bg-1)', // Respects site background
     padding: '40px 0',
   },
   card: {

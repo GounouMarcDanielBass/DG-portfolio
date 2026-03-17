@@ -92,13 +92,20 @@ const Blog = () => {
                               <div className="space16" />
                               <Link to={`/blog-single/${post.slug}`}>{post.title}</Link>
                               <div className="space16" />
-                              <ul>
+                              <ul className="social-counts">
                                 <li>
                                   <Link to="">
                                     <img src={Blog5} alt="" />
                                     Marc Daniel
                                   </Link>
                                 </li>
+                                <li className="ms-auto" style={{fontSize: '14px', opacity: 0.8}}>
+                                    <span>❤️ {post.likes_count || 0}</span>
+                                    <span className="ms-3">💬 {post.comments_count || 0}</span>
+                                </li>
+                              </ul>
+                              <div className="space16" />
+                              <ul>
                                 <li>
                                   <Link to="">
                                     <FaCalendar className="fa-regular" />

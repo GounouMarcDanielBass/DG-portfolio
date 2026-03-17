@@ -30,7 +30,12 @@ app.use(express.urlencoded({ extended: true }))
 // ─────────────────────────────────────────────
 // Routes
 // ─────────────────────────────────────────────
+app.get('/', (req, res) => {
+  res.send('<h1>🚀 Portfolio API is running!</h1><p>Visit <a href="/api/health">/api/health</a> for detailed status.</p>')
+})
+
 app.get('/api/health', (req, res) => {
+
   res.json({
     status: '✅ API is running',
     version: '1.0.0',

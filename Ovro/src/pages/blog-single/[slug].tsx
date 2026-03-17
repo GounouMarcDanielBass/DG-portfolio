@@ -1,12 +1,14 @@
-import { Col, Container, Row } from 'react-bootstrap'
-import SidebarPage from '../../components/Sidebar'
-import TopNav from '../../components/TopNav'
 import BlogDetails from './components/BlogDetails'
-import Form from './components/Form'
+import SidebarPage from '@/components/SidebarPage'
+import TopNav from '@/components/TopNav'
 import React from 'react'
+import { Col, Container, Row } from 'react-bootstrap'
 import BaseLayout from "@/components/BaseLayout";
 
-const BlogSinglePage = () => {
+const BlogSinglePage = (props: any) => {
+  // Use slug from params (File System Route API)
+  const slug = props.params?.slug;
+  
   return (
     <BaseLayout>
       <div className="body1">
@@ -21,8 +23,7 @@ const BlogSinglePage = () => {
               </Col>
               <Col lg={8}>
                 <div data-bs-spy="scroll" data-bs-target="#list-example" data-bs-smooth-scroll="true" className="scrollspy-example" tabIndex={0}>
-                  <BlogDetails />
-                  <Form />
+                  <BlogDetails pageContext={{ slug }} location={props.location} />
                 </div>
               </Col>
             </Row>
@@ -34,5 +35,3 @@ const BlogSinglePage = () => {
 }
 
 export default BlogSinglePage
-
-export {Head} from "@/components/PageTitle"

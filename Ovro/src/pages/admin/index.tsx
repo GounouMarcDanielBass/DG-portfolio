@@ -1,8 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { navigate } from 'gatsby'
 import { supabase } from '../../lib/supabase'
-import BaseLayout from '../../components/BaseLayout'
-
 
 
 const AdminLoginPage = () => {
@@ -43,7 +41,8 @@ const AdminLoginPage = () => {
   }
 
   return (
-    <BaseLayout>
+    <>
+
       <div style={styles.container}>
         <div style={styles.card}>
           <div style={styles.logo}>
@@ -83,16 +82,14 @@ const AdminLoginPage = () => {
           </form>
         </div>
       </div>
-    </BaseLayout>
-
+    </>
   )
 }
 
 const styles: Record<string, React.CSSProperties> = {
   container: {
     minHeight: '100vh',
-    background: 'transparent',
-
+    background: 'linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 50%, #16213e 100%)',
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',

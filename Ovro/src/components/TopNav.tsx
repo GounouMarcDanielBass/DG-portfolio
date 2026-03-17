@@ -6,8 +6,8 @@ import Logo2 from '@/assets/img/logo/logo2.png'
 import { useState } from 'react'
 import { Col, Container, Form, Offcanvas, Row } from 'react-bootstrap'
 import { FaFacebook, FaInstagram, FaLinkedinIn, FaPinterestP, FaYoutube } from 'react-icons/fa6'
+import ThemeToggle from './ThemeToggle'
 import {Link, navigate} from "gatsby"
-
 import { useAuth } from '../lib/AuthContext'
 
 
@@ -32,8 +32,7 @@ const TopNav = () => {
                     </Link>
                   </div>
                   <div className="btn-area d-lg-flex align-items-center">
-                    
-
+                    <ThemeToggle />
                     
                     {!loading && (
                       user ? (
