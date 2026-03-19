@@ -1269,7 +1269,13 @@
                             </div>
                             <div class="info">
                                 <h4>
-                                    <a href="#">Building AERIS: Combatting Air Pollution with IoT and AI in Cameroon.</a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
+                                        data-title="Building AERIS: Combatting Air Pollution with IoT and AI in Cameroon."
+                                        data-date="15 Feb, 2025"
+                                        data-author="Marc Daniel"
+                                        data-likes="12"
+                                        data-image="assets/img/blog/aeris-blog.jpg"
+                                        data-content="Air pollution is a growing concern in urban centers across Cameroon. The AERIS project was born out of a necessity to monitor and combat this invisible threat. Integrating IoT sensors and an AI-driven mobile application, AERIS reads real-time temperature, humidity, and smoke levels. This data is instantly transmitted and processed, providing users with actionable insights about their environment. By utilizing low-cost hardware like Arduino and ESP32 alongside a robust Flutter frontend, we are making environmental monitoring accessible to everyone.">Building AERIS: Combatting Air Pollution with IoT and AI in Cameroon.</a>
                                 </h4>
                                 <div class="meta">
                                     <ul>
@@ -1297,7 +1303,13 @@
                             </div>
                             <div class="info">
                                 <h4>
-                                    <a href="#">Leading for Impact: My Journey as CEO & Team Leader for Hult Prize 2026.</a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
+                                        data-title="Leading for Impact: My Journey as CEO & Team Leader for Hult Prize 2026."
+                                        data-date="10 Jan, 2026"
+                                        data-author="Marc Daniel"
+                                        data-likes="25"
+                                        data-image="assets/img/blog/hult-prize.jpg"
+                                        data-content="Participating in the Hult Prize has been a transformative experience. As the CEO and Team Leader for the 2026 edition, I was tasked with not only driving the technical vision but also uniting a diverse group of passionate individuals. We focused on building a scalable social enterprise that tackles pressing global issues. Through countless iterations, pitch practices, and late-night coding sessions, I learned that true leadership involves empathy, resilience, and an unwavering commitment to impact over pure profit.">Leading for Impact: My Journey as CEO & Team Leader for Hult Prize 2026.</a>
                                 </h4>
                                 <div class="meta">
                                     <ul>
@@ -1325,7 +1337,13 @@
                             </div>
                             <div class="info">
                                 <h4>
-                                    <a href="#">Excellence at ICT University: Balancing Software Engineering and Leadership.</a>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
+                                        data-title="Excellence at ICT University: Balancing Software Engineering and Leadership."
+                                        data-date="05 Dec, 2024"
+                                        data-author="Marc Daniel"
+                                        data-likes="18"
+                                        data-image="assets/img/blog/ictu.jpg"
+                                        data-content="Studying Software Engineering at The ICT University has provided me with a rigorous technical foundation. However, academic excellence is only part of the equation. Balancing complex coursework in Data Structures, AI, and Web Development with my responsibilities as a student leader—such as Vice President of the Software Engineering class—has taught me the art of time management. In this post, I share my strategies for maintaining high grades while actively contributing to the campus community and driving technological initiatives.">Excellence at ICT University: Balancing Software Engineering and Leadership.</a>
                                 </h4>
                                 <div class="meta">
                                     <ul>
@@ -1473,6 +1491,7 @@
     <script src="assets/js/TweenMax.min.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/project-modal.js"></script>
+    <script src="assets/js/blog-modal.js"></script>
     <script src="assets/js/dynamic-blog.js"></script>
 
     <!-- Project Single Modal -->
@@ -1502,6 +1521,38 @@
                                 <a href="#" id="p-modal-github" class="btn-github-link" target="_blank">GitHub Repo</a>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog Single Modal -->
+    <div class="modal fade" id="blogSingleModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content blog-modal">
+                <div class="modal-header blog-modal-header">
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body blog-modal-body">
+                    <img src="" id="b-modal-image" class="blog-modal-thumb" alt="Blog Image">
+                    <div class="blog-modal-meta">
+                        <span id="b-modal-author"><i class="fas fa-user"></i> Author</span>
+                        <span id="b-modal-date"><i class="fas fa-calendar"></i> Date</span>
+                    </div>
+                    <h2 class="blog-modal-title" id="b-modal-title">Blog Title</h2>
+                    <div class="blog-modal-content" id="b-modal-content">
+                        Blog content goes here...
+                    </div>
+                </div>
+                <div class="blog-modal-footer">
+                    <button class="like-button" id="b-modal-like">
+                        <i class="fas fa-heart"></i> <span id="b-modal-likes-count">0</span> Likes
+                    </button>
+                    <div class="share-buttons">
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-white"><i class="fas fa-link"></i></a>
                     </div>
                 </div>
             </div>
