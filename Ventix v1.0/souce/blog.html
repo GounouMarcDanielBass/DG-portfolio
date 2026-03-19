@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ventix - Personal Portfolio Template">
+
+    <!-- ========== Page Title ========== -->
+    <title>Blog Archive - Gounou Marc Daniel</title>
+
+    <!-- ========== Favicon Icon ========== -->
+    <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+    <!-- ========== Start Stylesheet ========== -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet">
+    <link href="assets/css/flaticon-set.css" rel="stylesheet">
+    <link href="assets/css/swiper-bundle.min.css" rel="stylesheet">
+    <link href="assets/css/animate.min.css" rel="stylesheet">
+    <link href="assets/css/validnavs.css" rel="stylesheet">
+    <link href="assets/css/helper.css" rel="stylesheet">
+    <link href="assets/css/unit-test.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="assets/css/custom.css" rel="stylesheet">
+    <!-- ========== End Stylesheet ========== -->
+
+    <!--[if lte IE 9]>
+        <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
+    <![endif]-->
+
+</head>
+
+<body class="bg-dark onepage-version bg-fixed" style="background-image: url(assets/img/shape/banner-1.png);">
+
+    <!-- Start Preloader 
+    ============================================= -->
+    <div id="preloader">
+        <div id="ventix-preloader" class="ventix-preloader">
+            <div class="animation-preloader">
+                <div class="spinner"></div>
+            </div>
+            <div class="loader">
+                <div class="row">
+                    <div class="col-3 loader-section section-left">
+                        <div class="bg"></div>
+                    </div>
+                    <div class="col-3 loader-section section-left">
+                        <div class="bg"></div>
+                    </div>
+                    <div class="col-3 loader-section section-right">
+                        <div class="bg"></div>
+                    </div>
+                    <div class="col-3 loader-section section-right">
+                        <div class="bg"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Preloader -->
+
+
+    <!-- Header 
+    ============================================= -->
+    <header>
+        <!-- Start Navigation -->
+        <nav
+            class="navbar mobile-sidenav onepage-menu mobile-nav-only attr-border navbar-sticky navbar-default validnavs navbar-fixed dark no-background">
+
+
+            <div class="container d-flex justify-content-between align-items-center">
+
+                <!-- Start Header Navigation -->
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+                        <i class="fa fa-bars"></i>
+                    </button>
+                    <a class="navbar-brand" href="index-onepage.html">
+                        <img src="assets/img/logo-light.png" class="logo" alt="Logo">
+                    </a>
+                </div>
+                <!-- End Header Navigation -->
+
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse" id="navbar-menu">
+
+                    <img src="assets/img/logo-light.png" alt="Logo">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+                        <i class="fa fa-times"></i>
+                    </button>
+
+                    <ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
+                        <li>
+                            <a href="index-onepage.html#home">Home</a>
+                        </li>
+                        <li>
+                            <a href="index-onepage.html#services">Services</a>
+                        </li>
+                        <li>
+                            <a href="index-onepage.html#about">About</a>
+                        </li>
+                        <li>
+                            <a href="projects.html">Projects</a>
+                        </li>
+                        <li>
+                            <a href="blog.html">Blog</a>
+                        </li>
+                        <li>
+                            <a href="index-onepage.html#contact">Contact</a>
+                        </li>
+                        <li class="auth-menu">
+                            <a id="auth-button" href="javascript:void(0)" onclick="toggleAuthModal()">Login / Sign Up</a>
+                        </li>
+                    </ul>
+                </div><!-- /.navbar-collapse -->
+
+                <!-- Main Nav -->
+            </div>
+            <!-- Overlay screen for menu -->
+            <div class="overlay-screen"></div>
+            <!-- End Overlay screen for menu -->
+        </nav>
+        <!-- End Navigation -->
+    </header>
+    <!-- End Header -->
+
+    <div class="main-wrapper">
+        <!-- Start Side Navbar 
+        ============================================= -->
+        <div class="side-navbar-items">
+
+            <div class="nav-wrapper">
+                <div class="side-navbar">
+                    <div class="side-nav-menu">
+                        <a href="index-onepage.html"><img src="assets/img/logo-icon.png" alt="Logo"></a>
+                    </div>
+                    <div class="nav-toggle">
+                        <img src="assets/img/menu-white.svg" alt="Menu">
+                    </div>
+                    <div class="author-social">
+                        <input type="checkbox" id="toggle" class="share-toggle" hidden="">
+                        <label for="toggle" class="share-button">
+                            <i class="fas fa-plus"></i>
+                        </label>
+                        <a href="https://linkedin.com/in/gounou-marc-daniel" target="_blank" class="share-icon linkedin">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/GounouMarcDanielBass" target="_blank" class="share-icon github">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://wa.me/237695469798" target="_blank" class="share-icon whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="share-icon instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="nav-side">
+                    <div class="nav-items simple-menu">
+
+                        <div class="nav-toggle"><i class="fas fa-times"></i></div>
+
+
+                        <div class="nav-item">
+                            <a href="index-onepage.html#home">Home</a>
+                            <div class="nav-item-wrapper"></div>
+                        </div>
+                        <div class="nav-item">
+                            <a href="index-onepage.html#services">Services</a>
+                            <div class="nav-item-wrapper"></div>
+                        </div>
+                        <div class="nav-item">
+                            <a href="index-onepage.html#about">About</a>
+                            <div class="nav-item-wrapper"></div>
+                        </div>
+                        <div class="nav-item">
+                            <a href="projects.html">Portfolio</a>
+                            <div class="nav-item-wrapper"></div>
+                        </div>
+                        <div class="nav-item">
+                            <a href="blog.html">Blog</a>
+                            <div class="nav-item-wrapper"></div>
+                        </div>
+                        <div class="nav-item">
+                            <a href="index-onepage.html#contact">Contact</a>
+                            <div class="nav-item-wrapper"></div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Side Navbar -->
+
+        <!-- Start Breadcrumb 
+        ============================================= -->
+        <div class="breadcrumb-area shadow dark bg-fixed text-center text-light" style="background-image: url(assets/img/shape/banner-1.png); padding: 100px 0 50px;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <h2>Blog Archive</h2>
+                        <ol class="breadcrumb">
+                            <li><a href="index-onepage.html">Home</a></li>
+                            <li class="active">Blog</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Breadcrumb -->
+        <!-- End Services -->
+
+        <!-- Start Blog 
+        ============================================= -->
+        <div class="blog-area default-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <div class="site-heading text-center">
+                            <h4 class="sub-title">Articles & Insights</h4>
+                            <h2 class="title">My Latest Thoughts</h2>
+                            <div class="devider"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Filter Menu -->
+                <div class="row">
+                    <div class="col-lg-12 text-center">
+                        <div class="filter-menu mix-item-menu">
+                            <button class="active" data-filter="*">All Categories</button>
+                            <button data-filter=".ai">AI & Tech</button>
+                            <button data-filter=".career">Career & Education</button>
+                            <button data-filter=".web">Web & Mobile</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row mt-50 blog-masonry">
+
+                    <!-- Single item: AI in Africa -->
+                    <div class="blog-style-one mb-30 col-xl-4 col-md-6 blog-item ai text-light">
+                        <div class="item">
+                            <div class="thumb">
+                                <a href="blog-single-with-sidebar.html"><img src="assets/img/800x600.png" alt="AI in Africa"></a>
+                                <div class="inner-date">
+                                    <strong>15</strong> Oct, 2023
+                                </div>
+                            </div>
+                            <div class="info">
+                                <h4>
+                                    <a href="blog-single-with-sidebar.html">The Future of AI in African Environmental Protection</a>
+                                </h4>
+                                <div class="meta">
+                                    <ul>
+                                        <li><a href="#"><i class="fas fa-user-circle"></i> Marc Daniel</a></li>
+                                        <li><a href="#"><i class="fas fa-comments"></i> 5 Comments</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item: Study in China -->
+                    <div class="blog-style-one mb-30 col-xl-4 col-md-6 blog-item career text-light">
+                        <div class="item">
+                            <div class="thumb">
+                                <a href="blog-single-with-sidebar.html"><img src="assets/img/800x600.png" alt="Study in China"></a>
+                                <div class="inner-date">
+                                    <strong>02</strong> Sep, 2023
+                                </div>
+                            </div>
+                            <div class="info">
+                                <h4>
+                                    <a href="blog-single-with-sidebar.html">Applying for Master's: My Journey to Chinese Universities</a>
+                                </h4>
+                                <div class="meta">
+                                    <ul>
+                                        <li><a href="#"><i class="fas fa-user-circle"></i> Marc Daniel</a></li>
+                                        <li><a href="#"><i class="fas fa-comments"></i> 12 Comments</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item: Flutter Tips -->
+                    <div class="blog-style-one mb-30 col-xl-4 col-md-6 blog-item web text-light">
+                        <div class="item">
+                            <div class="thumb">
+                                <a href="blog-single-with-sidebar.html"><img src="assets/img/800x600.png" alt="Flutter Tips"></a>
+                                <div class="inner-date">
+                                    <strong>20</strong> Aug, 2023
+                                </div>
+                            </div>
+                            <div class="info">
+                                <h4>
+                                    <a href="blog-single-with-sidebar.html">Why Flutter is a Game Changer for Startups in 2024</a>
+                                </h4>
+                                <div class="meta">
+                                    <ul>
+                                        <li><a href="#"><i class="fas fa-user-circle"></i> Marc Daniel</a></li>
+                                        <li><a href="#"><i class="fas fa-comments"></i> 8 Comments</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                </div>
+            </div>
+        </div>
+        <!-- End Blog -->
+
+        <!-- Start Contact Info (Mini Footer) -->
+        <div class="contact-area bg-dark text-light default-padding-top pb-50">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-lg-12">
+                        <div class="footer-logo">
+                            <img src="assets/img/logo-light.png" alt="Logo">
+                            <p class="mt-20">© 2024 Gounou Marc Daniel. AI & Software Engineer.</p>
+                        </div>
+                        <div class="social mt-30">
+                            <ul class="d-flex justify-content-center list-unstyled">
+                                <li class="mx-3"><a href="https://linkedin.com/in/gounou-marc-daniel"><i class="fab fa-linkedin-in"></i></a></li>
+                                <li class="mx-3"><a href="https://github.com/GounouMarcDanielBass"><i class="fab fa-github"></i></a></li>
+                                <li class="mx-3"><a href="mailto:marcdanielbassgounou@gmail.com"><i class="fas fa-envelope"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Brand Blog -->
+    </div>
+
+
+    <!-- jQuery Frameworks
+    ============================================= -->
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/jquery.easing.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/progress-bar.min.js"></script>
+    <script src="assets/js/circle-progress.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/count-to.js"></script>
+    <script src="assets/js/jquery.scrolla.min.js"></script>
+    <script src="assets/js/ScrollOnReveal.js"></script>
+    <script src="assets/js/YTPlayer.min.js"></script>
+    <script src="assets/js/validnavs.js"></script>
+    <script src="assets/js/gsap.js"></script>
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/TweenMax.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/dynamic-blog.js"></script>
+
+    <!-- Auth Modal -->
+    <div id="auth-modal" class="auth-modal">
+        <div class="auth-modal-content">
+            <span class="close" onclick="toggleAuthModal()">&times;</span>
+            <div id="login-form">
+                <h3>Login</h3>
+                <div class="form-group">
+                    <input type="email" id="login-email" placeholder="Email">
+                </div>
+                <div class="form-group">
+                    <input type="password" id="login-password" placeholder="Password">
+                </div>
+                <button onclick="handleLogin()">Login</button>
+                <div class="switch-auth">
+                    Don't have an account? <a href="javascript:void(0)" onclick="switchAuth('signup')">Sign Up</a>
+                </div>
+            </div>
+            <div id="signup-form" style="display: none;">
+                <h3>Sign Up</h3>
+                <div class="form-group">
+                    <input type="text" id="signup-name" placeholder="Full Name">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="signup-email" placeholder="Email">
+                </div>
+                <div class="form-group">
+                    <input type="password" id="signup-password" placeholder="Password">
+                </div>
+                <button onclick="handleSignup()">Create Account</button>
+                <div class="switch-auth">
+                    Already have an account? <a href="javascript:void(0)" onclick="switchAuth('login')">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleAuthModal() {
+            const modal = document.getElementById('auth-modal');
+            modal.style.display = modal.style.display === 'block' ? 'none' : 'block';
+        }
+
+        function switchAuth(type) {
+            document.getElementById('login-form').style.display = type === 'login' ? 'block' : 'none';
+            document.getElementById('signup-form').style.display = type === 'signup' ? 'block' : 'none';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('auth-modal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+
+    <!-- jQuery Frameworks
+    ============================================= -->
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery.appear.js"></script>
+    <script src="assets/js/jquery.easing.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/progress-bar.min.js"></script>
+    <script src="assets/js/circle-progress.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/count-to.js"></script>
+    <script src="assets/js/jquery.scrolla.min.js"></script>
+    <script src="assets/js/ScrollOnReveal.js"></script>
+    <script src="assets/js/YTPlayer.min.js"></script>
+    <script src="assets/js/validnavs.js"></script>
+    <script src="assets/js/gsap.js"></script>
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/TweenMax.min.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script>
+        function toggleAuthModal() {
+            const modal = document.getElementById('auth-modal');
+            modal.style.display = modal.style.display === 'block' ? 'none' : 'block';
+        }
+
+        function switchAuth(type) {
+            document.getElementById('login-form').style.display = type === 'login' ? 'block' : 'none';
+            document.getElementById('signup-form').style.display = type === 'signup' ? 'block' : 'none';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('auth-modal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

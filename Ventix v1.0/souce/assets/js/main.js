@@ -10,109 +10,124 @@
 
 	$(document).ready(function() {
 
-		valid_section_transition()
+		valid_section_transition();
 
 		/* ==================================================
 		    # Tooltip Init
 		===============================================*/
-		$('[data-toggle="tooltip"]').tooltip();
+		if ($('[data-toggle="tooltip"]').length > 0 && typeof $.fn.tooltip === "function") {
+			$('[data-toggle="tooltip"]').tooltip();
+		}
 
 
 		/* ==================================================
 		    # Youtube Video Init
 		 ===============================================*/
-		$('.player').mb_YTPlayer();
+		if ($('.player').length > 0 && typeof $.fn.mb_YTPlayer === "function") {
+			$('.player').mb_YTPlayer();
+		}
 
 
 
 		/* ==================================================
 		    # Scrolla active
 		===============================================*/
-		$('.animate').scrolla();
+		if (typeof $.fn.scrolla === "function") {
+			$('.animate').scrolla();
+		}
 
 
 		/* ==================================================
-		    # imagesLoaded active
+		    # imagesLoaded & Isotope active
 		===============================================*/
-		$('#gallery-masonary,.blog-masonry').imagesLoaded(function() {
+		if (typeof $.fn.imagesLoaded === "function" && typeof $.fn.isotope === "function") {
+			$('#gallery-masonary, .blog-masonry').imagesLoaded(function() {
 
-			/* Filter menu */
-			$('.mix-item-menu').on('click', 'button', function() {
-				var filterValue = $(this).attr('data-filter');
-				$grid.isotope({
-					filter: filterValue
+				/* Filter menu */
+				$('.mix-item-menu').on('click', 'button', function() {
+					var filterValue = $(this).attr('data-filter');
+					$grid.isotope({
+						filter: filterValue
+					});
+                    var $blogGrid = $('.blog-masonry').isotope({
+                        filter: filterValue
+                    });
 				});
-			});
 
-			/* filter menu active class  */
-			$('.mix-item-menu button').on('click', function(event) {
-				$(this).siblings('.active').removeClass('active');
-				$(this).addClass('active');
-				event.preventDefault();
-			});
+				/* filter menu active class  */
+				$('.mix-item-menu button').on('click', function(event) {
+					$(this).siblings('.active').removeClass('active');
+					$(this).addClass('active');
+					event.preventDefault();
+				});
 
-			/* Filter active */
-			var $grid = $('#gallery-masonary').isotope({
-				itemSelector: '.gallery-item',
-				percentPosition: true,
-				masonry: {
-					columnWidth: '.gallery-item',
-				}
-			});
+				/* Filter active for Projects */
+				var $grid = $('#gallery-masonary').isotope({
+					itemSelector: '.gallery-item',
+					percentPosition: true,
+					masonry: {
+						columnWidth: '.gallery-item',
+					}
+				});
 
-			/* Filter active */
-			$('.blog-masonry').isotope({
-				itemSelector: '.blog-item',
-				percentPosition: true,
-				masonry: {
-					columnWidth: '.blog-item',
-				}
-			});
+				/* Filter active for Blog */
+				$('.blog-masonry').isotope({
+					itemSelector: '.blog-item',
+					percentPosition: true,
+					masonry: {
+						columnWidth: '.blog-item',
+					}
+				});
 
-		});
+			});
+		}
 
 
 		/* ==================================================
 		    # Fun Factor Init
 		===============================================*/
-		$('.timer').countTo();
-		$('.fun-fact').appear(function() {
+		if (typeof $.fn.countTo === "function") {
 			$('.timer').countTo();
-		}, {
-			accY: -100
-		});
+			$('.fun-fact').appear(function() {
+				$('.timer').countTo();
+			}, {
+				accY: -100
+			});
+		}
 
 
 		/* ==================================================
 		    # Side Navbar
 		===============================================*/
-		var t1 = new TimelineMax({
-			paused: true
-		});
+		if (typeof TimelineMax !== "undefined") {
+			var t1 = new TimelineMax({
+				paused: true
+			});
 
-		t1.to(".nav-side", 1, {
-			width: "45%",
-			ease: Expo.easeInOut,
-		});
+			t1.to(".nav-side", 1, {
+				width: "45%",
+				ease: Expo.easeInOut,
+			});
 
-		t1.staggerTo(".nav-item > a", 0.6, {
-			top: "0px",
-			ease: Expo.easeInOut
-		}, 0.1, "-=0.8");
+			t1.staggerTo(".nav-item > a", 0.6, {
+				top: "0px",
+				ease: Expo.easeInOut
+			}, 0.1, "-=0.8");
 
-		t1.staggerTo(".nav-item a.dropdown-toggle", 0.6, {
-			top: "5px",
-			ease: Expo.easeInOut
-		}, 0.1, "-=0.6");
+			t1.staggerTo(".nav-item a.dropdown-toggle", 0.6, {
+				top: "5px",
+				ease: Expo.easeInOut
+			}, 0.1, "-=0.6");
 
-		t1.reverse();
-		$(document).on("click", ".nav-toggle", function() {
-			t1.reversed(!t1.reversed());
-		});
+			t1.reverse();
+			$(document).on("click", ".nav-toggle", function() {
+				t1.reversed(!t1.reversed());
+			});
 
-		$(document).on("click", ".nav-item .smooth-menu", function() {
-			t1.reversed(!t1.reversed());
-		});
+			$(document).on("click", ".nav-item .smooth-menu", function() {
+				t1.reversed(!t1.reversed());
+			});
+		}
 
 
 		/* ==================================================
@@ -153,76 +168,65 @@
 		/* ==================================================
             # Testimonials Carousel
          ===============================================*/
-		const testimonialCarousel = new Swiper(".testimonial-carousel", {
-			// Optional parameters
-			direction: "horizontal",
-			loop: true,
-			autoplay: true,
-
-			// And if we need scrollbar
-			/*scrollbar: {
-            el: '.swiper-scrollbar',
-          },*/
-		});
+		if (typeof Swiper !== "undefined" && $(".testimonial-carousel").length > 0) {
+			const testimonialCarousel = new Swiper(".testimonial-carousel", {
+				direction: "horizontal",
+				loop: true,
+				autoplay: true,
+			});
+		}
 
 
 		/* ==================================================
 		    # Brand Carousel
 		 ===============================================*/
-		const brand5col = new Swiper(".brand5col", {
-			// Optional parameters
-			loop: true,
-			slidesPerView: 2,
-			spaceBetween: 30,
-			autoplay: false,
-			breakpoints: {
-				768: {
-					slidesPerView: 3,
-					spaceBetween: 40,
+		if (typeof Swiper !== "undefined" && $(".brand5col").length > 0) {
+			const brand5col = new Swiper(".brand5col", {
+				loop: true,
+				slidesPerView: 2,
+				spaceBetween: 30,
+				autoplay: false,
+				breakpoints: {
+					768: {
+						slidesPerView: 3,
+						spaceBetween: 40,
+					},
+					992: {
+						slidesPerView: 4,
+						spaceBetween: 60,
+					},
+					1199: {
+						slidesPerView: 5,
+						spaceBetween: 90,
+					}
 				},
-				992: {
-					slidesPerView: 4,
-					spaceBetween: 60,
-				},
-				1199: {
-					slidesPerView: 5,
-					spaceBetween: 90,
-				}
-			},
-		});
+			});
+		}
 
 
 		/* ==================================================
             # Services Carousel
          ===============================================*/
-		const bannerStyleOne = new Swiper(".services-style-two-carousel", {
-			// Optional parameters
-			direction: "horizontal",
-			loop: true,
-			autoplay: true,
-			effect: "fade",
-			fadeEffect: {
-				crossFade: true
-			},
-
-			// If we need pagination
-			pagination: {
-				el: '.swiper-pagination',
-				type: 'bullets',
-				clickable: true,
-			},
-
-			// Navigation arrows
-			navigation: {
-				nextEl: ".services-button-next",
-				prevEl: ".services-button-prev"
-			}
-
-			// And if we need scrollbar
-			/*scrollbar: {
-            el: '.swiper-scrollbar',
-          },*/
-		});
+		if (typeof Swiper !== "undefined" && $(".services-style-two-carousel").length > 0) {
+			const bannerStyleOne = new Swiper(".services-style-two-carousel", {
+				direction: "horizontal",
+				loop: true,
+				autoplay: true,
+				effect: "fade",
+				fadeEffect: {
+					crossFade: true
+				},
+				pagination: {
+					el: '.swiper-pagination',
+					type: 'bullets',
+					clickable: true,
+				},
+				navigation: {
+					nextEl: ".services-button-next",
+					prevEl: ".services-button-prev"
+				}
+			});
+		}
 
 
 		/* ==================================================
@@ -271,10 +275,8 @@
 		$(window).on('load', function() {
 			$('#ventix-preloader').addClass('loaded');
 			$("#loading").fadeOut(500);
-			// Una vez haya terminado el preloader aparezca el scroll
 
 			if ($('#ventix-preloader').hasClass('loaded')) {
-				// Es para que una vez que se haya ido el preloader se elimine toda la seccion preloader
 				$('#preloader').delay(900).queue(function() {
 					$(this).remove();
 				});
