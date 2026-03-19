@@ -867,7 +867,13 @@
                             <div class="pf-item-info">
                                 <div class="content-info">
                                     <span>IoT & Mobile</span>
-                                    <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal">AERIS - Air Quality Monitoring System</a></h2>
+                                    <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal" 
+                                        data-title="AERIS - Air Quality Monitoring" 
+                                        data-category="IoT & Mobile" 
+                                        data-image="assets/img/projects/aeris.jpg"
+                                        data-desc="Aeris project is about measuring air quality via a mobile application, our device measures in real time the temperature, humidity and smoke present in the environment and displays them on the application."
+                                        data-tech="Flutter,Firebase,Arduino,ESP32"
+                                        data-live="#" data-github="#">AERIS - Air Quality Monitoring System</a></h2>
                                 </div>
                             </div>
                         </div>
@@ -882,7 +888,13 @@
                             <div class="pf-item-info">
                                 <div class="content-info">
                                     <span>Web Application</span>
-                                    <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal">StageApp - Internship Management</a></h2>
+                                    <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal"
+                                        data-title="StageApp - Internship Management"
+                                        data-category="Web Application"
+                                        data-image="assets/img/projects/stageapp.jpg"
+                                        data-desc="StageApp is a web platform designed to streamline internship management for students and institutions, allowing for easy tracking and evaluation of internships."
+                                        data-tech="React,Node.js,Express,MySQL"
+                                        data-live="#" data-github="#">StageApp - Internship Management</a></h2>
                                 </div>
                             </div>
                         </div>
@@ -897,7 +909,13 @@
                             <div class="pf-item-info">
                                 <div class="content-info">
                                     <span>Web Application</span>
-                                    <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal">Foodo - Stock Management System</a></h2>
+                                    <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal"
+                                        data-title="Foodo - Stock Management System"
+                                        data-category="Web Application"
+                                        data-image="assets/img/projects/foodo.jpg"
+                                        data-desc="Foodo is a simple yet powerful stock management system built to help businesses track their inventory and sales efficiently."
+                                        data-tech="Laravel,PHP,MySQL,Bootstrap"
+                                        data-live="#" data-github="#">Foodo - Stock Management System</a></h2>
                                 </div>
                             </div>
                         </div>
@@ -1454,7 +1472,41 @@
     <script src="assets/js/ScrollTrigger.min.js"></script>
     <script src="assets/js/TweenMax.min.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/project-modal.js"></script>
     <script src="assets/js/dynamic-blog.js"></script>
+
+    <!-- Project Single Modal -->
+    <div class="modal fade" id="projectSingleModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content project-modal">
+                <div class="modal-header project-modal-header">
+                    <h5 class="modal-title" id="p-modal-title-top">Project Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body project-modal-body">
+                    <div class="row">
+                        <div class="col-lg-7">
+                            <img src="" id="p-modal-image" class="project-modal-img" alt="Project Image">
+                        </div>
+                        <div class="col-lg-5">
+                            <span class="project-modal-category" id="p-modal-category">Category</span>
+                            <h2 class="project-modal-title" id="p-modal-title">Project Title</h2>
+                            <p class="project-modal-desc" id="p-modal-desc">
+                                Project description goes here...
+                            </p>
+                            <div class="project-tech-tags" id="p-modal-tech">
+                                <!-- Tech tags will be injected here -->
+                            </div>
+                            <div class="project-modal-footer">
+                                <a href="#" id="p-modal-live" class="btn-project-link" target="_blank">Live Demo</a>
+                                <a href="#" id="p-modal-github" class="btn-github-link" target="_blank">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- Auth Modal -->
     <div id="auth-modal" class="auth-modal">

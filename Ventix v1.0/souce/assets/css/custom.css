@@ -110,3 +110,105 @@
     cursor: pointer;
     margin-left: 15px;
 }
+
+/* Professional Project Modal */
+.modal-content.project-modal {
+    background: rgba(25, 25, 25, 0.95);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    color: #fff;
+}
+
+.modal-header.project-modal-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 25px 30px;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+.modal-body.project-modal-body {
+    padding: 30px;
+}
+
+.project-modal-img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.project-modal-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.project-modal-category {
+    color: #2667FF;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.project-modal-desc {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.project-tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.tech-tag {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 13px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.project-modal-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn-project-link {
+    background: #2667FF;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-project-link:hover {
+    background: #fff;
+    color: #2667FF;
+}
+
+.btn-github-link {
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-github-link:hover {
+    background: #fff;
+    color: #111;
+}
+
