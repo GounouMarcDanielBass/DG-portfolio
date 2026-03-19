@@ -112,8 +112,11 @@
                         <li>
                             <a class="smooth-menu" href="#contact">contact</a>
                         </li>
-                        <li class="auth-menu">
+                        <li class="auth-menu" id="auth-btn-container">
                             <a id="auth-button" href="javascript:void(0)" onclick="toggleAuthModal()">Login / Sign Up</a>
+                        </li>
+                        <li class="auth-menu" id="user-initials-container" style="display: none;">
+                            <div class="user-initials" id="user-initials-text" onclick="window.location.href='settings.html'">MD</div>
                         </li>
                     </ul>
                 </div><!-- /.navbar-collapse -->
@@ -1488,6 +1491,10 @@
             </div>
         </div>
     </div>
+
+    <!-- Supabase JS Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="assets/js/auth.js"></script>
 
     <script>
         function toggleAuthModal() {
