@@ -25,6 +25,7 @@
     <link href="assets/css/unit-test.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
     <link href="style.css" rel="stylesheet">
+    <link href="assets/css/custom.css" rel="stylesheet">
     <!-- ========== End Stylesheet ========== -->
 
     <!--[if lte IE 9]>
@@ -110,6 +111,9 @@
                         </li>
                         <li>
                             <a class="smooth-menu" href="#contact">contact</a>
+                        </li>
+                        <li class="auth-menu">
+                            <a id="auth-button" href="javascript:void(0)" onclick="toggleAuthModal()">Login / Sign Up</a>
                         </li>
                     </ul>
                 </div><!-- /.navbar-collapse -->
@@ -1451,6 +1455,61 @@
     <script src="assets/js/TweenMax.min.js"></script>
     <script src="assets/js/main.js"></script>
     <script src="assets/js/dynamic-blog.js"></script>
+
+    <!-- Auth Modal -->
+    <div id="auth-modal" class="auth-modal">
+        <div class="auth-modal-content">
+            <span class="close" onclick="toggleAuthModal()">&times;</span>
+            <div id="login-form">
+                <h3>Login</h3>
+                <div class="form-group">
+                    <input type="email" id="login-email" placeholder="Email">
+                </div>
+                <div class="form-group">
+                    <input type="password" id="login-password" placeholder="Password">
+                </div>
+                <button onclick="handleLogin()">Login</button>
+                <div class="switch-auth">
+                    Don't have an account? <a href="javascript:void(0)" onclick="switchAuth('signup')">Sign Up</a>
+                </div>
+            </div>
+            <div id="signup-form" style="display: none;">
+                <h3>Sign Up</h3>
+                <div class="form-group">
+                    <input type="text" id="signup-name" placeholder="Full Name">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="signup-email" placeholder="Email">
+                </div>
+                <div class="form-group">
+                    <input type="password" id="signup-password" placeholder="Password">
+                </div>
+                <button onclick="handleSignup()">Create Account</button>
+                <div class="switch-auth">
+                    Already have an account? <a href="javascript:void(0)" onclick="switchAuth('login')">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleAuthModal() {
+            const modal = document.getElementById('auth-modal');
+            modal.style.display = modal.style.display === 'block' ? 'none' : 'block';
+        }
+
+        function switchAuth(type) {
+            document.getElementById('login-form').style.display = type === 'login' ? 'block' : 'none';
+            document.getElementById('signup-form').style.display = type === 'signup' ? 'block' : 'none';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('auth-modal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
 
 </body>
 

@@ -1,0 +1,112 @@
+/* Custom Styles for Marc Daniel Portfolio */
+
+/* Auth Button in Header */
+.auth-menu a#auth-button {
+    background: #2667FF; /* Main template color */
+    color: #fff !important;
+    padding: 10px 25px !important;
+    border-radius: 50px;
+    margin-left: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.auth-menu a#auth-button:hover {
+    background: #fff;
+    color: #2667FF !important;
+}
+
+/* Auth Modal Styles */
+.auth-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    backdrop-filter: blur(5px);
+}
+
+.auth-modal-content {
+    background-color: #1d1d1d;
+    margin: 10% auto;
+    padding: 40px;
+    border: 1px solid #333;
+    width: 90%;
+    max-width: 450px;
+    border-radius: 15px;
+    position: relative;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.5);
+}
+
+.auth-modal-content h3 {
+    color: #fff;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.auth-modal-content .form-group {
+    margin-bottom: 20px;
+}
+
+.auth-modal-content input {
+    background: #252525;
+    border: 1px solid #333;
+    color: #fff;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.auth-modal-content button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #2667FF;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-modal-content button:hover {
+    background: #1a4bc1;
+}
+
+.auth-modal-content .close {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #888;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.auth-modal-content .switch-auth {
+    text-align: center;
+    margin-top: 20px;
+    color: #888;
+}
+
+.auth-modal-content .switch-auth a {
+    color: #2667FF;
+    text-decoration: none;
+}
+
+/* User Initials Circle */
+.user-initials {
+    width: 40px;
+    height: 40px;
+    background: #2667FF;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 15px;
+}
