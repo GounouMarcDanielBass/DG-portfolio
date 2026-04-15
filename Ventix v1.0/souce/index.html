@@ -9,7 +9,7 @@
     <meta name="description" content="Ventix - Personal Portfolio Template">
 
     <!-- ========== Page Title ========== -->
-    <title>Ventix - Personal Portfolio Template</title>
+    <title>Gounou Marc Daniel - Portfolio</title>
 
     <!-- ========== Favicon Icon ========== -->
     <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
@@ -25,6 +25,7 @@
     <link href="assets/css/unit-test.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
     <link href="style.css" rel="stylesheet">
+    <link href="assets/css/custom.css" rel="stylesheet">
     <!-- ========== End Stylesheet ========== -->
 
     <!--[if lte IE 9]>
@@ -33,7 +34,7 @@
 
 </head>
 
-<body class="bg-dark home-vcard bg-fixed" style="background-image: url(assets/img/shape/banner-1.png);">
+<body class="bg-dark onepage-version bg-fixed" style="background-image: url(assets/img/shape/banner-1.png);">
 
     <!-- Start Preloader 
     ============================================= -->
@@ -62,14 +63,16 @@
     </div>
     <!-- End Preloader -->
 
+
     <!-- Header 
     ============================================= -->
     <header>
         <!-- Start Navigation -->
-        <nav class="navbar mobile-sidenav onepage-menu mobile-nav-only attr-border navbar-sticky navbar-default validnavs navbar-fixed dark no-background">
+        <nav
+            class="navbar mobile-sidenav onepage-menu mobile-nav-only attr-border navbar-sticky navbar-default validnavs navbar-fixed dark no-background">
 
 
-            <div class="container d-flex justify-content-between align-items-center">            
+            <div class="container d-flex justify-content-between align-items-center">
 
                 <!-- Start Header Navigation -->
                 <div class="navbar-header">
@@ -89,16 +92,16 @@
                     <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
                         <i class="fa fa-times"></i>
                     </button>
-                    
+
                     <ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
                         <li>
                             <a class="smooth-menu" href="#home">Home</a>
                         </li>
                         <li>
-                            <a class="smooth-menu" href="#about">About</a>
+                            <a class="smooth-menu" href="#services">Services</a>
                         </li>
                         <li>
-                            <a class="smooth-menu" href="#services">Services</a>
+                            <a class="smooth-menu" href="#about">About</a>
                         </li>
                         <li>
                             <a class="smooth-menu" href="#portfolio">Portfolio</a>
@@ -109,11 +112,17 @@
                         <li>
                             <a class="smooth-menu" href="#contact">contact</a>
                         </li>
+                        <li class="auth-menu" id="auth-btn-container">
+                            <a id="auth-button" href="javascript:void(0)" onclick="toggleAuthModal()">Login / Sign Up</a>
+                        </li>
+                        <li class="auth-menu" id="user-initials-container" style="display: none;">
+                            <div class="user-initials" id="user-initials-text" onclick="window.location.href='settings.html'">MD</div>
+                        </li>
                     </ul>
                 </div><!-- /.navbar-collapse -->
 
                 <!-- Main Nav -->
-            </div>   
+            </div>
             <!-- Overlay screen for menu -->
             <div class="overlay-screen"></div>
             <!-- End Overlay screen for menu -->
@@ -122,8 +131,7 @@
     </header>
     <!-- End Header -->
 
-
-    <div class="main-wrapper"  data-enter="fadeInLeft" data-exit>
+    <div class="main-wrapper">
         <!-- Start Side Navbar 
         ============================================= -->
         <div class="side-navbar-items">
@@ -141,11 +149,14 @@
                         <label for="toggle" class="share-button">
                             <i class="fas fa-plus"></i>
                         </label>
-                        <a href="#" class="share-icon facebook">
-                            <i class="fab fa-facebook-f"></i>
+                        <a href="https://linkedin.com/in/gounou-marc-daniel" target="_blank" class="share-icon linkedin">
+                            <i class="fab fa-linkedin-in"></i>
                         </a>
-                        <a href="#" class="share-icon twitter">
-                            <i class="fab fa-twitter"></i>
+                        <a href="https://github.com/GounouMarcDanielBass" target="_blank" class="share-icon github">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://wa.me/237695469798" target="_blank" class="share-icon whatsapp">
+                            <i class="fab fa-whatsapp"></i>
                         </a>
                         <a href="#" class="share-icon instagram">
                             <i class="fab fa-instagram"></i>
@@ -153,7 +164,7 @@
                     </div>
                 </div>
             </div>
-        
+
             <div class="container">
                 <div class="nav-side">
                     <div class="nav-items simple-menu">
@@ -161,19 +172,8 @@
                         <div class="nav-toggle"><i class="fas fa-times"></i></div>
 
 
-                        <div class="nav-item dropdown">
+                        <div class="nav-item">
                             <a class="smooth-menu" href="#home">Home</a>
-                            <a class="dropdown-toggle" href="#"><i class="fas fa-plus"></i></a>
-                            <ul class="dropdown-menu">
-                                <li><a href="index.html">Home vCard</a></li>
-                                <li><a href="index-onepage.html">Home Onepage</a></li>
-                                <li><a href="index-light.html">Home vCard Light</a></li>
-                                <li><a href="index-light-onepage.html">Home Onepage Light</a></li>
-                                <li><a href="index-2.html">Home Two vCard</a></li>
-                                <li><a href="index-2-onepage.html">Home Two Onepage</a></li>
-                                <li><a href="index-2-light.html">Home Two vCard Light</a></li>
-                                <li><a href="index-2-onepage-light.html">Home Two Onepage Light</a></li>
-                            </ul>
                             <div class="nav-item-wrapper"></div>
                         </div>
                         <div class="nav-item">
@@ -203,873 +203,199 @@
         </div>
         <!-- End Side Navbar -->
 
-        <!-- Start Main Area
+        <!-- Start Banner
         ============================================= -->
-        <div class="main-content-area">
-
-        
-
-            <!-- Signle Item -->
-            <div class="section-item animated" id="home">
-                <div class="banner-style-one-area default-padding">
-
-
-                    <div class="container">
-                        <div class="banner-top">
-                            <div class="row align-center">
-                                <div class="col-lg-7 pr-50 pr-md-15 pr-xs-15">
-                                    <div class="information">
-                                        <div class="content">
-                                            <h2>Hey <img src="assets/img/shape/harnd.png" alt="image not found"> , I'm <br>Richard Brian</h2>
-                                            <p>
-                                                I'm creative designer based in USA, and I'm <br> very passionate and dedicated to my work. Say Hello 
-                                            </p>
-                                            <a href="#contact" class="btn-standard mt-10 smooth-menu">Hire me Now</a>
-                                        </div>
-                                        <div class="profile-grid">
-                                            <ul>
-                                                <li>
-                                                    <a class="smooth-menu" href="#services">
-                                                        Services
-                                                        <div class="icon-list">
-                                                            <img src="assets/img/icon/figma.png" alt="Image not Found">
-                                                            <img src="assets/img/icon/wordpress.png" alt="Image not Found">
-                                                        </div>
-                                                    </a>
-                                                </li>
-                                                <li>
-                                                    <a class="smooth-menu" href="#portfolio">
-                                                        Projects
-                                                        <img src="assets/img/shape/laptop.png" alt="Image Not Found">
-                                                    </a>
-                                                </li>
-                                                <li>
-                                                    <a class="smooth-menu" href="#about">
-                                                        About
-                                                        <strong>A</strong>
-                                                    </a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-lg-5">
-                                    <div class="thumb">
-                                        <img src="assets/img/illustration/1.png" alt="Image Not Found">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <!-- End Signle Item -->
-
-            <!-- Signle Item -->
-            <div class="section-item" id="about">
-                <div class="about-style-one-area default-padding">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-lg-5">
-                                <div class="about-style-one-thumb">
-                                    <img src="assets/img/illustration/2.jpg" alt="Image Not found">
-                                    <div class="curve-text">
-                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" version="1.1">
-                                            <path id="textPath" d="M 0,75 a 75,75 0 1,1 0,1 z"></path>
-                                            <text><textPath href="#textPath">Years of experience</textPath></text>
-                                        </svg>
-                                        <h4>18</h4>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-6 offset-lg-1 mt-50">
-                                <div class="about-style-one-info">
-                                    <h3 class="sub-title">About Me</h3>
-                                    <h2 class="title">I can develop <br> that help people</h2>
+        <div id="home" class="banner-style-one-area default-padding">
+            <div class="container">
+                <div class="banner-top">
+                    <div class="row align-center">
+                        <div class="col-lg-7 pr-50 pr-md-15 pr-xs-15">
+                            <div class="information">
+                                <div class="content">
+                                    <h2>Hey <img src="assets/img/shape/harnd.png" alt="Hand waving"> , I'm <br>GOUNOU
+                                        MARC DANIEL</h2>
+                                    <h4 style="color: #fff; margin-bottom: 20px; font-weight: 500;">AI & Software
+                                        Engineer | Fullstack & Mobile Developer</h4>
                                     <p>
-                                        I'm creative designer based in USA, and I'm very passionate and dedicated to my work. Since all Weblium templates are developed on the basis of a deep study of the niche and harmoniously combine the most current trends in web design, sometimes it’s enough to simply choose a template, add your own unique content and get a beautiful website with the perfect navigation for your type of busin.
+                                        I am a motivated Software Engineering graduate with strong experience in AI and
+                                        mobile development. I also use AI technologies to satisfy my customers and solve
+                                        real-world problems.
                                     </p>
-                                    <!-- Single Item -->
-                                    <div class="about-item">
-                                        <h3><i class="fas fa-user"></i> Biography</h3>
-                                        <ul class="biography-table">
-                                            <li>
-                                                <h5>Name</h5>
-                                                <p>
-                                                    Md Sohag Miah
-                                                </p>
-                                            </li>
-                                            <li>
-                                                <h5>Birthday</h5>
-                                                <p>
-                                                    24 March, 1994
-                                                </p>
-                                            </li>
-                                            <li>
-                                                <h5>Email</h5>
-                                                <p>
-                                                    richard@hello.com
-                                                </p>
-                                            </li>
-                                            <li>
-                                                <h5>Skype</h5>
-                                                <p>
-                                                    program540
-                                                </p>
-                                            </li>
-                                        </ul>
-                                    </div>
-                                    <!-- End Single Item -->
-
-                                    <!-- Single Item -->
-                                    <div class="about-item">
-                                        <h3><i class="fas fa-rocket"></i> Personal Skill</h3>
-                                        <ul class="skill-items mt-10">
-                                            <li>
-                                                <div class="icon">
-                                                    <i class="fab fa-laravel"></i>
-                                                </div>
-                                                <div class="content">
-                                                    <span>75%</span>
-                                                    <h5>Object oriented programming</h5>
-                                                </div>
-                                            </li>
-                                            <li>
-                                                <div class="icon">
-                                                    <i class="fab fa-react"></i>
-                                                </div>
-                                                <div class="content">
-                                                    <span>90%</span>
-                                                    <h5>Front-End with React</h5>
-                                                </div>
-                                            </li>
-                                            <li>
-                                                <div class="icon">
-                                                    <i class="fab fa-html5"></i>
-                                                </div>
-                                                <div class="content">
-                                                    <span>89%</span>
-                                                    <h5>Advance frontend development</h5>
-                                                </div>
-                                            </li>
-                                        </ul>
-                                    </div>
-                                    <!-- End Single Item -->
-
-                                    <!-- Single Item -->
-                                    <div class="about-item">
-                                        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
-                                        <ul class="education-table">
-                                            <li>
-                                                <h4>AS - Science &amp; Information</h4>
-                                                <h5>SuperKing College</h5>
-                                                <span>2001 - 2005</span>
-                                                <p>
-                                                    The training provided by universities in order to prepare people to work in various sectors of the economy or areas of culture. 
-                                                </p>
-                                            </li>
-                                            <li>
-                                                <h4>Sr. Software Engineer</h4>
-                                                <h5>Google Out Tech</h5>
-                                                <span>2017 - Present</span>
-                                                <p>
-                                                    The training provided by universities in order to prepare people to work in various sectors of the economy or areas of culture. 
-                                                </p>
-                                            </li>
-                                        </ul>
-                                    </div>
-                                    <!-- End Single Item -->
-
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <!-- End Signle Item -->
-
-            <!-- Signle Item -->
-            <div class="section-item" id="services">
-                <div class="services-style-one-area pt-120 pt-xs-50 pb-70 pb-xs-0">
-
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-lg-8 offset-lg-2">
-                                <div class="site-heading text-center">
-                                    <h4 class="sub-title">What i do</h4>
-                                    <h2 class="title">My Specializations</h2>
-                                    <div class="devider"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="container">
-                        <div class="row">
-                            <!-- Single Item -->
-                            <div class="service-style-one col-lg-6 col-md-6">
-                                <div class="service-style-one-item">
-                                    <div class="thumb">
-                                        <img src="assets/img/icon/web-design.png" alt="Icon">
-                                    </div>
-                                    <div class="info">
-                                        <h4><a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal">Website design</a></h4>
-                                        <p>
-                                            Continue indulged speaking the was horrible for domestic position. Seeing get rather her you not esteem men settle is genius take excuse. Deal say over you age comparison new ham melancholy.
-                                        </p>
-                                        <div class="bottom">
-                                            <span>28 Projects</span>
-                                            <a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal"><i class="fas fa-arrow-right"></i></a>
-                                        </div>
+                                    <div class="d-flex align-items-center mt-30">
+                                        <a href="#portfolio" class="btn-standard smooth-menu">View Projects</a>
+                                        <a href="#" class="btn-standard smooth-menu"
+                                            style="margin-left: 15px; background: transparent; border: 2px solid var(--color-primary); color: #fff;">Download
+                                            CV</a>
                                     </div>
                                 </div>
-                            </div>
-                            <!-- End Single Item -->
-                            <!-- Single Item -->
-                            <div class="service-style-one col-lg-6 col-md-6">
-                                <div class="service-style-one-item">
-                                    <div class="thumb">
-                                        <img src="assets/img/icon/app-development.png" alt="Icon">
-                                    </div>
-                                    <div class="info">
-                                        <h4><a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal">App Development</a></h4>
-                                        <p>
-                                            Continue indulged speaking the was horrible for domestic position. Seeing get rather her you not esteem men settle is genius take excuse. Deal say over you age comparison new ham melancholy.
-                                        </p>
-                                        <div class="bottom">
-                                            <span>1K Projects</span>
-                                            <a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal"><i class="fas fa-arrow-right"></i></a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Item -->
-                            <!-- Single Item -->
-                            <div class="service-style-one col-lg-6 col-md-6">
-                                <div class="service-style-one-item">
-                                    <div class="thumb">
-                                        <img src="assets/img/icon/camera.png" alt="Icon">
-                                    </div>
-                                    <div class="info">
-                                        <h4><a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal">UX/UI Design</a></h4>
-                                        <p>
-                                            Continue indulged speaking the was horrible for domestic position. Seeing get rather her you not esteem men settle is genius take excuse. Deal say over you age comparison new ham melancholy.
-                                        </p>
-                                        <div class="bottom">
-                                            <span>74 Projects</span>
-                                            <a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal"><i class="fas fa-arrow-right"></i></a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Item -->
-                            <!-- Single Item -->
-                            <div class="service-style-one col-lg-6 col-md-6">
-                                <div class="service-style-one-item button">
-                                    <a class="hire-btn" href="#">hire me</a>
-                                </div>
-                            </div>
-                            <!-- End Single Item -->
-                        </div>
-                    </div>
-                </div>
-                <!-- End Service -->
-
-                <!-- Start Pricing -->
-                <div class="pricing-style-one-area default-padding-bottom">
-                    <div class="container">
-                        <div class="row align-center">
-                            <div class="col-lg-12 col-xl-4">
-                                <div class="pricing-left">
-                                    <h4 class="sub-title">Pricing</h4>
-                                    <h2 class="title">The best pricing plans</h2>
-                                    <ul class="list-rating mt-50">
+                                <div class="profile-grid">
+                                    <ul>
                                         <li>
-                                            Seller communication level
-                                            <div class="rating">
-                                                <i class="fas fa-star"></i> 4.9
-                                            </div>
+                                            <a class="smooth-menu" href="#services">
+                                                Services
+                                                <div class="icon-list">
+                                                    <img src="assets/img/icon/figma.png" alt="Image not Found">
+                                                    <img src="assets/img/icon/wordpress.png" alt="Image not Found">
+                                                </div>
+                                            </a>
                                         </li>
                                         <li>
-                                            Recommend to a friend
-                                            <div class="rating">
-                                                <i class="fas fa-star"></i> 5
-                                            </div>
+                                            <a class="smooth-menu" href="#portfolio">
+                                                Projects
+                                                <img src="assets/img/shape/laptop.png" alt="Image Not Found">
+                                            </a>
                                         </li>
                                         <li>
-                                            Deliver on time
-                                            <div class="rating">
-                                                <i class="fas fa-star"></i> 5
-                                            </div>
+                                            <a class="smooth-menu" href="#about">
+                                                About
+                                                <strong>A</strong>
+                                            </a>
                                         </li>
                                     </ul>
                                 </div>
                             </div>
-                            <div class="col-lg-12 col-xl-7 offset-xl-1">
-                                <div class="pricing-style-one-items">
-
-                                    <div class="nav nav-tabs pricing-tab-navs" id="nav-tab" role="tablist">
-                                        <button class="nav-link active" id="nav-id-1" data-bs-toggle="tab" data-bs-target="#tab1" type="button" role="tab" aria-controls="tab1" aria-selected="true">
-                                            <span>Monthly</span>
-                                        </button>
-                                        <button class="nav-link" id="nav-id-2" data-bs-toggle="tab" data-bs-target="#tab2" type="button" role="tab" aria-controls="tab2" aria-selected="false">
-                                            <span>Yearly</span>
-                                        </button>
-                                    </div>
-
-                                    <div class="tab-content pricing-tab-content" id="nav-tabContent">
-
-                                        <!-- Tab Single Item -->
-                                        <div class="tab-pane fade show active" id="tab1" role="tabpanel" aria-labelledby="nav-id-1">
-                                            <div class="row">
-                                                <!-- Single Item -->
-                                                <div class="col-lg-6 col-md-6">
-                                                    <div class="pricing-style-one">
-                                                        <i class="fab fa-wordpress"></i>
-                                                        <h4>WordPress Development</h4>
-                                                        <ul>
-                                                            <li>1 Page with Elementor</li>
-                                                            <li>Design Customization</li>
-                                                            <li>Responsive Design</li>
-                                                        </ul>
-                                                        <div class="price">
-                                                            <h2><sup>$</sup>48</h2>
-                                                        </div>
-                                                        <a class="btn mt-25 btn-sm circle btn-border light" href="#contact">Order Now</a>
-                                                    </div>
-                                                </div>
-                                                <!-- End Single Item -->
-                                                <!-- Single Item -->
-                                                <div class="col-lg-6 col-md-6">
-                                                    <div class="pricing-style-one active">
-                                                        <i class="fab fa-react"></i>
-                                                        <h4>Static frontend design</h4>
-                                                        <ul>
-                                                            <li>2 Page with React JS</li>
-                                                            <li>Design implement</li>
-                                                            <li>Responsive Design</li>
-                                                        </ul>
-                                                        <div class="price">
-                                                            <h2><sup>$</sup>24</h2>
-                                                        </div>
-                                                        <a class="btn mt-25 btn-sm circle btn-dark" href="#contact">Order Now</a>
-                                                    </div>
-                                                </div>
-                                                <!-- End Single Item -->
-                                            </div>
-                                        </div>
-                                        <!-- End Tab Single Item -->
-                    
-                                        <!-- Tab Single Item -->
-                                        <div class="tab-pane fade" id="tab2" role="tabpanel" aria-labelledby="nav-id-2">
-                                            <div class="row">
-                                                <!-- Single Item -->
-                                                <div class="col-lg-6 col-md-6">
-                                                    <div class="pricing-style-one active">
-                                                        <i class="fab fa-wordpress"></i>
-                                                        <h4>WordPress Development</h4>
-                                                        <ul>
-                                                            <li>1 Page with Elementor</li>
-                                                            <li>Design Customization</li>
-                                                            <li>Responsive Design</li>
-                                                        </ul>
-                                                        <div class="price">
-                                                            <h2><sup>$</sup>157</h2>
-                                                        </div>
-                                                        <a class="btn mt-25 btn-sm circle btn-dark" href="#contact">Order Now</a>
-                                                    </div>
-                                                </div>
-                                                <!-- End Single Item -->
-                                                <!-- Single Item -->
-                                                <div class="col-lg-6 col-md-6">
-                                                    <div class="pricing-style-one">
-                                                        <i class="fab fa-react"></i>
-                                                        <h4>Static frontend design</h4>
-                                                        <ul>
-                                                            <li>2 Page with React JS</li>
-                                                            <li>Design implement</li>
-                                                            <li>Responsive Design</li>
-                                                        </ul>
-                                                        <div class="price">
-                                                            <h2><sup>$</sup>65</h2>
-                                                        </div>
-                                                        <a class="btn mt-25 btn-sm circle btn-border light" href="#contact">Order Now</a>
-                                                    </div>
-                                                </div>
-                                                <!-- End Single Item -->
-                                            </div>
-                                        </div>
-                                        <!-- End Tab Single Item -->
-                                    </div>
-                                </div>
-                            </div>
                         </div>
-                    </div>
-                </div>
-                <!-- End Pricing -->
-
-
-            </div>
-            <!-- End Signle Item -->
-
-            <!-- Signle Item -->
-            <div class="section-item" id="portfolio">
-                <div class="project-style-one-area default-padding">
-
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-lg-8">
-                                <div class="heading-left">
-                                    <h4 class="sub-title">Recent Work</h4>
-                                    <h2 class="title">Showcasing My Projects</h2>
-                                </div>
+                        <div class="col-lg-5">
+                            <div class="thumb">
+                                <img src="assets/img/illustration/1.png" alt="Image Not Found">
                             </div>
-                        </div>
-                    </div>
-
-                    <div class="container">
-                        <div class="row mt--50">
-                            <!-- Single Item -->
-                            <div class="col-lg-6 item-center">
-                                <div class="portfolio-style-one">
-                                    <div class="thumb-zoom">
-                                        <img src="assets/img/800x800.png" alt="Image Not Found">
-                                    </div>
-                                    <div class="pf-item-info">
-                                        <div class="content-info">
-                                            <span>Marketing</span>
-                                            <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal">Photo shooting and editing</a></h2>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Item -->
-                            <!-- Single Item -->
-                            <div class="col-lg-6 item-center">
-                                <div class="portfolio-style-one">
-                                    <div class="thumb-zoom">
-                                        <img src="assets/img/800x800.png" alt="Image Not Found">
-                                    </div>
-                                    <div class="pf-item-info">
-                                        <div class="content-info">
-                                            <span>Creative</span>
-                                            <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal">Quality in industrial design</a></h2>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Item -->
-                            <!-- Single Item -->
-                            <div class="col-lg-6 item-center">
-                                <div class="portfolio-style-one">
-                                    <div class="thumb-zoom">
-                                        <img src="assets/img/800x800.png" alt="Image Not Found">
-                                    </div>
-                                    <div class="pf-item-info">
-                                        <div class="content-info">
-                                            <span>Design</span>
-                                            <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal">Blue business mockup cards</a></h2>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Item -->
-                            <!-- Single Item -->
-                            <div class="col-lg-6 item-center">
-                                <div class="portfolio-style-one">
-                                    <div class="thumb-zoom">
-                                        <img src="assets/img/800x800.png" alt="Image Not Found">
-                                    </div>
-                                    <div class="pf-item-info">
-                                        <div class="content-info">
-                                            <span>Business</span>
-                                            <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal">Simple black & white design	</a></h2>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single Item -->
-                        </div>
-                    </div>
-
-                    
-
-
-                </div>
-                <!-- End Project -->
-
-                <!-- Testimonil Start -->
-                <div class="testimonial-style-one-area default-padding-bottom">
-                    <div class="container">
-                        <div class="testimonial-style-one-box">
-
-                            <div class="row">
-                                <div class="col-lg-8 offset-lg-2">
-                                    <div class="site-heading text-center">
-                                        <h4 class="sub-title">Testimonials</h4>
-                                        <h2 class="title">Customers feedback</h2>
-                                        <div class="devider"></div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="row">
-                                <div class="col-lg-10 offset-lg-1">
-                                    <div class="testimonial-carousel text-center swiper">
-                                        <!-- Additional required wrapper -->
-                                        <div class="swiper-wrapper">
-                                            <!-- Single item -->
-                                            <div class="swiper-slide">
-                                                <div class="testimonial-style-one">
-                                                    
-                                                    <div class="item">
-                                                        <div class="thumb">
-                                                            <img src="assets/img/800x800.png" alt="Image Not Found">
-                                                        </div>
-                                                        <div class="content">
-                                                            <p>
-                                                                “Targetingconsultation discover apartments. ndulgence off under folly death wrote cause her way spite. Plan upon yet way get cold spot its week. Almost do am or limits hearts. Resolve parties but why she shewing. She sang know now always remembering to the point.”
-                                                            </p>
-                                                        </div>
-                                                        <div class="provider">
-                                                            <div class="rating">
-                                                                <i class="fas fa-star"></i>
-                                                                <i class="fas fa-star"></i>
-                                                                <i class="fas fa-star"></i>
-                                                                <i class="fas fa-star"></i>
-                                                                <i class="fas fa-star"></i>
-                                                            </div>
-                                                            <div class="info">
-                                                                <h4>Matthew J. Wyman</h4>
-                                                                <span>Senior Consultant</span>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <!-- End Single item -->
-                                            <!-- Single item -->
-                                            <div class="swiper-slide">
-                                                <div class="testimonial-style-one">
-                                                    <div class="item">
-                                                        <div class="thumb">
-                                                            <img src="assets/img/800x800.png" alt="Image Not Found">
-                                                        </div>
-                                                        <div class="content">
-                                                            <p>
-                                                                “Consultation discover apartments. ndulgence off under folly death wrote cause her way spite. Plan upon yet way get cold spot its week. Almost do am or limits hearts. Resolve parties but why she shewing. She sang know now always remembering to the point another pointing go here.”
-                                                            </p>
-                                                        </div>
-                                                        <div class="provider">
-                                                            <div class="rating">
-                                                                <i class="fas fa-star"></i>
-                                                                <i class="fas fa-star"></i>
-                                                                <i class="fas fa-star"></i>
-                                                                <i class="fas fa-star"></i>
-                                                                <i class="fas fa-star"></i>
-                                                            </div>
-                                                            <div class="info">
-                                                                <h4>Anthom Bu Spar</h4>
-                                                                <span>Marketing Manager</span>
-                                                            </div>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <!-- End Single item -->
-                                        </div>
-                
-                                    </div>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-                <!-- Testimonil End -->
-
-                <!-- Brand Start -->
-                <div class="brand-style-one-area default-padding-bottom text-center">
-                    <div class="container">
-
-                        <div class="brand-heading">
-                            <div class="row">
-                                <h3>Thrusted By <strong>10K+ </strong> Customers</h3>
-                            </div>
-                        </div>
-
-                        <div class="brand-style-one">
-                            <div class="row">
-                                <div class="col-lg-10 offset-lg-1">
-                                    <div class="brand5col swiper">
-                                        <!-- Additional required wrapper -->
-                                        <div class="swiper-wrapper align-center">
-                                            <!-- Single Item -->
-                                            <div class="swiper-slide">
-                                                <img src="assets/img/brand/1.png" alt="Thumb">
-                                            </div>
-                                            <!-- End Single Item -->
-                                            <!-- Single Item -->
-                                            <div class="swiper-slide">
-                                                <img src="assets/img/brand/2.png" alt="Thumb">
-                                            </div>
-                                            <!-- End Single Item -->
-                                            <!-- Single Item -->
-                                            <div class="swiper-slide">
-                                                <img src="assets/img/brand/4.png" alt="Thumb">
-                                            </div>
-                                            <!-- End Single Item -->
-                                            <!-- Single Item -->
-                                            <div class="swiper-slide">
-                                                <img src="assets/img/brand/5.png" alt="Thumb">
-                                            </div>
-                                            <!-- End Single Item -->
-                                            <!-- Single Item -->
-                                            <div class="swiper-slide">
-                                                <img src="assets/img/brand/3.png" alt="Thumb">
-                                            </div>
-                                            <!-- End Single Item -->
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Brand -->
-                        </div>
-
-                    </div>
-                </div>
-                <!-- Brand End -->
-
-            </div>
-            <!-- End Signle Item -->
-
-            <!-- Signle Item -->
-            <div class="section-item" id="blog">
-                <div class="home-blog default-padding bottom-less">
-
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-lg-8 offset-lg-2">
-                                <div class="site-heading text-center">
-                                    <h4 class="sub-title">News & Article</h4>
-                                    <h2 class="title">Latest from blog</h2>
-                                    <div class="devider"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="container">
-                        <div class="row">
-            
-                            <!-- Single item -->
-                            <div class="blog-style-one mb-30 col-xl-4 col-md-6">
-                                <div class="item">
-                                    <div class="thumb">
-                                        <a href="blog-single-with-sidebar.html"><img src="assets/img/800x600.png" alt="Thumb"></a>
-                                        <div class="inner-date">
-                                            <strong>24</strong> March, 2023
-                                        </div>
-                                    </div>
-                                    <div class="info">
-                                        <h4>
-                                            <a href="#">Miscovery incommode earnestly commanded if.</a>
-                                        </h4>
-                                        <div class="meta">
-                                            <ul>
-                                                <li>
-                                                    <a href="#">Md Sohag</a>
-                                                </li>
-                                                <li>
-                                                    <a href="#">16 Comments</a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single item -->
-            
-                            <!-- Single item -->
-                            <div class="blog-style-one mb-30 col-xl-4 col-md-6">
-                                <div class="item">
-                                    <div class="thumb">
-                                        <a href="blog-single-with-sidebar.html"><img src="assets/img/800x600.png" alt="Thumb"></a>
-                                        <div class="inner-date">
-                                            <strong>17</strong> April, 2023
-                                        </div>
-                                    </div>
-                                    <div class="info">
-                                        <h4>
-                                            <a href="#">Expression acceptance imprudence particular</a>
-                                        </h4>
-                                        <div class="meta">
-                                            <ul>
-                                                <li>
-                                                    <a href="#">Md Sohag</a>
-                                                </li>
-                                                <li>
-                                                    <a href="#">29 Comments</a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single item -->
-            
-                            <!-- Single item -->
-                            <div class="blog-style-one mb-30 col-xl-4 col-md-6">
-                                <div class="item">
-                                    <div class="thumb">
-                                        <a href="blog-single-with-sidebar.html"><img src="assets/img/800x600.png" alt="Thumb"></a>
-                                        <div class="inner-date">
-                                            <strong>08</strong> July, 2023
-                                        </div>
-                                    </div>
-                                    <div class="info">
-                                        <h4>
-                                            <a href="#">Bethering occurs concerns removing desirous.</a>
-                                        </h4>
-                                        <div class="meta">
-                                            <ul>
-                                                <li>
-                                                    <a href="#">Md Sohag</a>
-                                                </li>
-                                                <li>
-                                                    <a href="#">46 Comments</a>
-                                                </li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- End Single item -->
-            
-                        </div>
-                    </div>
-                    
-                </div>
-            </div>
-            <!-- End Signle Item -->
-
-            <!-- Signle Item -->
-            <div class="section-item" id="contact">
-                <div class="contact-area contact-page overflow-hidden default-padding" style="background-image: url(assets/img/shape/map-light.png);">
-                    <div class="container">
-                        <div class="row">
-                            
-            
-                            <div class="col-tact-stye-one col-lg-5 pr-50 pr-md-15 pr-xs-15">
-                                <div class="contact-style-one-info">
-                                    <div class="top-info">
-                                        <h2 class="gradient-text">Let's Talk</h2>
-                                        <div class="call">
-                                            <img src="assets/img/icon/call.png" alt="Image not Found">
-                                            <a class="phone-link" href="tel:+4733378901">+4733378901</a>
-                                        </div>
-                                    </div>
-                                    <ul class="contact-address">
-                                        <li>
-                                            <div class="info">
-                                                <h4>Location</h4>
-                                                <p>
-                                                    55 Main Street, The Grand Avenue <br> 2nd Block, New York City
-                                                </p>
-                                            </div>
-                                        </li>
-                                        <li>
-                                            <div class="info">
-                                                <h4>Official Email</h4>
-                                                <a href="mailto:info@digital.com.com">info@digital.com</a>
-                                            </div>
-                                        </li>
-                                    </ul>
-                                    <p class="copyright">
-                                        &copy; 2023 Ventix. All Rights Reserved
-                                    </p>
-                                </div>
-                            </div>
-            
-                            <div class="col-tact-stye-one col-lg-7 pl-60 pl-md-15 pl-xs-15 mt-md-50 mt-xs-50">
-                                <div class="contact-form-style-one">
-                                    <form action="assets/mail/contact.php" method="POST" class="contact-form contact-form mt-30">
-                                        <div class="row">
-                                            <div class="col-lg-12">
-                                                <div class="form-group">
-                                                    <input class="form-control" id="name" name="name" placeholder="Name" type="text">
-                                                    <span class="alert-error"></span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="row">
-                                            <div class="col-lg-6">
-                                                <div class="form-group">
-                                                    <input class="form-control" id="email" name="email" placeholder="Email*" type="email">
-                                                    <span class="alert-error"></span>
-                                                </div>
-                                            </div>
-                                            <div class="col-lg-6">
-                                                <div class="form-group">
-                                                    <input class="form-control" id="phone" name="phone" placeholder="Phone" type="text">
-                                                    <span class="alert-error"></span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="row">
-                                            <div class="col-lg-12">
-                                                <div class="form-group comments">
-                                                    <textarea class="form-control" id="comments" name="comments" placeholder="Tell Us About Project *"></textarea>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="row">
-                                            <div class="col-lg-12">
-                                                <button type="submit" name="submit" id="submit">
-                                                    <i class="fa fa-paper-plane"></i> Get in Touch
-                                                </button>
-                                            </div>
-                                        </div>
-                                        <!-- Alert Message -->
-                                        <div class="col-lg-12 alert-notification">
-                                            <div id="message" class="alert-msg"></div>
-                                        </div>
-                                    </form>
-                                </div>
-                            </div>
-            
                         </div>
                     </div>
                 </div>
             </div>
-            <!-- End Signle Item -->
+        </div>
+        <!-- End Banner -->
 
-            <!-- All Modal Single 
-            ============================================= -->
+        <!-- Start Services
+        ============================================= -->
+        <div id="services" class="services-style-one-area default-padding-top mb--50">
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="left-heading mb-50">
+                            <h4 class="sub-title">What i do</h4>
+                            <h2 class="title">My Specializations</h2>
+                            <div class="devider"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="row">
+                    <!-- Single Item -->
+                    <div class="service-style-one col-lg-6 col-md-6">
+                        <div class="service-style-one-item">
+                            <div class="thumb">
+                                <img src="assets/img/icon/web-design.png" alt="Icon">
+                            </div>
+                            <div class="info">
+                                <h4><a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal">Web Development</a></h4>
+                                <p>
+                                    Expertise in building scalable web applications using modern frameworks like React and Node.js, and robust backends with Laravel and MySQL.
+                                </p>
+                                <div class="bottom">
+                                    <span>3+ Projects</span>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal"><i
+                                            class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="service-style-one col-lg-6 col-md-6">
+                        <div class="service-style-one-item">
+                            <div class="thumb">
+                                <img src="assets/img/icon/app-development.png" alt="Icon">
+                            </div>
+                            <div class="info">
+                                <h4><a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal">Mobile Development</a></h4>
+                                <p>
+                                    Specialized in cross-platform mobile app development with Flutter and Dart, focused on seamless performance and real-time features.
+                                </p>
+                                <div class="bottom">
+                                    <span>2+ Projects</span>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal"><i
+                                            class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="service-style-one col-lg-6 col-md-6">
+                        <div class="service-style-one-item">
+                            <div class="thumb">
+                                <img src="assets/img/icon/camera.png" alt="Icon">
+                            </div>
+                            <div class="info">
+                                <h4><a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal">AI & Data Science</a></h4>
+                                <p>
+                                    Leveraging Python and cutting-edge AI technologies to solve real-world problems and provide data-driven insights for complex challenges.
+                                </p>
+                                <div class="bottom">
+                                    <span>2+ Projects</span>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal"><i
+                                            class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="service-style-one col-lg-6 col-md-6">
+                        <div class="service-style-one-item">
+                            <div class="thumb">
+                                <img src="assets/img/icon/iot.png" alt="Icon">
+                            </div>
+                            <div class="info">
+                                <h4><a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal">Embedded Systems & IoT</a></h4>
+                                <p>
+                                    Designing integrated solutions with Arduino and ESP32 hardware, like the AERIS air quality monitoring system, for environmental protection.
+                                </p>
+                                <div class="bottom">
+                                    <span>1+ Projects</span>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#serviceSingleModal"><i
+                                            class="fas fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                </div>
+            </div>
 
             <!-- Start Services Single Modal -->
             <div class="modal fade" id="serviceSingleModal" tabindex="-1" aria-hidden="true">
                 <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-xl">
                     <div class="modal-content">
-                        
+
                         <div class="modal-body">
 
                             <div class="modal-header">
-                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
                             </div>
 
                             <div class="services-details-area">
                                 <div class="container">
                                     <div class="services-details-items">
                                         <div class="row">
-                                            
+
                                             <div class="col-xl-12 services-single-content">
                                                 <div class="service-single-thumb">
                                                     <img src="assets/img/1500x800.png" alt="Thumb">
                                                 </div>
                                                 <h2>Best influencer marketing services</h2>
                                                 <p>
-                                                    We denounce with righteous indige nation and dislike men who are so beguiled and demo realized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue cannot foresee. These cases are perfectly simple and easy to distinguish. In a free hour, when our power of choice is untrammelled data structures manages data in technology.
+                                                    We denounce with righteous indige nation and dislike men who are so
+                                                    beguiled and demo realized by the charms of pleasure of the moment,
+                                                    so blinded by desire, that they cannot foresee the pain and trouble
+                                                    that are bound to ensue cannot foresee. These cases are perfectly
+                                                    simple and easy to distinguish. In a free hour, when our power of
+                                                    choice is untrammelled data structures manages data in technology.
                                                 </p>
                                                 <div class="features mt-40 mt-xs-30 mb-30 mb-xs-20">
                                                     <div class="row">
@@ -1088,7 +414,13 @@
                                                             <div class="content">
                                                                 <h3>The Challange</h3>
                                                                 <p>
-                                                                    Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias. consequatur aut perferendis doloribus.
+                                                                    Temporibus autem quibusdam et aut officiis debitis
+                                                                    aut rerum necessitatibus saepe eveniet ut et
+                                                                    voluptates repudiandae sint et molestiae non
+                                                                    recusandae. Itaque earum rerum hic tenetur a
+                                                                    sapiente delectus, ut aut reiciendis voluptatibus
+                                                                    maiores alias. consequatur aut perferendis
+                                                                    doloribus.
                                                                 </p>
                                                             </div>
                                                         </div>
@@ -1096,58 +428,115 @@
                                                 </div>
                                                 <h3>What we do?</h3>
                                                 <p>
-                                                    Nam libero tempore, cum soluta nobis est elig endi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repelle ndus. Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet ut et voluptates repudiandae sint et molestiae non recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut aut reiciendis voluptatibus maiores alias. consequatur aut perferendis doloribus asperiores repellat. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains.  pleasures have to be repudiated and annoyances accepted. 
+                                                    Nam libero tempore, cum soluta nobis est elig endi optio cumque
+                                                    nihil impedit quo minus id quod maxime placeat facere possimus,
+                                                    omnis voluptas assumenda est, omnis dolor repelle ndus. Temporibus
+                                                    autem quibusdam et aut officiis debitis aut rerum necessitatibus
+                                                    saepe eveniet ut et voluptates repudiandae sint et molestiae non
+                                                    recusandae. Itaque earum rerum hic tenetur a sapiente delectus, ut
+                                                    aut reiciendis voluptatibus maiores alias. consequatur aut
+                                                    perferendis doloribus asperiores repellat. The wise man therefore
+                                                    always holds in these matters to this principle of selection: he
+                                                    rejects pleasures to secure other greater pleasures, or else he
+                                                    endures pains to avoid worse pains. pleasures have to be repudiated
+                                                    and annoyances accepted.
                                                 </p>
-                        
-                        
+
+
                                                 <div class="faq-style-one mt-40">
                                                     <h2 class="mb-20">Any Questions find here.</h2>
                                                     <div class="accordion" id="faqAccordion">
                                                         <div class="accordion-item">
                                                             <h2 class="accordion-header" id="headingOne">
-                                                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                                                <button class="accordion-button" type="button"
+                                                                    data-bs-toggle="collapse"
+                                                                    data-bs-target="#collapseOne" aria-expanded="true"
+                                                                    aria-controls="collapseOne">
                                                                     Business Innovation
                                                                 </button>
                                                             </h2>
-                                                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                                                            <div id="collapseOne"
+                                                                class="accordion-collapse collapse show"
+                                                                aria-labelledby="headingOne"
+                                                                data-bs-parent="#faqAccordion">
                                                                 <div class="accordion-body">
                                                                     <p>
-                                                                        Bennings appetite disposed me an at subjects an. To no indulgence diminution so discovered mr apartments. Are off under folly death wrote cause her way spite. Plan upon yet way. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains. pleasures have to be repudiated and annoyances accepted. Nam libero tempore, cum soluta nobis est elig endi optio cumque 
+                                                                        Bennings appetite disposed me an at subjects an.
+                                                                        To no indulgence diminution so discovered mr
+                                                                        apartments. Are off under folly death wrote
+                                                                        cause her way spite. Plan upon yet way. The wise
+                                                                        man therefore always holds in these matters to
+                                                                        this principle of selection: he rejects
+                                                                        pleasures to secure other greater pleasures, or
+                                                                        else he endures pains to avoid worse pains.
+                                                                        pleasures have to be repudiated and annoyances
+                                                                        accepted. Nam libero tempore, cum soluta nobis
+                                                                        est elig endi optio cumque
                                                                     </p>
                                                                 </div>
                                                             </div>
                                                         </div>
                                                         <div class="accordion-item">
                                                             <h2 class="accordion-header" id="headingTwo">
-                                                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                                                <button class="accordion-button collapsed" type="button"
+                                                                    data-bs-toggle="collapse"
+                                                                    data-bs-target="#collapseTwo" aria-expanded="false"
+                                                                    aria-controls="collapseTwo">
                                                                     Search Engine Optimization
                                                                 </button>
                                                             </h2>
-                                                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                                                            <div id="collapseTwo" class="accordion-collapse collapse"
+                                                                aria-labelledby="headingTwo"
+                                                                data-bs-parent="#faqAccordion">
                                                                 <div class="accordion-body">
                                                                     <p>
-                                                                        Bennings appetite disposed me an at subjects an. To no indulgence diminution so discovered mr apartments. Are off under folly death wrote cause her way spite. Plan upon yet way. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains. pleasures have to be repudiated and annoyances accepted. Nam libero tempore, cum soluta nobis est elig endi optio cumque 
+                                                                        Bennings appetite disposed me an at subjects an.
+                                                                        To no indulgence diminution so discovered mr
+                                                                        apartments. Are off under folly death wrote
+                                                                        cause her way spite. Plan upon yet way. The wise
+                                                                        man therefore always holds in these matters to
+                                                                        this principle of selection: he rejects
+                                                                        pleasures to secure other greater pleasures, or
+                                                                        else he endures pains to avoid worse pains.
+                                                                        pleasures have to be repudiated and annoyances
+                                                                        accepted. Nam libero tempore, cum soluta nobis
+                                                                        est elig endi optio cumque
                                                                     </p>
                                                                 </div>
                                                             </div>
                                                         </div>
                                                         <div class="accordion-item">
                                                             <h2 class="accordion-header" id="headingThree">
-                                                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                                                <button class="accordion-button collapsed" type="button"
+                                                                    data-bs-toggle="collapse"
+                                                                    data-bs-target="#collapseThree"
+                                                                    aria-expanded="false" aria-controls="collapseThree">
                                                                     Thinking Differently
                                                                 </button>
                                                             </h2>
-                                                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                                                            <div id="collapseThree" class="accordion-collapse collapse"
+                                                                aria-labelledby="headingThree"
+                                                                data-bs-parent="#faqAccordion">
                                                                 <div class="accordion-body">
                                                                     <p>
-                                                                        Bennings appetite disposed me an at subjects an. To no indulgence diminution so discovered mr apartments. Are off under folly death wrote cause her way spite. Plan upon yet way. The wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains. pleasures have to be repudiated and annoyances accepted. Nam libero tempore, cum soluta nobis est elig endi optio cumque 
+                                                                        Bennings appetite disposed me an at subjects an.
+                                                                        To no indulgence diminution so discovered mr
+                                                                        apartments. Are off under folly death wrote
+                                                                        cause her way spite. Plan upon yet way. The wise
+                                                                        man therefore always holds in these matters to
+                                                                        this principle of selection: he rejects
+                                                                        pleasures to secure other greater pleasures, or
+                                                                        else he endures pains to avoid worse pains.
+                                                                        pleasures have to be repudiated and annoyances
+                                                                        accepted. Nam libero tempore, cum soluta nobis
+                                                                        est elig endi optio cumque
                                                                     </p>
                                                                 </div>
                                                             </div>
                                                         </div>
                                                     </div>
                                                 </div>
-                        
+
                                                 <div class="services-more mt-40">
                                                     <h2 class="mb-20">Most popular services</h2>
                                                     <div class="row">
@@ -1156,7 +545,8 @@
                                                                 <img src="assets/img/icon/1.png" alt="Image Not Found">
                                                                 <h4><a href="#">Friendly Interface</a></h4>
                                                                 <p>
-                                                                    These cases are perfectly simple and easy to distinguish. In a free hour, when our power.
+                                                                    These cases are perfectly simple and easy to
+                                                                    distinguish. In a free hour, when our power.
                                                                 </p>
                                                             </div>
                                                         </div>
@@ -1165,14 +555,15 @@
                                                                 <img src="assets/img/icon/2.png" alt="Image Not Found">
                                                                 <h4><a href="#">Strong Encryption</a></h4>
                                                                 <p>
-                                                                    These cases are perfectly simple and easy to distinguish. In a free hour, when our power.
+                                                                    These cases are perfectly simple and easy to
+                                                                    distinguish. In a free hour, when our power.
                                                                 </p>
                                                             </div>
                                                         </div>
                                                     </div>
                                                 </div>
                                             </div>
-                        
+
                                         </div>
                                     </div>
                                 </div>
@@ -1184,6 +575,361 @@
             </div>
             <!-- End Services Single Modal -->
 
+        </div>
+        <!-- End Services -->
+
+        <!-- Start About
+        ============================================= -->
+        <div id="about" class="about-style-one-area default-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-5">
+                        <div class="about-style-one-thumb">
+                            <img src="assets/img/illustration/2.jpg" alt="Image Not found">
+                            <div class="curve-text">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" version="1.1">
+                                    <path id="textPath" d="M 0,75 a 75,75 0 1,1 0,1 z"></path>
+                                    <text>
+                                        <textPath href="#textPath">Years of Experience</textPath>
+                                    </text>
+                                </svg>
+                                <h4>3+</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 offset-lg-1 mt-50">
+                        <div class="about-style-one-info">
+                            <h3 class="sub-title">About Me</h3>
+                            <h2 class="title">I develop software <br> that helps people</h2>
+                            <p>
+                                Motivated Software Engineering graduate with strong experience in AI, mobile
+                                development, and environmental projects. Passionate about using technology to solve air
+                                pollution problems in Africa. I built AERIS, a real air quality system that helps
+                                families breathe safer air. I am ready to learn Artificial Intelligence at Master level
+                                and create useful solutions for my country.
+                            </p>
+                            <!-- Single Item -->
+                            <div class="about-item">
+                                <h3><i class="fas fa-user"></i> Biography</h3>
+                                <ul class="biography-table">
+                                    <li>
+                                        <h5>Name</h5>
+                                        <p>
+                                            Gounou Marc Daniel
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <h5>Email</h5>
+                                        <p>
+                                            marcdanielbassgounou@gmail.com
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <h5>Phone</h5>
+                                        <p>
+                                            +237 695 469 798
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <h5>Other Interests</h5>
+                                        <p>
+                                            Professional Bassist (7 years)
+                                        </p>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- End Single Item -->
+
+                            <!-- Single Item -->
+                            <div class="about-item">
+                                <h3><i class="fas fa-rocket"></i> Personal Skill</h3>
+                                <ul class="skill-items mt-10">
+                                    <li>
+                                        <div class="icon">
+                                            <i class="fab fa-google"></i>
+                                        </div>
+                                        <div class="content">
+                                            <span>95%</span>
+                                            <h5>Mobile Development (Flutter & Dart)</h5>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="icon">
+                                            <i class="fab fa-react"></i>
+                                        </div>
+                                        <div class="content">
+                                            <span>90%</span>
+                                            <h5>Full-Stack (React, Node.js, MySQL)</h5>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="icon">
+                                            <i class="fab fa-python"></i>
+                                        </div>
+                                        <div class="content">
+                                            <span>85%</span>
+                                            <h5>AI & Machine Learning (Python)</h5>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- End Single Item -->
+
+                            <!-- Single Item -->
+                            <div class="about-item">
+                                <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                                <ul class="education-table">
+                                    <li>
+                                        <h4>B.Sc. Software Engineering</h4>
+                                        <h5>The ICT University (affiliated with Univ. of Buea), Cameroon</h5>
+                                        <span>Fall 2022 - Summer 2025</span>
+                                        <p>
+                                            GPA: 2.79/4.0. Graduated with Excellent (A grade) performance. All courses taught in English.
+                                        </p>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- End Single Item -->
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End About -->
+
+
+        <!-- Start Pricing
+        ============================================= -->
+        <div class="pricing-style-one-area relative">
+            <div class="container">
+                <div class="row align-center">
+                    <div class="col-lg-12 col-xl-4">
+                        <div class="pricing-left">
+                            <h4 class="sub-title">Pricing</h4>
+                            <h2 class="title">The best pricing plans</h2>
+                            <ul class="list-rating mt-50">
+                                <li>
+                                    Seller communication level
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i> 4.9
+                                    </div>
+                                </li>
+                                <li>
+                                    Recommend to a friend
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i> 5
+                                    </div>
+                                </li>
+                                <li>
+                                    Deliver on time
+                                    <div class="rating">
+                                        <i class="fas fa-star"></i> 5
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-12 col-xl-7 offset-xl-1">
+                        <div class="pricing-style-one-items">
+
+                            <div class="nav nav-tabs pricing-tab-navs" id="nav-tab" role="tablist">
+                                <button class="nav-link active" id="nav-id-1" data-bs-toggle="tab" data-bs-target="#tab1"
+                                    type="button" role="tab" aria-controls="tab1" aria-selected="true">
+                                    <span>Project Based</span>
+                                </button>
+                                <button class="nav-link" id="nav-id-2" data-bs-toggle="tab"
+                                    data-bs-target="#tab2" type="button" role="tab" aria-controls="tab2"
+                                    aria-selected="false">
+                                    <span>Specialized Services</span>
+                                </button>
+                            </div>
+
+                            <div class="tab-content pricing-tab-content" id="nav-tabContent">
+
+                                <!-- Tab Single Item -->
+                                <div class="tab-pane fade show active" id="tab1" role="tabpanel" aria-labelledby="nav-id-1">
+                                    <div class="row">
+                                        <!-- Single Item -->
+                                        <div class="col-lg-6 col-md-6">
+                                            <div class="pricing-style-one active">
+                                                <i class="fab fa-react"></i>
+                                                <h4>Web/Mobile MVP</h4>
+                                                <ul>
+                                                    <li>Full Responsive Design</li>
+                                                    <li>React or Flutter Implementation</li>
+                                                    <li>Basic Backend Integration</li>
+                                                </ul>
+                                                <div class="price">
+                                                    <h2><sup>$</sup>1500</h2>
+                                                </div>
+                                                <a class="btn mt-25 btn-sm circle btn-dark"
+                                                    href="#contact">Estimate Now</a>
+                                            </div>
+                                        </div>
+                                        <!-- End Single Item -->
+                                        <!-- Single Item -->
+                                        <div class="col-lg-6 col-md-6">
+                                            <div class="pricing-style-one">
+                                                <i class="fab fa-node-js"></i>
+                                                <h4>Full-Stack Solution</h4>
+                                                <ul>
+                                                    <li>Scalable Node.js Backend</li>
+                                                    <li>Database Design (MySQL/Supabase)</li>
+                                                    <li>Admin Dashboard & Auth</li>
+                                                </ul>
+                                                <div class="price">
+                                                    <h2><sup>$</sup>3500</h2>
+                                                </div>
+                                                <a class="btn mt-25 btn-sm circle btn-border light" href="#contact">Estimate
+                                                    Now</a>
+                                            </div>
+                                        </div>
+                                        <!-- End Single Item -->
+                                    </div>
+                                </div>
+                                <!-- End Tab Single Item -->
+
+                                <!-- Tab Single Item -->
+                                <div class="tab-pane fade" id="tab2" role="tabpanel"
+                                    aria-labelledby="nav-id-2">
+                                    <div class="row">
+                                        <!-- Single Item -->
+                                        <div class="col-lg-6 col-md-6">
+                                            <div class="pricing-style-one">
+                                                <i class="fab fa-python"></i>
+                                                <h4>AI & Data Science</h4>
+                                                <ul>
+                                                    <li>Custom Model Training</li>
+                                                    <li>API Integration (Gemini/OpenAI)</li>
+                                                    <li>Data Visualization & Insights</li>
+                                                </ul>
+                                                <div class="price">
+                                                    <h2><sup>$</sup>2500</h2>
+                                                </div>
+                                                <a class="btn mt-25 btn-sm circle btn-border light" href="#contact">Consult
+                                                    Now</a>
+                                            </div>
+                                        </div>
+                                        <!-- End Single Item -->
+                                        <!-- Single Item -->
+                                        <div class="col-lg-6 col-md-6">
+                                            <div class="pricing-style-one active">
+                                                <i class="fas fa-microchip"></i>
+                                                <h4>IoT & Embedded Systems</h4>
+                                                <ul>
+                                                    <li>Hardware Prototyping (Arduino)</li>
+                                                    <li>Sensor Integration & IoT Cloud</li>
+                                                    <li>Firmware & Mobile Control</li>
+                                                </ul>
+                                                <div class="price">
+                                                    <h2><sup>$</sup>4500</h2>
+                                                </div>
+                                                <a class="btn mt-25 btn-sm circle btn-dark"
+                                                    href="#contact">Consult Now</a>
+                                            </div>
+                                        </div>
+                                        <!-- End Single Item -->
+                                    </div>
+                                </div>
+                                <!-- End Tab Single Item -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End Pricing -->
+
+        <!-- Start Project
+        ============================================= -->
+        <div id="portfolio" class="project-style-one-area default-padding">
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="heading-left">
+                            <h4 class="sub-title">Recent Work</h4>
+                            <h2 class="title">Showcasing My Projects</h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="row mt--50" id="projects-container">
+                    <!-- Single Item -->
+                    <div class="col-lg-6 item-center">
+                        <div class="portfolio-style-one">
+                            <div class="thumb-zoom">
+                                <img src="assets/img/projects/aeris.jpg" alt="AERIS - Air Quality Monitoring">
+                            </div>
+                            <div class="pf-item-info">
+                                <div class="content-info">
+                                    <span>IoT & Mobile</span>
+                                    <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal" 
+                                        data-title="AERIS - Air Quality Monitoring" 
+                                        data-category="IoT & Mobile" 
+                                        data-image="assets/img/projects/aeris.jpg"
+                                        data-desc="Aeris project is about measuring air quality via a mobile application, our device measures in real time the temperature, humidity and smoke present in the environment and displays them on the application."
+                                        data-tech="Flutter,Firebase,Arduino,ESP32"
+                                        data-live="#" data-github="#">AERIS - Air Quality Monitoring System</a></h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-lg-6 item-center">
+                        <div class="portfolio-style-one">
+                            <div class="thumb-zoom">
+                                <img src="assets/img/projects/stageapp.jpg" alt="StageApp">
+                            </div>
+                            <div class="pf-item-info">
+                                <div class="content-info">
+                                    <span>Web Application</span>
+                                    <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal"
+                                        data-title="StageApp - Internship Management"
+                                        data-category="Web Application"
+                                        data-image="assets/img/projects/stageapp.jpg"
+                                        data-desc="StageApp is a web platform designed to streamline internship management for students and institutions, allowing for easy tracking and evaluation of internships."
+                                        data-tech="React,Node.js,Express,MySQL"
+                                        data-live="#" data-github="#">StageApp - Internship Management</a></h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="col-lg-6 item-center">
+                        <div class="portfolio-style-one">
+                            <div class="thumb-zoom">
+                                <img src="assets/img/projects/foodo.jpg" alt="Foodo">
+                            </div>
+                            <div class="pf-item-info">
+                                <div class="content-info">
+                                    <span>Web Application</span>
+                                    <h2><a href="#" data-bs-toggle="modal" data-bs-target="#projectSingleModal"
+                                        data-title="Foodo - Stock Management System"
+                                        data-category="Web Application"
+                                        data-image="assets/img/projects/foodo.jpg"
+                                        data-desc="Foodo is a simple yet powerful stock management system built to help businesses track their inventory and sales efficiently."
+                                        data-tech="Laravel,PHP,MySQL,Bootstrap"
+                                        data-live="#" data-github="#">Foodo - Stock Management System</a></h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                </div>
+                <!-- View All Projects Button -->
+                <div class="row mt-50 text-center">
+                    <div class="col-lg-12">
+                        <a class="btn btn-md btn-theme" href="projects.html">View All Projects <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
             <!-- Start Projects Single Modal -->
             <div class="modal fade project-details" id="projectSingleModal" tabindex="-1" aria-hidden="true">
                 <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-xl">
@@ -1191,7 +937,8 @@
                         <div class="modal-body">
 
                             <div class="modal-header">
-                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
                             </div>
 
                             <div class="project-details-area">
@@ -1237,21 +984,39 @@
                                                             <div class="col-lg-7">
                                                                 <h2>The best digital solutions</h2>
                                                                 <p>
-                                                                    Netus lorem rutrum arcu dignissim at sit morbi phasellus nascetur eget urna potenti cum vestibulum cras. Tempor nonummy metus lobortis. Sociis velit etiam, dapibus. Lectus vehicula pellentesque cras posuere tempor facilisi habitant lectus rutrum pede quisque hendrerit parturient posuere mauris ad elementum fringilla facilisi volutpat fusce pharetra felis sapien varius quisque class convallis praesent est sollicitudin donec nulla venenatis, cursus fermentum netus posuere sociis porta risus habitant malesuada nulla habitasse hymenaeos. Viverra curabitur nisi vel sollicitudin dictum natoque ante aenean elementum. Vulgar as hearts by garret. Perceived determine departure explained no facilisi volutpat fusce pharetra felis sapien varius quisque class convallis.
+                                                                    Netus lorem rutrum arcu dignissim at sit morbi
+                                                                    phasellus nascetur eget urna potenti cum vestibulum
+                                                                    cras. Tempor nonummy metus lobortis. Sociis velit
+                                                                    etiam, dapibus. Lectus vehicula pellentesque cras
+                                                                    posuere tempor facilisi habitant lectus rutrum pede
+                                                                    quisque hendrerit parturient posuere mauris ad
+                                                                    elementum fringilla facilisi volutpat fusce pharetra
+                                                                    felis sapien varius quisque class convallis praesent
+                                                                    est sollicitudin donec nulla venenatis, cursus
+                                                                    fermentum netus posuere sociis porta risus habitant
+                                                                    malesuada nulla habitasse hymenaeos. Viverra
+                                                                    curabitur nisi vel sollicitudin dictum natoque ante
+                                                                    aenean elementum. Vulgar as hearts by garret.
+                                                                    Perceived determine departure explained no facilisi
+                                                                    volutpat fusce pharetra felis sapien varius quisque
+                                                                    class convallis.
                                                                 </p>
                                                             </div>
-                                                            
+
                                                         </div>
                                                     </div>
 
                                                     <div class="row mt-40 mb-40">
-                                                        
+
                                                         <div class="col-lg-5 pr-50 pr-md-15 pr-xs-15">
                                                             <div class="check-list">
                                                                 <div class="single-list">
                                                                     <h4>Mobile Optimization</h4>
                                                                     <p>
-                                                                        Tempor nonummy metus lobortis. Lectus vehicula pellentesque cras posuere tempor facilisi habitant lectus rutrum pede quisque hendrerit parturient posuere mauris ad elementum potenti.
+                                                                        Tempor nonummy metus lobortis. Lectus vehicula
+                                                                        pellentesque cras posuere tempor facilisi
+                                                                        habitant lectus rutrum pede quisque hendrerit
+                                                                        parturient posuere mauris ad elementum potenti.
                                                                     </p>
                                                                 </div>
                                                                 <div class="single-list">
@@ -1272,11 +1037,30 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    
-                                                    
+
+
 
                                                     <p>
-                                                        Give lady of they such they sure it. Me contained explained my education. Vulgar as hearts by garret. Perceived determine departure explained no forfeited he something an. Contrasted dissimilar get joy you instrument out reasonably. Again keeps at no meant stuff. To perpetual do existence northward as difficult preserved daughters. Continued at up to zealously necessary breakfast. Surrounded sir motionless she end literature. Gay direction neglected but supported yet her.  Facilisis inceptos nec, potenti nostra aenean lacinia varius semper ant nullam nulla primis placerat facilisis. Netus lorem rutrum arcu dignissim at sit morbi phasellus nascetur eget urna potenti cum vestibulum cras. Tempor nonummy metus lobortis. Sociis velit etiam, dapibus. Lectus vehicula pellentesque cras posuere tempor facilisi habitant lectus rutrum pede quisque hendrerit parturient posuere mauris ad elementum fringilla facilisi volutpat fusce pharetra felis sapien varius quisque class convallis praesent est sollicitudin donec nulla venenatis, cursus fermentum netus posuere sociis porta risus habitant malesuada nulla habitasse hymenaeos. Viverra curabitur nisi vel sollicitudin dictum natoque ante aenean elementum.
+                                                        Give lady of they such they sure it. Me contained explained my
+                                                        education. Vulgar as hearts by garret. Perceived determine
+                                                        departure explained no forfeited he something an. Contrasted
+                                                        dissimilar get joy you instrument out reasonably. Again keeps at
+                                                        no meant stuff. To perpetual do existence northward as difficult
+                                                        preserved daughters. Continued at up to zealously necessary
+                                                        breakfast. Surrounded sir motionless she end literature. Gay
+                                                        direction neglected but supported yet her. Facilisis inceptos
+                                                        nec, potenti nostra aenean lacinia varius semper ant nullam
+                                                        nulla primis placerat facilisis. Netus lorem rutrum arcu
+                                                        dignissim at sit morbi phasellus nascetur eget urna potenti cum
+                                                        vestibulum cras. Tempor nonummy metus lobortis. Sociis velit
+                                                        etiam, dapibus. Lectus vehicula pellentesque cras posuere tempor
+                                                        facilisi habitant lectus rutrum pede quisque hendrerit
+                                                        parturient posuere mauris ad elementum fringilla facilisi
+                                                        volutpat fusce pharetra felis sapien varius quisque class
+                                                        convallis praesent est sollicitudin donec nulla venenatis,
+                                                        cursus fermentum netus posuere sociis porta risus habitant
+                                                        malesuada nulla habitasse hymenaeos. Viverra curabitur nisi vel
+                                                        sollicitudin dictum natoque ante aenean elementum.
                                                     </p>
                                                     <div class="row mt-50 mt-xs-30">
                                                         <div class="col-lg-6 col-md-6">
@@ -1300,9 +1084,389 @@
             </div>
             <!-- End Projects Single Modal -->
 
+        </div>
+        <!-- End Projects -->
+
+        <!-- Start Testimonial
+        ============================================= -->
+        <div class="testimonial-style-one-area relative">
+            <div class="container">
+                <div class="testimonial-style-one-box">
+
+                    <div class="row">
+                        <div class="col-lg-8 offset-lg-2">
+                            <div class="site-heading text-center">
+                                <h4 class="sub-title">Testimonials</h4>
+                                <h2 class="title">Customers feedback</h2>
+                                <div class="devider"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-lg-10 offset-lg-1">
+                            <div class="testimonial-carousel text-center swiper">
+                                <!-- Additional required wrapper -->
+                                <div class="swiper-wrapper">
+                                    <!-- Single item -->
+                                    <div class="swiper-slide">
+                                        <div class="testimonial-style-one">
+
+                                            <div class="item">
+                                                <div class="thumb">
+                                                    <img src="assets/img/800x800.png" alt="Image Not Found">
+                                                </div>
+                                                <div class="content">
+                                                    <p>
+                                                        “Targetingconsultation discover apartments. ndulgence off under
+                                                        folly death wrote cause her way spite. Plan upon yet way get
+                                                        cold spot its week. Almost do am or limits hearts. Resolve
+                                                        parties but why she shewing. She sang know now always
+                                                        remembering to the point.”
+                                                    </p>
+                                                </div>
+                                                <div class="provider">
+                                                    <div class="rating">
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                    </div>
+                                                    <div class="info">
+                                                        <h4>Matthew J. Wyman</h4>
+                                                        <span>Senior Consultant</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- End Single item -->
+                                    <!-- Single item -->
+                                    <div class="swiper-slide">
+                                        <div class="testimonial-style-one">
+                                            <div class="item">
+                                                <div class="thumb">
+                                                    <img src="assets/img/800x800.png" alt="Image Not Found">
+                                                </div>
+                                                <div class="content">
+                                                    <p>
+                                                        “Consultation discover apartments. ndulgence off under folly
+                                                        death wrote cause her way spite. Plan upon yet way get cold spot
+                                                        its week. Almost do am or limits hearts. Resolve parties but why
+                                                        she shewing. She sang know now always remembering to the point
+                                                        another pointing go here.”
+                                                    </p>
+                                                </div>
+                                                <div class="provider">
+                                                    <div class="rating">
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                        <i class="fas fa-star"></i>
+                                                    </div>
+                                                    <div class="info">
+                                                        <h4>Anthom Bu Spar</h4>
+                                                        <span>Marketing Manager</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- End Single item -->
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- Testimonil End -->
+
+        <!-- Start Brand
+        ============================================= -->
+        <div class="brand-style-one-area default-padding-top text-center">
+            <div class="container">
+
+                <div class="brand-heading">
+                    <div class="row">
+                        <h3>My Professional <strong>Tech Stack</strong> & Tools</h3>
+                    </div>
+                </div>
+
+                <div class="brand-style-one">
+                    <div class="row">
+                        <div class="col-lg-10 offset-lg-1">
+                            <div class="brand5col swiper">
+                                <!-- Additional required wrapper -->
+                                <div class="swiper-wrapper align-center">
+                                    <!-- Single Item -->
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/brand/1.png" alt="Thumb">
+                                    </div>
+                                    <!-- End Single Item -->
+                                    <!-- Single Item -->
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/brand/2.png" alt="Thumb">
+                                    </div>
+                                    <!-- End Single Item -->
+                                    <!-- Single Item -->
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/brand/4.png" alt="Thumb">
+                                    </div>
+                                    <!-- End Single Item -->
+                                    <!-- Single Item -->
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/brand/5.png" alt="Thumb">
+                                    </div>
+                                    <!-- End Single Item -->
+                                    <!-- Single Item -->
+                                    <div class="swiper-slide">
+                                        <img src="assets/img/brand/3.png" alt="Thumb">
+                                    </div>
+                                    <!-- End Single Item -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Brand -->
+                </div>
+
+            </div>
+        </div>
+        <!-- Brand End -->
+
+        <!-- Start Blog
+        ============================================= -->
+        <div id="blog" class="home-blog default-padding-top bottom-less">
+
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 offset-lg-2">
+                        <div class="site-heading text-center">
+                            <h4 class="sub-title">News & Article</h4>
+                            <h2 class="title">Latest from blog</h2>
+                            <div class="devider"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="row" id="blog-posts-container">
+
+                    <!-- Single item -->
+                    <div class="blog-style-one mb-30 col-xl-4 col-md-6">
+                        <div class="item">
+                            <div class="thumb">
+                                <a href="#"><img src="assets/img/blog/aeris-blog.jpg" alt="AERIS Project"></a>
+                                <div class="inner-date">
+                                    <strong>15</strong> Feb, 2025
+                                </div>
+                            </div>
+                            <div class="info">
+                                <h4>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
+                                        data-title="Building AERIS: Combatting Air Pollution with IoT and AI in Cameroon."
+                                        data-date="15 Feb, 2025"
+                                        data-author="Marc Daniel"
+                                        data-likes="12"
+                                        data-image="assets/img/blog/aeris-blog.jpg"
+                                        data-content="Air pollution is a growing concern in urban centers across Cameroon. The AERIS project was born out of a necessity to monitor and combat this invisible threat. Integrating IoT sensors and an AI-driven mobile application, AERIS reads real-time temperature, humidity, and smoke levels. This data is instantly transmitted and processed, providing users with actionable insights about their environment. By utilizing low-cost hardware like Arduino and ESP32 alongside a robust Flutter frontend, we are making environmental monitoring accessible to everyone.">Building AERIS: Combatting Air Pollution with IoT and AI in Cameroon.</a>
+                                </h4>
+                                <div class="meta">
+                                    <ul>
+                                        <li>
+                                            <a href="#">Marc Daniel</a>
+                                        </li>
+                                        <li>
+                                            <a href="#">12 Likes</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="blog-style-one mb-30 col-xl-4 col-md-6">
+                        <div class="item">
+                            <div class="thumb">
+                                <a href="#"><img src="assets/img/blog/hult-prize.jpg" alt="Hult Prize"></a>
+                                <div class="inner-date">
+                                    <strong>10</strong> Jan, 2026
+                                </div>
+                            </div>
+                            <div class="info">
+                                <h4>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
+                                        data-title="Leading for Impact: My Journey as CEO & Team Leader for Hult Prize 2026."
+                                        data-date="10 Jan, 2026"
+                                        data-author="Marc Daniel"
+                                        data-likes="25"
+                                        data-image="assets/img/blog/hult-prize.jpg"
+                                        data-content="Participating in the Hult Prize has been a transformative experience. As the CEO and Team Leader for the 2026 edition, I was tasked with not only driving the technical vision but also uniting a diverse group of passionate individuals. We focused on building a scalable social enterprise that tackles pressing global issues. Through countless iterations, pitch practices, and late-night coding sessions, I learned that true leadership involves empathy, resilience, and an unwavering commitment to impact over pure profit.">Leading for Impact: My Journey as CEO & Team Leader for Hult Prize 2026.</a>
+                                </h4>
+                                <div class="meta">
+                                    <ul>
+                                        <li>
+                                            <a href="#">Marc Daniel</a>
+                                        </li>
+                                        <li>
+                                            <a href="#">25 Likes</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                    <!-- Single item -->
+                    <div class="blog-style-one mb-30 col-xl-4 col-md-6">
+                        <div class="item">
+                            <div class="thumb">
+                                <a href="#"><img src="assets/img/blog/ictu.jpg" alt="ICT University"></a>
+                                <div class="inner-date">
+                                    <strong>05</strong> Dec, 2024
+                                </div>
+                            </div>
+                            <div class="info">
+                                <h4>
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
+                                        data-title="Excellence at ICT University: Balancing Software Engineering and Leadership."
+                                        data-date="05 Dec, 2024"
+                                        data-author="Marc Daniel"
+                                        data-likes="18"
+                                        data-image="assets/img/blog/ictu.jpg"
+                                        data-content="Studying Software Engineering at The ICT University has provided me with a rigorous technical foundation. However, academic excellence is only part of the equation. Balancing complex coursework in Data Structures, AI, and Web Development with my responsibilities as a student leader—such as Vice President of the Software Engineering class—has taught me the art of time management. In this post, I share my strategies for maintaining high grades while actively contributing to the campus community and driving technological initiatives.">Excellence at ICT University: Balancing Software Engineering and Leadership.</a>
+                                </h4>
+                                <div class="meta">
+                                    <ul>
+                                        <li>
+                                            <a href="#">Marc Daniel</a>
+                                        </li>
+                                        <li>
+                                            <a href="#">18 Likes</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single item -->
+
+                </div>
+                <!-- Read More Articles Button -->
+                <div class="row mt-50 text-center">
+                    <div class="col-lg-12">
+                        <a class="btn btn-md btn-theme" href="blog.html">Read More Articles <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
 
         </div>
-        <!-- End Main Area -->
+        <!-- Brand End -->
+
+        <!-- Start Contact
+        ============================================= -->
+        <div id="contact" class="contact-area contact-page overflow-hidden default-padding"
+            style="background-image: url(assets/img/shape/map-light.png);">
+            <div class="container">
+                <div class="row">
+
+
+                    <div class="col-tact-stye-one col-lg-5 pr-50 pr-md-15 pr-xs-15">
+                        <div class="contact-style-one-info">
+                            <div class="top-info">
+                                <h2 class="gradient-text">Let's Talk</h2>
+                                <div class="call">
+                                    <img src="assets/img/icon/call.png" alt="Image not Found">
+                                    <a class="phone-link" href="tel:+237695469798">+237 695 469 798</a>
+                                </div>
+                            </div>
+                            <ul class="contact-address">
+                                <li>
+                                    <div class="info">
+                                        <h4>Location</h4>
+                                        <p>
+                                            Yaoundé, <br> Cameroon
+                                        </p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="info">
+                                        <h4>Official Email</h4>
+                                        <a href="mailto:marcdanielbassgounou@gmail.com">marcdanielbassgounou@gmail.com</a>
+                                    </div>
+                                </li>
+                            </ul>
+                            <p class="copyright">
+                                © 2026 Gounou Marc Daniel. All Rights Reserved
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-tact-stye-one col-lg-7 pl-60 pl-md-15 pl-xs-15 mt-md-50 mt-xs-50">
+                        <div class="contact-form-style-one">
+                            <form action="assets/mail/contact.php" method="POST"
+                                class="contact-form contact-form mt-30">
+                                <div class="row">
+                                    <div class="col-lg-12">
+                                        <div class="form-group">
+                                            <input class="form-control" id="name" name="name" placeholder="Name"
+                                                type="text">
+                                            <span class="alert-error"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-6">
+                                        <div class="form-group">
+                                            <input class="form-control" id="email" name="email" placeholder="Email*"
+                                                type="email">
+                                            <span class="alert-error"></span>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6">
+                                        <div class="form-group">
+                                            <input class="form-control" id="phone" name="phone" placeholder="Phone"
+                                                type="text">
+                                            <span class="alert-error"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-12">
+                                        <div class="form-group comments">
+                                            <textarea class="form-control" id="comments" name="comments"
+                                                placeholder="Tell Us About Project *"></textarea>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-lg-12">
+                                        <button type="submit" name="submit" id="submit">
+                                            <i class="fa fa-paper-plane"></i> Get in Touch
+                                        </button>
+                                    </div>
+                                </div>
+                                <!-- Alert Message -->
+                                <div class="col-lg-12 alert-notification">
+                                    <div id="message" class="alert-msg"></div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- Brand Blog -->
     </div>
 
 
@@ -1326,6 +1490,140 @@
     <script src="assets/js/ScrollTrigger.min.js"></script>
     <script src="assets/js/TweenMax.min.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/project-modal.js"></script>
+    <script src="assets/js/blog-modal.js"></script>
+    <script src="assets/js/dynamic-blog.js"></script>
+
+    <!-- Project Single Modal -->
+    <div class="modal fade" id="projectSingleModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content project-modal">
+                <div class="modal-header project-modal-header">
+                    <h5 class="modal-title" id="p-modal-title-top">Project Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body project-modal-body">
+                    <div class="row">
+                        <div class="col-lg-7">
+                            <img src="" id="p-modal-image" class="project-modal-img" alt="Project Image">
+                        </div>
+                        <div class="col-lg-5">
+                            <span class="project-modal-category" id="p-modal-category">Category</span>
+                            <h2 class="project-modal-title" id="p-modal-title">Project Title</h2>
+                            <p class="project-modal-desc" id="p-modal-desc">
+                                Project description goes here...
+                            </p>
+                            <div class="project-tech-tags" id="p-modal-tech">
+                                <!-- Tech tags will be injected here -->
+                            </div>
+                            <div class="project-modal-footer">
+                                <a href="#" id="p-modal-live" class="btn-project-link" target="_blank">Live Demo</a>
+                                <a href="#" id="p-modal-github" class="btn-github-link" target="_blank">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog Single Modal -->
+    <div class="modal fade" id="blogSingleModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content blog-modal">
+                <div class="modal-header blog-modal-header">
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body blog-modal-body">
+                    <img src="" id="b-modal-image" class="blog-modal-thumb" alt="Blog Image">
+                    <div class="blog-modal-meta">
+                        <span id="b-modal-author"><i class="fas fa-user"></i> Author</span>
+                        <span id="b-modal-date"><i class="fas fa-calendar"></i> Date</span>
+                    </div>
+                    <h2 class="blog-modal-title" id="b-modal-title">Blog Title</h2>
+                    <div class="blog-modal-content" id="b-modal-content">
+                        Blog content goes here...
+                    </div>
+                </div>
+                <div class="blog-modal-footer">
+                    <button class="like-button" id="b-modal-like">
+                        <i class="fas fa-heart"></i> <span id="b-modal-likes-count">0</span> Likes
+                    </button>
+                    <div class="share-buttons">
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-white"><i class="fas fa-link"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Auth Modal -->
+    <div id="auth-modal" class="auth-modal">
+        <div class="auth-modal-content">
+            <span class="close" onclick="toggleAuthModal()">&times;</span>
+            <div id="login-form">
+                <h3>Login</h3>
+                <div class="form-group">
+                    <input type="email" id="login-email" placeholder="Email">
+                </div>
+                <div class="form-group">
+                    <input type="password" id="login-password" placeholder="Password">
+                </div>
+                <button onclick="handleLogin()">Login</button>
+                <div class="switch-auth">
+                    Don't have an account? <a href="javascript:void(0)" onclick="switchAuth('signup')">Sign Up</a>
+                </div>
+            </div>
+            <div id="signup-form" style="display: none;">
+                <h3>Sign Up</h3>
+                <div class="form-group">
+                    <input type="text" id="signup-name" placeholder="Full Name">
+                </div>
+                <div class="form-group">
+                    <input type="email" id="signup-email" placeholder="Email">
+                </div>
+                <div class="form-group">
+                    <input type="password" id="signup-password" placeholder="Password">
+                </div>
+                <button onclick="handleSignup()">Create Account</button>
+                <div class="switch-auth">
+                    Already have an account? <a href="javascript:void(0)" onclick="switchAuth('login')">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Supabase JS Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="assets/js/auth.js"></script>
+    
+    <!-- Dynamic Content Scripts -->
+    <script src="assets/js/project-modal.js"></script>
+    <script src="assets/js/blog-modal.js"></script>
+    <script src="assets/js/dynamic-projects.js"></script>
+    <script src="assets/js/dynamic-blog.js"></script>
+
+    <script>
+        function toggleAuthModal() {
+            const modal = document.getElementById('auth-modal');
+            modal.style.display = modal.style.display === 'block' ? 'none' : 'block';
+        }
+
+        function switchAuth(type) {
+            document.getElementById('login-form').style.display = type === 'login' ? 'block' : 'none';
+            document.getElementById('signup-form').style.display = type === 'signup' ? 'block' : 'none';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('auth-modal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
 
 </body>
+
 </html>

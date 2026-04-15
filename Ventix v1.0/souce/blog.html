@@ -79,7 +79,7 @@
                     <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
                         <i class="fa fa-bars"></i>
                     </button>
-                    <a class="navbar-brand" href="index-onepage.html">
+                    <a class="navbar-brand" href="index.html">
                         <img src="assets/img/logo-light.png" class="logo" alt="Logo">
                     </a>
                 </div>
@@ -95,25 +95,28 @@
 
                     <ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
                         <li>
-                            <a href="index-onepage.html#home">Home</a>
+                            <a href="index.html#home">Home</a>
                         </li>
                         <li>
-                            <a href="index-onepage.html#services">Services</a>
+                            <a href="index.html#services">Services</a>
                         </li>
                         <li>
-                            <a href="index-onepage.html#about">About</a>
+                            <a href="index.html#about">About</a>
                         </li>
                         <li>
-                            <a href="projects.html">Projects</a>
+                            <a href="projects.html">Portfolio</a>
                         </li>
                         <li>
-                            <a href="blog.html">Blog</a>
+                            <a href="blog.html">blog</a>
                         </li>
                         <li>
-                            <a href="index-onepage.html#contact">Contact</a>
+                            <a href="index.html#contact">contact</a>
                         </li>
-                        <li class="auth-menu">
+                        <li class="auth-menu" id="auth-btn-container">
                             <a id="auth-button" href="javascript:void(0)" onclick="toggleAuthModal()">Login / Sign Up</a>
+                        </li>
+                        <li class="auth-menu" id="user-initials-container" style="display: none;">
+                            <div class="user-initials" id="user-initials-text" onclick="window.location.href='settings.html'">MD</div>
                         </li>
                     </ul>
                 </div><!-- /.navbar-collapse -->
@@ -127,6 +130,7 @@
         <!-- End Navigation -->
     </header>
     <!-- End Header -->
+    <!-- End Header -->
 
     <div class="main-wrapper">
         <!-- Start Side Navbar 
@@ -136,7 +140,7 @@
             <div class="nav-wrapper">
                 <div class="side-navbar">
                     <div class="side-nav-menu">
-                        <a href="index-onepage.html"><img src="assets/img/logo-icon.png" alt="Logo"></a>
+                        <a href="index.html"><img src="assets/img/logo-icon.png" alt="Logo"></a>
                     </div>
                     <div class="nav-toggle">
                         <img src="assets/img/menu-white.svg" alt="Menu">
@@ -170,15 +174,15 @@
 
 
                         <div class="nav-item">
-                            <a href="index-onepage.html#home">Home</a>
+                            <a href="index.html#home">Home</a>
                             <div class="nav-item-wrapper"></div>
                         </div>
                         <div class="nav-item">
-                            <a href="index-onepage.html#services">Services</a>
+                            <a href="index.html#services">Services</a>
                             <div class="nav-item-wrapper"></div>
                         </div>
                         <div class="nav-item">
-                            <a href="index-onepage.html#about">About</a>
+                            <a href="index.html#about">About</a>
                             <div class="nav-item-wrapper"></div>
                         </div>
                         <div class="nav-item">
@@ -190,7 +194,7 @@
                             <div class="nav-item-wrapper"></div>
                         </div>
                         <div class="nav-item">
-                            <a href="index-onepage.html#contact">Contact</a>
+                            <a href="index.html#contact">Contact</a>
                             <div class="nav-item-wrapper"></div>
                         </div>
 
@@ -208,7 +212,7 @@
                     <div class="col-lg-12">
                         <h2>Blog Archive</h2>
                         <ol class="breadcrumb">
-                            <li><a href="index-onepage.html">Home</a></li>
+                            <li><a href="index.html">Home</a></li>
                             <li class="active">Blog</li>
                         </ol>
                     </div>
@@ -244,114 +248,13 @@
                     </div>
                 </div>
 
-                <div class="row mt-50 blog-masonry">
+                <div class="row mt-50 blog-masonry" id="blog-posts-container">
+                    <!-- Dynamic Blog Posts will be loaded here -->
+                </div>
 
-                    <!-- Single item: AI in Africa -->
-                    <div class="blog-style-one mb-30 col-xl-4 col-md-6 blog-item ai text-light">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
-                                    data-title="The Future of AI in African Environmental Protection"
-                                    data-date="15 Oct, 2023"
-                                    data-author="Marc Daniel"
-                                    data-likes="14"
-                                    data-image="assets/img/800x600.png"
-                                    data-content="Artificial Intelligence has the potential to revolutionize how we approach environmental protection in Africa. From predictive models that anticipate deforestation to smart sensors monitoring air quality, AI provides the tools needed to make sustainable decisions. In this post, we explore current initiatives and what the future holds for technology-driven conservation efforts."><img src="assets/img/800x600.png" alt="AI in Africa"></a>
-                                <div class="inner-date">
-                                    <strong>15</strong> Oct, 2023
-                                </div>
-                            </div>
-                            <div class="info">
-                                <h4>
-                                    <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
-                                        data-title="The Future of AI in African Environmental Protection"
-                                        data-date="15 Oct, 2023"
-                                        data-author="Marc Daniel"
-                                        data-likes="14"
-                                        data-image="assets/img/800x600.png"
-                                        data-content="Artificial Intelligence has the potential to revolutionize how we approach environmental protection in Africa. From predictive models that anticipate deforestation to smart sensors monitoring air quality, AI provides the tools needed to make sustainable decisions. In this post, we explore current initiatives and what the future holds for technology-driven conservation efforts.">The Future of AI in African Environmental Protection</a>
-                                </h4>
-                                <div class="meta">
-                                    <ul>
-                                        <li><a href="#"><i class="fas fa-user-circle"></i> Marc Daniel</a></li>
-                                        <li><a href="#"><i class="fas fa-comments"></i> 5 Comments</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- End Single item -->
-
-                    <!-- Single item: Study in China -->
-                    <div class="blog-style-one mb-30 col-xl-4 col-md-6 blog-item career text-light">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
-                                    data-title="Applying for Master's: My Journey to Chinese Universities"
-                                    data-date="02 Sep, 2023"
-                                    data-author="Marc Daniel"
-                                    data-likes="32"
-                                    data-image="assets/img/800x600.png"
-                                    data-content="Navigating the application process for Master's programs in China can be daunting. From securing scholarships to adapting to a new cultural academic environment, the journey requires meticulous planning. I share my personal experience, the challenges I faced, and the practical steps that helped me successfully secure admission."><img src="assets/img/800x600.png" alt="Study in China"></a>
-                                <div class="inner-date">
-                                    <strong>02</strong> Sep, 2023
-                                </div>
-                            </div>
-                            <div class="info">
-                                <h4>
-                                    <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
-                                        data-title="Applying for Master's: My Journey to Chinese Universities"
-                                        data-date="02 Sep, 2023"
-                                        data-author="Marc Daniel"
-                                        data-likes="32"
-                                        data-image="assets/img/800x600.png"
-                                        data-content="Navigating the application process for Master's programs in China can be daunting. From securing scholarships to adapting to a new cultural academic environment, the journey requires meticulous planning. I share my personal experience, the challenges I faced, and the practical steps that helped me successfully secure admission.">Applying for Master's: My Journey to Chinese Universities</a>
-                                </h4>
-                                <div class="meta">
-                                    <ul>
-                                        <li><a href="#"><i class="fas fa-user-circle"></i> Marc Daniel</a></li>
-                                        <li><a href="#"><i class="fas fa-comments"></i> 12 Comments</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- End Single item -->
-
-                    <!-- Single item: Flutter Tips -->
-                    <div class="blog-style-one mb-30 col-xl-4 col-md-6 blog-item web text-light">
-                        <div class="item">
-                            <div class="thumb">
-                                <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
-                                    data-title="Why Flutter is a Game Changer for Startups in 2024"
-                                    data-date="20 Aug, 2023"
-                                    data-author="Marc Daniel"
-                                    data-likes="40"
-                                    data-image="assets/img/800x600.png"
-                                    data-content="Startups need speed, efficiency, and scalability. Flutter offers all three by allowing cross-platform development from a single codebase without sacrificing performance. In 2024, its rich ecosystem of packages and improved web support make it the undisputed choice for MVP development. I discuss the technical and business advantages of adopting Flutter based on my recent projects."><img src="assets/img/800x600.png" alt="Flutter Tips"></a>
-                                <div class="inner-date">
-                                    <strong>20</strong> Aug, 2023
-                                </div>
-                            </div>
-                            <div class="info">
-                                <h4>
-                                    <a href="#" data-bs-toggle="modal" data-bs-target="#blogSingleModal"
-                                        data-title="Why Flutter is a Game Changer for Startups in 2024"
-                                        data-date="20 Aug, 2023"
-                                        data-author="Marc Daniel"
-                                        data-likes="40"
-                                        data-image="assets/img/800x600.png"
-                                        data-content="Startups need speed, efficiency, and scalability. Flutter offers all three by allowing cross-platform development from a single codebase without sacrificing performance. In 2024, its rich ecosystem of packages and improved web support make it the undisputed choice for MVP development. I discuss the technical and business advantages of adopting Flutter based on my recent projects.">Why Flutter is a Game Changer for Startups in 2024</a>
-                                </h4>
-                                <div class="meta">
-                                    <ul>
-                                        <li><a href="#"><i class="fas fa-user-circle"></i> Marc Daniel</a></li>
-                                        <li><a href="#"><i class="fas fa-comments"></i> 8 Comments</a></li>
-                                    </ul>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="row mt-50 blog-masonry" id="blog-posts-container">
+                    <!-- Dynamic Blog Posts will be loaded here -->
+                </div>
                     <!-- End Single item -->
 
                 </div>
@@ -462,6 +365,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="assets/js/auth.js"></script>
     <script src="assets/js/blog-modal.js"></script>
+    <script src="assets/js/dynamic-blog.js"></script>
 
     <script>
         function toggleAuthModal() {

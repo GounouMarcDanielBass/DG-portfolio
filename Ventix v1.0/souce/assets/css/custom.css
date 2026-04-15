@@ -293,3 +293,294 @@
 }
 
 
+/* ===== RESPONSIVE DESIGN FOR CUSTOM STYLES ===== */
+
+/* Admin Page Responsive */
+@media only screen and (max-width: 991px) {
+    .admin-sidebar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: 15px !important;
+    }
+
+    .admin-content {
+        padding: 20px !important;
+    }
+
+    .admin-content h2 {
+        font-size: 24px;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .admin-sidebar {
+        padding: 15px !important;
+    }
+
+    .admin-content {
+        padding: 15px !important;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+
+    .thumbnail-img {
+        width: 50px;
+        height: 30px;
+    }
+
+    .d-flex.justify-content-between {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
+
+/* Tablet and Mobile Responsive */
+@media only screen and (max-width: 991px) {
+    .auth-menu a#auth-button {
+        padding: 8px 15px !important;
+        margin-left: 10px;
+        font-size: 13px;
+    }
+
+    .user-initials {
+        width: 35px;
+        height: 35px;
+        margin-left: 10px;
+    }
+}
+
+/* Mobile Devices (max-width: 767px) */
+@media only screen and (max-width: 767px) {
+    /* Auth Button */
+    .auth-menu a#auth-button {
+        padding: 8px 12px !important;
+        margin-left: 5px;
+        font-size: 12px;
+        display: inline-block;
+    }
+
+    .user-initials {
+        width: 32px;
+        height: 32px;
+        margin-left: 5px;
+        font-size: 12px;
+    }
+
+    /* Auth Modal */
+    .auth-modal {
+        padding: 20px;
+        overflow-y: auto;
+    }
+
+    .auth-modal-content {
+        margin: 20% auto;
+        padding: 25px;
+        width: 95%;
+        max-width: 450px;
+        border-radius: 12px;
+    }
+
+    .auth-modal-content h3 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .auth-modal-content input {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .auth-modal-content button {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .auth-modal-content .close {
+        right: 15px;
+        top: 10px;
+        font-size: 20px;
+    }
+
+    /* Project Modal */
+    .modal-header.project-modal-header {
+        padding: 20px 20px;
+    }
+
+    .modal-body.project-modal-body {
+        padding: 20px;
+    }
+
+    .project-modal-img {
+        margin-bottom: 20px;
+    }
+
+    .project-modal-title {
+        font-size: 22px;
+        margin-bottom: 8px;
+    }
+
+    .project-modal-category {
+        font-size: 12px;
+        margin-bottom: 15px;
+    }
+
+    .project-modal-desc {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .project-tech-tags {
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .tech-tag {
+        padding: 4px 12px;
+        font-size: 12px;
+    }
+
+    .project-modal-footer {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 20px;
+    }
+
+    .btn-project-link,
+    .btn-github-link {
+        width: 100%;
+        padding: 10px 15px;
+        font-size: 13px;
+        text-align: center;
+    }
+
+    /* Blog Modal */
+    .blog-modal-header {
+        padding: 15px 20px;
+    }
+
+    .blog-modal-body {
+        padding: 20px;
+    }
+
+    .blog-modal-thumb {
+        height: 250px;
+        margin-bottom: 20px;
+    }
+
+    .blog-modal-title {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .blog-modal-meta {
+        gap: 15px;
+        margin-bottom: 15px;
+        font-size: 12px;
+    }
+
+    .blog-modal-content {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .blog-modal-footer {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    .like-button {
+        width: 100%;
+        justify-content: center;
+        padding: 10px;
+    }
+}
+
+/* Extra Small Devices (max-width: 480px) */
+@media only screen and (max-width: 480px) {
+    .auth-menu a#auth-button {
+        display: none;
+    }
+
+    .user-initials {
+        width: 30px;
+        height: 30px;
+        font-size: 11px;
+    }
+
+    .auth-modal-content {
+        margin: 30% auto;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .project-modal-title {
+        font-size: 18px;
+    }
+
+    .project-modal-desc {
+        font-size: 13px;
+    }
+
+    .blog-modal-title {
+        font-size: 20px;
+    }
+
+    .blog-modal-thumb {
+        height: 200px;
+    }
+}
+
+/* ===== PROJECTS PAGE RESPONSIVE ===== */
+@media only screen and (max-width: 991px) {
+    .project-style-one-area {
+        padding: 80px 0 !important;
+    }
+
+    .filter-menu button {
+        padding: 8px 12px;
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .mix-item {
+        margin-bottom: 20px;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .breadcrumb-area {
+        padding: 40px 0 !important;
+    }
+
+    .breadcrumb-area h1 {
+        font-size: 28px !important;
+    }
+
+    .filter-menu {
+        margin-bottom: 30px;
+    }
+
+    .filter-menu button {
+        padding: 6px 10px;
+        margin: 3px;
+        font-size: 12px;
+    }
+
+    .mix-item {
+        margin-bottom: 15px;
+    }
+}
+
+
