@@ -1,1 +1,221 @@
-﻿
+/* ── Buttons ────────────────────────────────────────────── */
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	padding: 0.85rem 1.8rem;
+	border-radius: var(--radius-sm);
+	font-family: var(--font-body);
+	font-size: 0.88rem;
+	font-weight: 600;
+	border: none;
+	cursor: pointer;
+	transition: all var(--transition);
+	text-decoration: none;
+}
+
+.btn-primary {
+	background: var(--accent-gradient);
+	color: #ffffff;
+	box-shadow: var(--shadow-btn);
+}
+
+.btn-primary:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.4), var(--shadow-glow);
+}
+
+.btn-ghost {
+	background: var(--glass-bg);
+	color: var(--text-secondary);
+	border: 1px solid var(--glass-border);
+	backdrop-filter: blur(8px);
+	-webkit-backdrop-filter: blur(8px);
+}
+
+.btn-ghost:hover {
+	border-color: var(--glass-border-hover);
+	color: var(--text-primary);
+	transform: translateY(-2px);
+}
+
+.btn-sm {
+	padding: 0.45rem 1.2rem;
+	font-size: 0.8rem;
+}
+
+.btn-icon {
+	width: 36px;
+	height: 36px;
+	padding: 0;
+	border-radius: var(--radius-sm);
+}
+
+/* ── Form Inputs ────────────────────────────────────────── */
+.input-field {
+	width: 100%;
+	padding: 0.85rem 1.1rem;
+	background: var(--glass-bg);
+	border: 1px solid var(--glass-border);
+	border-radius: var(--radius-sm);
+	color: var(--text-primary);
+	font-family: var(--font-body);
+	font-size: 0.9rem;
+	transition: var(--transition);
+	outline: none;
+}
+
+.input-field::placeholder {
+	color: var(--text-muted);
+}
+
+.input-field:focus {
+	border-color: var(--accent-1);
+	box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+textarea.input-field {
+	min-height: 120px;
+	resize: vertical;
+}
+
+/* ── Badges ─────────────────────────────────────────────── */
+.badge-accent {
+	display: inline-block;
+	padding: 0.25rem 0.8rem;
+	border-radius: var(--radius-full);
+	font-size: 0.72rem;
+	font-weight: 600;
+	background: linear-gradient(
+		135deg,
+		rgba(124, 58, 237, 0.15),
+		rgba(59, 130, 246, 0.15)
+	);
+	color: var(--accent-2);
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+}
+
+.badge-count {
+	display: inline-block;
+	padding: 0.25rem 0.8rem;
+	border-radius: var(--radius-full);
+	font-size: 0.72rem;
+	font-weight: 600;
+	background: var(--glass-bg);
+	color: var(--text-muted);
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+}
+
+/* ── Tech Tags ──────────────────────────────────────────── */
+.tech-tag {
+	display: inline-block;
+	padding: 0.2rem 0.6rem;
+	border-radius: var(--radius-sm);
+	font-size: 0.68rem;
+	background: var(--glass-bg);
+	border: 1px solid var(--glass-border);
+	color: var(--text-secondary);
+	white-space: nowrap;
+}
+
+/* ── Pagination ─────────────────────────────────────────── */
+.pagination {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: var(--space-2);
+	padding: 0;
+	margin-top: var(--space-8);
+}
+
+.page-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	background: var(--glass-bg);
+	border: 1px solid var(--glass-border);
+	border-radius: var(--radius-sm);
+	font-size: 0.85rem;
+	color: var(--text-secondary);
+	cursor: pointer;
+	transition: all var(--transition);
+}
+
+.page-btn:hover {
+	border-color: var(--glass-border-hover);
+	color: var(--text-primary);
+}
+
+.page-btn.active {
+	background: var(--accent-gradient);
+	color: #ffffff;
+	border-color: transparent;
+}
+
+.page-btn:disabled {
+	opacity: 0.4;
+	cursor: not-allowed;
+	pointer-events: none;
+}
+
+/* ── Filter Dropdown ────────────────────────────────────── */
+.filter-dropdown {
+	position: relative;
+	display: inline-block;
+}
+
+.dropdown-toggle {
+	cursor: pointer;
+}
+
+.dropdown-menu {
+	position: absolute;
+	top: calc(100% + 4px);
+	left: 0;
+	min-width: 180px;
+	background: var(--glass-bg);
+	border: 1px solid var(--glass-border);
+	border-radius: var(--radius-sm);
+	backdrop-filter: blur(16px);
+	-webkit-backdrop-filter: blur(16px);
+	box-shadow: var(--shadow-card);
+	z-index: 100;
+	padding: var(--space-2) 0;
+}
+
+.dropdown-item {
+	display: block;
+	padding: 0.5rem 1rem;
+	font-size: 0.82rem;
+	color: var(--text-secondary);
+	cursor: pointer;
+	transition: all var(--transition-fast);
+}
+
+.dropdown-item:hover {
+	background: rgba(255, 255, 255, 0.05);
+	color: var(--text-primary);
+}
+
+/* ── Custom Scrollbar ───────────────────────────────────── */
+::-webkit-scrollbar {
+	width: 6px;
+}
+
+::-webkit-scrollbar-track {
+	background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+	background: var(--glass-border);
+	border-radius: var(--radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+	background: var(--glass-border-hover);
+}
