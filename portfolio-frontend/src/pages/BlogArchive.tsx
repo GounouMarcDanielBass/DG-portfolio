@@ -4,7 +4,7 @@ import { usePosts } from '@/hooks/usePosts'
 import { useSpecializations } from '@/hooks/useSpecializations'
 import { BlogModal } from '@/components/shared/BlogModal'
 import { Badge } from '@/components/ui/badge'
-import { Heart, Home } from 'lucide-react'
+import { Heart, Home, MessageCircle, MoveRight } from 'lucide-react'
 
 const ITEMS_PER_PAGE = 6
 
@@ -74,28 +74,28 @@ export default function BlogArchive() {
                 {paged.map(post => (
                   <div
                     key={post.id}
+                    style={{ backgroundImage: `url(${post.image_url || ''})` }}
                     onClick={() => setSelectedPost(post as unknown as Record<string, unknown>)}
-                    className="group relative overflow-hidden rounded-xl border border-border bg-card transition-all duration-500 hover:scale-[1.02] hover:shadow-lg hover:shadow-primary/5 cursor-pointer"
+                    className={`group relative flex cursor-pointer flex-col justify-end overflow-hidden rounded-[20px] bg-cover bg-center bg-no-repeat p-5 text-white transition-all duration-300 hover:scale-[0.98] h-[320px]
+                      ${!post.image_url || post.image_url === '#' ? 'bg-gradient-to-br from-primary/20 to-blue-500/20' : ''}`}
                   >
-                    <div className="aspect-video bg-gradient-to-br from-primary/10 to-blue-500/10 relative">
-                      {post.image_url && post.image_url !== '#' ? (
-                        <img src={post.image_url} alt={post.title} className="w-full h-full object-cover" />
-                      ) : (
-                        <div className="w-full h-full flex items-center justify-center text-muted-foreground text-sm">No image</div>
-                      )}
-                      <div className="absolute top-2 left-2 px-2 py-1 rounded-md bg-background/80 backdrop-blur text-xs">
-                        <p className="font-bold text-foreground">{new Date(post.created_at).getDate()}</p>
-                        <p className="text-muted-foreground">{new Date(post.created_at).toLocaleDateString('en-US', { month: 'short' })}</p>
+                    <div className="absolute inset-0 -z-0 h-[130%] w-full bg-gradient-to-t from-black/80 to-transparent transition-all duration-500 group-hover:h-full" />
+
+                    <article className="relative z-0 flex items-end">
+                      <div className="flex flex-1 flex-col gap-2">
+                        <h3 className="text-xl font-semibold">{post.title}</h3>
+                        <div className="flex flex-col gap-1.5">
+                          <span className="text-xs capitalize py-px px-2 rounded-md bg-white/40 w-fit text-white backdrop-blur-md">
+                            {post.category}
+                          </span>
+                          <div className="flex items-center gap-3 text-sm text-white/80">
+                            <span className="flex items-center gap-1"><Heart className="w-3.5 h-3.5" fill="currentColor" /> {post.likes_count || 0}</span>
+                            <span className="flex items-center gap-1"><MessageCircle className="w-3.5 h-3.5" /> {0}</span>
+                          </div>
+                        </div>
                       </div>
-                    </div>
-                    <div className="p-4">
-                      <Badge variant="secondary" className="mb-2">{post.category}</Badge>
-                      <h3 className="font-semibold text-foreground mb-2 group-hover:text-primary transition-colors line-clamp-2">{post.title}</h3>
-                      <div className="flex items-center justify-between text-xs text-muted-foreground">
-                        <span>{post.author}</span>
-                        <span className="flex items-center gap-1"><Heart className="w-3 h-3" />{post.likes_count}</span>
-                      </div>
-                    </div>
+                      <MoveRight className="transition-all duration-300 group-hover:translate-x-2 flex-shrink-0 ml-3" color="white" width={28} height={28} strokeWidth={1.25} />
+                    </article>
                   </div>
                 ))}
               </div>

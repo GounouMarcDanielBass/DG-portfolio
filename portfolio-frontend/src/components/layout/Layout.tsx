@@ -4,18 +4,22 @@ import { Navbar } from './Navbar'
 import { SideNav } from './SideNav'
 import { Footer } from './Footer'
 import { AuthModal } from '@/components/shared/AuthModal'
+import { ParticleWave } from '@/components/shared/ParticleWave'
 
 export function Layout() {
   const [authOpen, setAuthOpen] = useState(false)
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <Navbar onOpenAuth={() => setAuthOpen(true)} />
-      <SideNav />
-      <main className="flex-1 pt-16">
-        <Outlet />
-      </main>
-      <Footer />
+    <div className="min-h-screen flex flex-col relative">
+      <ParticleWave />
+      <div className="relative z-10 flex flex-col min-h-screen">
+        <Navbar onOpenAuth={() => setAuthOpen(true)} />
+        <SideNav />
+        <main className="flex-1">
+          <Outlet />
+        </main>
+        <Footer />
+      </div>
       <AuthModal open={authOpen} onClose={() => setAuthOpen(false)} />
     </div>
   )

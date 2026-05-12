@@ -8,6 +8,13 @@ interface AuthModalProps {
   onClose: () => void
 }
 
+const AVATARS = [
+  'https://randomuser.me/api/portraits/men/32.jpg',
+  'https://randomuser.me/api/portraits/women/44.jpg',
+  'https://randomuser.me/api/portraits/men/54.jpg',
+  'https://randomuser.me/api/portraits/women/68.jpg',
+]
+
 export function AuthModal({ open, onClose }: AuthModalProps) {
   const [tab, setTab] = useState<'login' | 'signup'>('login')
   const [email, setEmail] = useState('')
@@ -27,7 +34,7 @@ export function AuthModal({ open, onClose }: AuthModalProps) {
     setLoading(true)
 
     if (!email || !password) {
-      setError('Please fill in all fields')
+      setError('Please enter both email and password.')
       setLoading(false)
       return
     }
@@ -43,7 +50,7 @@ export function AuthModal({ open, onClose }: AuthModalProps) {
         setError(result.error)
       } else {
         onClose()
-        if (email === 'gounounoubissiemarcdaniel@gmail.com') navigate('/admin')
+        if (isAdminEmail) navigate('/admin')
       }
     } else {
       const result = await signup(email, password)
@@ -57,83 +64,88 @@ export function AuthModal({ open, onClose }: AuthModalProps) {
   }
 
   return (
-    <div className="fixed inset-0 z-[60] flex items-center justify-center bg-black/60 backdrop-blur-sm" onClick={onClose}>
-      <div
-        className="relative w-full max-w-md mx-4 rounded-3xl bg-gradient-to-b from-[#ffffff10] to-background backdrop-blur-2xl border border-border shadow-2xl p-8"
-        onClick={e => e.stopPropagation()}
-      >
+    <div className="fixed inset-0 z-[60] flex flex-col items-center justify-center bg-black/60 backdrop-blur-sm" onClick={onClose}>
+      <div className="relative z-10 w-full max-w-sm rounded-3xl bg-gradient-to-r from-[#ffffff10] to-background backdrop-blur-sm shadow-2xl p-8 flex flex-col items-center" onClick={e => e.stopPropagation()}>
         <button onClick={onClose} className="absolute top-4 right-4 text-muted-foreground hover:text-foreground cursor-pointer">
           <X className="w-5 h-5" />
         </button>
 
-        <div className="flex items-center justify-center w-12 h-12 rounded-full bg-primary/20 mx-auto mb-6">
-          <span className="text-primary font-bold text-lg">MD</span>
+        <div className="flex items-center justify-center w-12 h-12 rounded-full bg-white/20 mb-6 shadow-lg">
+          <span className="text-white font-bold text-lg">MD</span>
         </div>
 
-        <div className="flex bg-secondary rounded-full p-1 mb-6">
-          <button
-            onClick={() => { setTab('login'); setError('') }}
-            className={`flex-1 py-2 text-sm rounded-full transition-all cursor-pointer ${tab === 'login' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'}`}
-          >
-            Login
-          </button>
-          <button
-            onClick={() => { setTab('signup'); setError('') }}
-            className={`flex-1 py-2 text-sm rounded-full transition-all cursor-pointer ${tab === 'signup' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground'}`}
-          >
-            Sign Up
-          </button>
-        </div>
+        <h2 className="text-2xl font-semibold text-foreground mb-6 text-center">
+          {tab === 'login' ? 'Welcome Back' : 'Join Now'}
+        </h2>
 
-        <form onSubmit={handleSubmit} className="space-y-4">
-          <div>
-            <label className="block text-sm text-muted-foreground mb-1.5">Email</label>
+        <form onSubmit={handleSubmit} className="flex flex-col w-full gap-4">
+          <div className="w-full flex flex-col gap-3">
             <input
+              placeholder="Email"
               type="email"
               value={email}
               onChange={e => setEmail(e.target.value)}
-              className="w-full px-4 py-2.5 rounded-lg bg-secondary border border-input text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-ring"
-              placeholder="you@example.com"
+              className="w-full px-5 py-3 rounded-xl bg-white/10 text-foreground placeholder-muted-foreground text-sm focus:outline-none focus:ring-2 focus:ring-ring"
             />
-          </div>
-          <div>
-            <label className="block text-sm text-muted-foreground mb-1.5">Password</label>
             <input
+              placeholder="Password"
               type="password"
               value={password}
               onChange={e => setPassword(e.target.value)}
-              className="w-full px-4 py-2.5 rounded-lg bg-secondary border border-input text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-ring"
-              placeholder="••••••••"
+              className="w-full px-5 py-3 rounded-xl bg-white/10 text-foreground placeholder-muted-foreground text-sm focus:outline-none focus:ring-2 focus:ring-ring"
             />
-          </div>
-
-          {error && (
-            <p className={`text-sm ${error.includes('sent') || error.includes('Verification') ? 'text-green-400' : 'text-red-400'}`}>
-              {error}
-            </p>
-          )}
-
-          {isAdminEmail && tab === 'login' && (
-            <div>
-              <label className="block text-sm text-muted-foreground mb-1.5">Admin Password</label>
+            {isAdminEmail && tab === 'login' && (
               <input
+                placeholder="Admin Password"
                 type="password"
                 value={adminPassword}
                 onChange={e => setAdminPassword(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-lg bg-secondary border border-input text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-ring"
-                placeholder="Enter admin password"
+                className="w-full px-5 py-3 rounded-xl bg-white/10 text-foreground placeholder-muted-foreground text-sm focus:outline-none focus:ring-2 focus:ring-ring"
               />
-            </div>
-          )}
+            )}
+            {error && (
+              <div className={`text-sm text-left ${error.includes('sent') || error.includes('Verification') ? 'text-green-400' : 'text-red-400'}`}>
+                {error}
+              </div>
+            )}
+          </div>
 
-          <button
-            type="submit"
-            disabled={loading}
-            className="w-full py-2.5 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity disabled:opacity-50 cursor-pointer"
-          >
-            {loading ? 'Processing...' : tab === 'login' ? 'Sign In' : 'Create Account'}
-          </button>
+          <hr className="opacity-10 border-border" />
+
+          <div>
+            <button
+              type="submit"
+              disabled={loading}
+              className="w-full bg-white/10 text-foreground font-medium px-5 py-3 rounded-full shadow hover:bg-white/20 transition mb-3 text-sm cursor-pointer disabled:opacity-50"
+            >
+              {loading ? 'Processing...' : tab === 'login' ? 'Sign In' : 'Create Account'}
+            </button>
+
+            <div className="w-full text-center mt-2">
+              <span className="text-xs text-muted-foreground">
+                {tab === 'login' ? "Don't have an account? " : "Already have an account? "}
+                <button
+                  type="button"
+                  onClick={() => { setTab(tab === 'login' ? 'signup' : 'login'); setError('') }}
+                  className="underline text-foreground/80 hover:text-foreground cursor-pointer"
+                >
+                  {tab === 'login' ? "Sign up, it's free!" : 'Sign in'}
+                </button>
+              </span>
+            </div>
+          </div>
         </form>
+      </div>
+
+      <div className="relative z-10 mt-6 flex flex-col items-center text-center">
+        <p className="text-muted-foreground text-sm mb-2">
+          Join <span className="font-medium text-foreground">thousands</span> of developers already connected.
+        </p>
+        <div className="flex">
+          {AVATARS.map((src, i) => (
+            <img key={i} src={src} alt="user" className="w-8 h-8 rounded-full border-2 border-background object-cover -ml-2 first:ml-0" />
+          ))}
+        </div>
       </div>
     </div>
   )

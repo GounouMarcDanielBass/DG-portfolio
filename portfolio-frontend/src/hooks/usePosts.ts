@@ -11,6 +11,8 @@ export interface Post {
   image_url: string
   author: string
   likes_count: number
+  comments_count?: number
+  read_time?: number
   created_at: string
 }
 

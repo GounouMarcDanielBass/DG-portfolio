@@ -25,6 +25,27 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 
+:root:not(.dark) {
+  --color-background: oklch(1 0 0);
+  --color-foreground: oklch(0.13 0.01 285.823);
+  --color-card: oklch(0.98 0.003 286);
+  --color-card-foreground: oklch(0.13 0.01 285.823);
+  --color-popover: oklch(1 0 0);
+  --color-popover-foreground: oklch(0.13 0.01 285.823);
+  --color-primary: oklch(0.5 0.22 262.881);
+  --color-primary-foreground: oklch(1 0 0);
+  --color-secondary: oklch(0.93 0.005 286);
+  --color-secondary-foreground: oklch(0.13 0.01 285.823);
+  --color-muted: oklch(0.93 0.005 286);
+  --color-muted-foreground: oklch(0.5 0.015 286);
+  --color-accent: oklch(0.93 0.005 286);
+  --color-accent-foreground: oklch(0.13 0.01 285.823);
+  --color-destructive: oklch(0.65 0.18 22);
+  --color-border: oklch(0.15 0 0 / 0.12);
+  --color-input: oklch(0.15 0 0 / 0.18);
+  --color-ring: oklch(0.5 0.22 262.881);
+}
+
 @layer base {
   * {
     @apply border-border;

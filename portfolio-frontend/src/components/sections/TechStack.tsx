@@ -38,7 +38,7 @@ export function TechStack() {
               <img
                 src={`${deviconBase}/${tech.icon}/${tech.icon}-original.svg`}
                 alt={tech.name}
-                className="w-10 h-10 grayscale hover:grayscale-0 transition-all duration-300"
+                className="w-10 h-10 transition-all duration-300"
                 onError={(e) => { (e.target as HTMLImageElement).style.display = 'none' }}
               />
               <span className="text-xs text-muted-foreground whitespace-nowrap">{tech.name}</span>

@@ -4,7 +4,8 @@ import { useProjects } from '@/hooks/useProjects'
 import { useSpecializations } from '@/hooks/useSpecializations'
 import { ProjectModal } from '@/components/shared/ProjectModal'
 import { Badge } from '@/components/ui/badge'
-import { Home } from 'lucide-react'
+import { Home, ArrowRight, ExternalLink } from 'lucide-react'
+import { motion } from 'framer-motion'
 
 const ITEMS_PER_PAGE = 6
 
@@ -72,28 +73,47 @@ export default function ProjectsArchive() {
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {paged.map(project => (
-                  <div
+                  <motion.div
                     key={project.id}
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ type: 'spring', stiffness: 300, damping: 25 }}
+                    className="group relative flex cursor-pointer flex-col overflow-hidden rounded-2xl border border-border bg-card transition-all duration-500 ease-in-out hover:-translate-y-2 hover:shadow-xl"
                     onClick={() => setSelectedProject(project as unknown as Record<string, unknown>)}
-                    className="group relative overflow-hidden rounded-xl border border-border bg-card transition-all duration-500 hover:scale-[1.02] hover:shadow-lg hover:shadow-primary/5 cursor-pointer"
                   >
-                    <div className="aspect-video bg-gradient-to-br from-primary/10 to-blue-500/10">
+                    <div className="aspect-video overflow-hidden relative">
                       {project.image_url && project.image_url !== '#' ? (
-                        <img src={project.image_url} alt={project.title} className="w-full h-full object-cover" />
+                        <img src={project.image_url} alt={project.title}
+                          className="h-full w-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-110" />
                       ) : (
-                        <div className="w-full h-full flex items-center justify-center text-muted-foreground text-sm">No image</div>
+                        <div className="h-full w-full bg-gradient-to-br from-primary/10 to-blue-500/10 flex items-center justify-center text-muted-foreground text-sm">No image</div>
                       )}
-                    </div>
-                    <div className="p-4">
-                      <Badge variant="secondary" className="mb-2">{project.category}</Badge>
-                      <h3 className="font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">{project.title}</h3>
-                      <div className="flex flex-wrap gap-1.5">
-                        {project.tech_stack?.split(',').map((tech: string) => (
-                          <span key={tech.trim()} className="text-xs px-2 py-0.5 rounded-full bg-secondary text-muted-foreground">{tech.trim()}</span>
-                        ))}
+                      <div className="absolute inset-0 bg-background/60 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <div className="flex gap-3">
+                          <span className="bg-white/90 text-gray-900 px-3 py-1.5 rounded-lg font-medium shadow-lg text-sm">View Details</span>
+                          {project.project_url && project.project_url !== '#' && (
+                            <span className="bg-blue-600 text-white px-3 py-1.5 rounded-lg font-medium shadow-lg text-sm flex items-center gap-1.5">
+                              <ExternalLink className="w-3.5 h-3.5" /> Live
+                            </span>
+                          )}
+                        </div>
                       </div>
                     </div>
-                  </div>
+                    <div className="flex flex-1 flex-col p-5">
+                      <Badge variant="secondary" className="mb-2 w-fit">{project.category}</Badge>
+                      <h3 className="text-lg font-semibold transition-colors duration-300 group-hover:text-primary">{project.title}</h3>
+                      <p className="mt-2 flex-1 text-sm text-muted-foreground line-clamp-2">{project.description}</p>
+                      <div className="flex flex-wrap gap-1.5 mt-4">
+                        {project.tech_stack?.split(',').slice(0, 3).map((tech: string) => (
+                          <span key={tech.trim()} className="text-xs px-2 py-0.5 rounded-full bg-secondary text-muted-foreground">{tech.trim()}</span>
+                        ))}
+                        {(project.tech_stack?.split(',').length || 0) > 3 && (
+                          <span className="text-xs px-2 py-0.5 rounded-full bg-secondary text-muted-foreground">+{project.tech_stack.split(',').length - 3}</span>
+                        )}
+                      </div>
+                    </div>
+                  </motion.div>
                 ))}
               </div>
             )}
