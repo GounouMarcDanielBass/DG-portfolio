@@ -35,7 +35,7 @@ export default function BlogArchive() {
   }
 
   return (
-    <div className="py-12">
+    <div className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="mb-8">
           <div className="flex items-center gap-2 text-sm text-muted-foreground mb-2">
@@ -44,7 +44,7 @@ export default function BlogArchive() {
             <span className="text-foreground">Blog</span>
           </div>
           <div className="flex items-center gap-4">
-            <h1 className="text-3xl md:text-4xl font-bold text-foreground">Blog Archive</h1>
+            <h1 className="text-3xl md:text-4xl font-bold font-serif tracking-tight bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">Blog Archive</h1>
             <Badge className="text-sm">Articles &amp; Insights</Badge>
           </div>
         </div>

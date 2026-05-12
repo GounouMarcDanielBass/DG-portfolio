@@ -5,7 +5,6 @@ import { SideNav } from './SideNav'
 import { Footer } from './Footer'
 import { AuthModal } from '@/components/shared/AuthModal'
 import { ParticleWave } from '@/components/shared/ParticleWave'
-import { CustomCursor } from '@/components/shared/CustomCursor'
 
 export function Layout() {
   const [authOpen, setAuthOpen] = useState(false)
@@ -13,7 +12,6 @@ export function Layout() {
   return (
     <div className="min-h-screen flex flex-col relative">
       <ParticleWave />
-      <CustomCursor />
       <div className="relative z-10 flex flex-col min-h-screen">
         <Navbar onOpenAuth={() => setAuthOpen(true)} />
         <SideNav />

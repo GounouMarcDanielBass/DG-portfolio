@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { usePosts } from '@/hooks/usePosts'
 import { MoveRight, Heart, MessageCircle } from 'lucide-react'
+import { SectionHeading } from '@/components/shared/SectionHeading'
 
 export function BlogSection({ onOpenPost }: { onOpenPost: (post: Record<string, unknown>) => void }) {
   const { posts, loading, error } = usePosts()
@@ -9,14 +10,7 @@ export function BlogSection({ onOpenPost }: { onOpenPost: (post: Record<string, 
   return (
     <section id="blog" className="py-20 relative z-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-12">
-          <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">News &amp; Articles</p>
-          <h2 className="text-3xl md:text-4xl font-bold">
-            <span className="bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">
-              Latest from Blog
-            </span>
-          </h2>
-        </div>
+        <SectionHeading subtitle="News &amp; Articles" title="Latest from Blog" />
 
         {loading && <div className="flex justify-center"><span className="loader" /></div>}
         {error && <p className="text-center text-red-400">Could not load. Ensure API is running.</p>}

@@ -13,19 +13,15 @@ const technologies = [
   { name: 'AWS', icon: 'amazonwebservices' },
 ]
 
+import { SectionHeading } from '@/components/shared/SectionHeading'
+
 const deviconBase = 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons'
 
 export function TechStack() {
   return (
     <section className="py-20 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 mb-12">
-        <div className="text-center">
-          <h2 className="text-3xl md:text-4xl font-bold">
-            <span className="bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">
-              My Professional Tech Stack &amp; Tools
-            </span>
-          </h2>
-        </div>
+        <SectionHeading subtitle="Tools I Use" title="My Professional Tech Stack &amp; Tools" />
       </div>
 
       <div className="relative">

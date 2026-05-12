@@ -1,3 +1,5 @@
+import { SectionHeading } from '@/components/shared/SectionHeading'
+
 const skills = [
   { name: 'Mobile Development (Flutter & Dart)', level: 95 },
   { name: 'Full-Stack Development (React, Node.js, MySQL)', level: 90 },
@@ -8,14 +10,7 @@ export function About() {
   return (
     <section id="about" className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-12">
-          <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">About Me</p>
-          <h2 className="text-3xl md:text-4xl font-bold">
-            <span className="bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">
-              I develop software that helps people
-            </span>
-          </h2>
-        </div>
+        <SectionHeading subtitle="About Me" title="I develop software that helps people" />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="relative">

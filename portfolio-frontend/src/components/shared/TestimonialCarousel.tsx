@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { SectionHeading } from './SectionHeading'
 
 const testimonials = [
   {
@@ -80,20 +81,20 @@ function TestimonialsColumn(props: { className?: string; testimonials: typeof fi
                   boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.12), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
                   transition: { type: 'spring', stiffness: 400, damping: 17 },
                 }}
-                className="p-6 rounded-3xl border border-neutral-200 dark:border-neutral-800 shadow-lg shadow-black/5 max-w-xs w-full bg-white dark:bg-neutral-900 transition-colors duration-300 cursor-default select-none group"
+                className="p-6 rounded-3xl border border-border shadow-lg max-w-xs w-full bg-card transition-colors duration-300 cursor-default select-none group"
               >
                 <blockquote className="m-0 p-0">
-                  <p className="text-neutral-600 dark:text-neutral-400 leading-relaxed text-sm m-0 transition-colors duration-300">
+                  <p className="text-muted-foreground leading-relaxed text-sm m-0 transition-colors duration-300">
                     {text}
                   </p>
                   <footer className="flex items-center gap-3 mt-4">
                     <img width={36} height={36} src={image} alt={`Avatar of ${name}`}
-                      className="h-9 w-9 rounded-full object-cover ring-2 ring-neutral-100 dark:ring-neutral-800 group-hover:ring-primary/30 transition-all duration-300" />
+                      className="h-9 w-9 rounded-full object-cover ring-2 ring-border group-hover:ring-primary/30 transition-all duration-300" />
                     <div className="flex flex-col">
-                      <cite className="font-semibold not-italic text-sm leading-5 text-neutral-900 dark:text-white transition-colors duration-300">
+                      <cite className="font-semibold not-italic text-sm leading-5 text-card-foreground transition-colors duration-300">
                         {name}
                       </cite>
-                      <span className="text-xs leading-5 text-neutral-500 dark:text-neutral-500 transition-colors duration-300">
+                      <span className="text-xs leading-5 text-muted-foreground transition-colors duration-300">
                         {role}
                       </span>
                     </div>
@@ -112,21 +113,9 @@ export function TestimonialCarousel() {
   return (
     <section className="py-20 overflow-hidden">
       <div className="container px-4 mx-auto">
-        <div className="flex flex-col items-center text-center mb-16">
-          <div className="border border-neutral-300 dark:border-neutral-700 py-1 px-4 rounded-full text-xs font-semibold tracking-wide uppercase text-neutral-600 dark:text-neutral-400 bg-neutral-100/50 dark:bg-neutral-800/50 transition-colors">
-            Testimonials
-          </div>
-          <h2 className="text-3xl md:text-4xl font-bold mt-6">
-            <span className="bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">
-              What people say
-            </span>
-          </h2>
-          <p className="mt-4 text-muted-foreground text-sm max-w-sm">
-            Feedback from people I've worked with across different projects.
-          </p>
-        </div>
+        <SectionHeading subtitle="Testimonials" title="What people say" />
 
-        <div className="flex justify-center gap-6 [mask-image:linear-gradient(to_bottom,transparent,black_10%,black_90%,transparent)] max-h-[600px] overflow-hidden">
+        <div className="flex justify-center gap-6 [mask-image:linear-gradient(to_bottom,transparent,black_10%,black_90%,transparent)] max-h-[600px] overflow-hidden mt-4">
           <TestimonialsColumn testimonials={firstColumn} duration={15} />
           <TestimonialsColumn testimonials={secondColumn} className="hidden md:block" duration={19} />
           <TestimonialsColumn testimonials={thirdColumn} className="hidden lg:block" duration={17} />

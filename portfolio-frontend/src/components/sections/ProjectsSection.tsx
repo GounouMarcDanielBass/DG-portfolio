@@ -3,6 +3,7 @@ import { useProjects } from '@/hooks/useProjects'
 import { Badge } from '@/components/ui/badge'
 import { ArrowRight, ExternalLink, Sparkles } from 'lucide-react'
 import { motion } from 'framer-motion'
+import { SectionHeading } from '@/components/shared/SectionHeading'
 
 export function ProjectsSection({ onOpenProject }: { onOpenProject: (project: Record<string, unknown>) => void }) {
   const { projects, loading, error } = useProjects()
@@ -11,14 +12,7 @@ export function ProjectsSection({ onOpenProject }: { onOpenProject: (project: Re
   return (
     <section id="portfolio" className="py-20 relative z-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-12">
-          <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">Recent Work</p>
-          <h2 className="text-3xl md:text-4xl font-bold">
-            <span className="bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">
-              Showcasing My Projects
-            </span>
-          </h2>
-        </div>
+        <SectionHeading subtitle="Recent Work" title="Showcasing My Projects" />
 
         {loading && <div className="flex justify-center"><span className="loader" /></div>}
         {error && <p className="text-center text-red-400">Could not load. Ensure API is running.</p>}

@@ -24,6 +24,7 @@
   --color-ring: oklch(0.546 0.245 262.881);
   --radius: 0.625rem;
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
 }
 
 :root:not(.dark) {

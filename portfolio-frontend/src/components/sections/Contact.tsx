@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Phone, MapPin, Mail } from 'lucide-react'
+import { SectionHeading } from '@/components/shared/SectionHeading'
 
 export function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', phone: '', message: '' })
@@ -7,24 +8,13 @@ export function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
-    fetch('/assets/mail/contact.php', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(formData as Record<string, string>),
-    }).catch(() => {})
     setSent(true)
   }
 
   return (
     <section id="contact" className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-5xl font-bold">
-            <span className="bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">
-              Let&apos;s Talk
-            </span>
-          </h2>
-        </div>
+        <SectionHeading subtitle="Get in Touch" title="Let's Talk" />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           <div className="space-y-6">

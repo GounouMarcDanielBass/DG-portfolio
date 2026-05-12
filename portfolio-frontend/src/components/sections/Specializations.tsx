@@ -2,6 +2,7 @@ import { useNavigate } from 'react-router-dom'
 import { useSpecializations } from '@/hooks/useSpecializations'
 import { Code, Cpu, Database, Cloud, Globe, Shield, Smartphone, Palette } from 'lucide-react'
 import { useThemeContext } from '@/contexts/ThemeContext'
+import { SectionHeading } from '@/components/shared/SectionHeading'
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   'code': Code, 'cpu': Cpu, 'database': Database, 'cloud': Cloud,
@@ -21,16 +22,9 @@ export function Specializations() {
   const isDark = theme === 'dark'
 
   return (
-    <section id="services" className="py-16 relative z-10">
+    <section id="services" className="py-20 relative z-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-12">
-          <p className="text-sm text-muted-foreground uppercase tracking-wider mb-2">What I Do</p>
-          <h2 className="text-3xl md:text-4xl font-bold">
-            <span className="bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">
-              My Specializations
-            </span>
-          </h2>
-        </div>
+        <SectionHeading subtitle="What I Do" title="My Specializations" />
 
         {loading && <div className="flex justify-center"><span className="loader" /></div>}
         {error && <p className="text-center text-red-400">Could not load. Ensure API is running.</p>}
