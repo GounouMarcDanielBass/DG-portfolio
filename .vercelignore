@@ -1,0 +1,4 @@
+portfolio-api-v2/
+node_modules/
+.env
+.env.local
