@@ -44,7 +44,7 @@ export function Hero() {
           <span>AI</span>
           <motion.span
             className="text-primary font-bold inline-block"
-            whileHover={{ rotate: 180, scale: 1.3, color: '#3b82f6' }}
+            whileHover={{ rotate: 180, scale: 1.3 }}
             transition={{ type: 'spring', stiffness: 200, damping: 10 }}
           >
             x
