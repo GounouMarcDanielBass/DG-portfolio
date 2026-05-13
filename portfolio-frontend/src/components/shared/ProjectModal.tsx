@@ -21,7 +21,7 @@ export function ProjectModal({ open, onClose, project }: ProjectModalProps) {
           <X className="w-4 h-4" />
         </button>
 
-        <div className="aspect-video bg-gradient-to-br from-primary/10 to-blue-500/10">
+        <div className="aspect-video bg-gradient-to-br from-primary/10 to-primary/10">
           {project.image_url && project.image_url !== '#' ? (
             <img src={project.image_url as string} alt={project.title as string} className="w-full h-full object-cover" />
           ) : (

@@ -3,6 +3,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { ThemeToggle } from '@/components/shared/ThemeToggle'
 import { useAuth } from '@/contexts/AuthContext'
 import { Menu, X, House, Briefcase, FileText, Mail } from 'lucide-react'
+import { Logo } from '@/components/shared/Logo'
 
 const navLinks = [
   { href: '/', label: 'Home', icon: House },
@@ -35,17 +36,6 @@ function AnimatedNavLink({ href, icon: Icon, children }: { href: string; icon: R
   )
 }
 
-function DotsLogo() {
-  return (
-    <div className="relative w-5 h-5 flex items-center justify-center">
-      <span className="absolute w-1.5 h-1.5 rounded-full bg-muted-foreground top-0 left-1/2 -translate-x-1/2 opacity-80" />
-      <span className="absolute w-1.5 h-1.5 rounded-full bg-muted-foreground left-0 top-1/2 -translate-y-1/2 opacity-80" />
-      <span className="absolute w-1.5 h-1.5 rounded-full bg-muted-foreground right-0 top-1/2 -translate-y-1/2 opacity-80" />
-      <span className="absolute w-1.5 h-1.5 rounded-full bg-muted-foreground bottom-0 left-1/2 -translate-x-1/2 opacity-80" />
-    </div>
-  )
-}
-
 export function Navbar({ onOpenAuth }: { onOpenAuth: () => void }) {
   const [isOpen, setIsOpen] = useState(false)
   const [headerShape, setHeaderShape] = useState('rounded-full')
@@ -71,18 +61,41 @@ export function Navbar({ onOpenAuth }: { onOpenAuth: () => void }) {
     <header className={`fixed top-6 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center pl-6 pr-6 py-3 backdrop-blur-sm ${headerShape} border border-border bg-background/50 w-[calc(100%-2rem)] sm:w-auto transition-[border-radius] duration-0 ease-in-out`}>
       <div className="flex items-center justify-between w-full gap-x-6 sm:gap-x-8">
         <Link to="/" className="flex items-center">
-          <DotsLogo />
+          <Logo className="size-7 sm:size-8" />
         </Link>
 
-        <nav className="hidden sm:flex items-center space-x-4 sm:space-x-6 text-sm">
+        <nav className="flex items-center gap-3 sm:gap-6 text-xs sm:text-sm">
+          {/* Desktop animated nav links */}
           {navLinks.map(link => (
-            <AnimatedNavLink key={link.href} href={link.href} icon={link.icon}>
-              {link.label}
-            </AnimatedNavLink>
+            <div key={link.href} className="hidden sm:block">
+              <AnimatedNavLink href={link.href} icon={link.icon}>
+                {link.label}
+              </AnimatedNavLink>
+            </div>
           ))}
           {isAdmin && (
-            <AnimatedNavLink href="/admin" icon={Briefcase}>Admin</AnimatedNavLink>
+            <div className="hidden sm:block">
+              <AnimatedNavLink href="/admin" icon={Briefcase}>Admin</AnimatedNavLink>
+            </div>
           )}
+
+          {/* Mobile inline nav links with icons */}
+          {navLinks.map(link => {
+            const mobileContent = (
+              <span className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-foreground transition-colors">
+                <link.icon className="w-3 h-3" />{link.label}
+              </span>
+            )
+            return (
+              <div key={`m-${link.href}`} className="sm:hidden">
+                {link.href.startsWith('#') ? (
+                  <a href={link.href}>{mobileContent}</a>
+                ) : (
+                  <Link to={link.href}>{mobileContent}</Link>
+                )}
+              </div>
+            )
+          })}
         </nav>
 
         <div className="hidden sm:flex items-center gap-2 sm:gap-3">
@@ -117,26 +130,13 @@ export function Navbar({ onOpenAuth }: { onOpenAuth: () => void }) {
           )}
         </div>
 
-        <button className="sm:hidden flex items-center justify-center w-8 h-8 text-muted-foreground focus:outline-none cursor-pointer" onClick={() => setIsOpen(!isOpen)}>
-          {isOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+        <button className="sm:hidden flex items-center justify-center w-6 h-6 text-muted-foreground focus:outline-none cursor-pointer" onClick={() => setIsOpen(!isOpen)}>
+          {isOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
         </button>
       </div>
 
       <div className={`sm:hidden flex flex-col items-center w-full transition-all ease-in-out duration-300 overflow-hidden ${isOpen ? 'max-h-[1000px] opacity-100 pt-4' : 'max-h-0 opacity-0 pt-0 pointer-events-none'}`}>
         <nav className="flex flex-col items-center space-y-4 text-base w-full">
-          {navLinks.map(link => (
-            link.href.startsWith('#') ? (
-              <a key={link.href} href={link.href} onClick={() => setIsOpen(false)}
-                className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors w-full text-center justify-center">
-                <link.icon className="w-4 h-4" />{link.label}
-              </a>
-            ) : (
-              <Link key={link.href} to={link.href} onClick={() => setIsOpen(false)}
-                className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors w-full text-center justify-center">
-                <link.icon className="w-4 h-4" />{link.label}
-              </Link>
-            )
-          ))}
           {isAdmin && (
             <Link to="/admin" onClick={() => setIsOpen(false)}
               className="text-muted-foreground hover:text-foreground transition-colors w-full text-center">

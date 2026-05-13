@@ -129,9 +129,13 @@ app.put('/api/projects/:id', async (req, res) => {
 // ==========================================
 app.get('/api/posts', async (req, res) => {
     try {
-        const { data, error } = await supabase.from('posts').select('*').order('created_at', { ascending: false });
+        const { data, error } = await supabase.from('posts').select('*, comments(count)').order('created_at', { ascending: false });
         if (error) throw error;
-        res.json(data);
+        const enriched = data.map(post => ({
+            ...post,
+            comments_count: post.comments?.[0]?.count || 0
+        }));
+        res.json(enriched);
     } catch (error) {
         res.status(500).json({ error: error.message });
     }
@@ -140,9 +144,9 @@ app.get('/api/posts', async (req, res) => {
 app.get('/api/posts/:slug', async (req, res) => {
     try {
         const { slug } = req.params;
-        const { data, error } = await supabase.from('posts').select('*').eq('slug', slug).single();
+        const { data, error } = await supabase.from('posts').select('*, comments(count)').eq('slug', slug).single();
         if (error) throw error;
-        res.json(data);
+        res.json({ ...data, comments_count: data.comments?.[0]?.count || 0 });
     } catch (error) {
         res.status(404).json({ error: 'Post not found' });
     }

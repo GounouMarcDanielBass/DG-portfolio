@@ -90,7 +90,7 @@ export default function Admin() {
 
       <div className="flex-1 p-6">
         <div className="flex items-center justify-between mb-6">
-          <h2 className="text-2xl font-bold font-serif tracking-tight text-foreground capitalize">{tab}</h2>
+          <h2 className="text-2xl font-bold text-foreground capitalize">{tab}</h2>
           <button
             onClick={() => { setEditing(null); setModalOpen(true) }}
             className="flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-primary-foreground text-sm hover:opacity-90 transition-opacity cursor-pointer"

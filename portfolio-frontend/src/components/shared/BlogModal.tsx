@@ -35,7 +35,7 @@ export function BlogModal({ open, onClose, post }: BlogModalProps) {
           <X className="w-4 h-4" />
         </button>
 
-        <div className="aspect-video bg-gradient-to-br from-primary/10 to-blue-500/10">
+        <div className="aspect-video bg-gradient-to-br from-primary/10 to-primary/10">
           {post.image_url && post.image_url !== '#' ? (
             <img src={post.image_url as string} alt={post.title as string} className="w-full h-full object-cover" />
           ) : (

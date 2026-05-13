@@ -66,7 +66,7 @@ export default function Settings() {
   return (
     <div className="py-12">
       <div className="max-w-2xl mx-auto px-4 sm:px-6">
-        <h1 className="text-3xl font-bold font-serif tracking-tight text-foreground mb-8">Settings</h1>
+        <h1 className="text-3xl font-bold text-foreground mb-8">Settings</h1>
 
         {message && (
           <p className={`text-sm mb-4 ${message.includes('success') ? 'text-green-400' : 'text-red-400'}`}>{message}</p>

@@ -93,8 +93,8 @@
 .loader {
   width: 48px;
   height: 48px;
-  border: 5px solid #a1a1aa;
-  border-bottom-color: #3b82f6;
+  border: 5px solid var(--muted-foreground);
+  border-bottom-color: var(--primary);
   border-radius: 50%;
   display: inline-block;
   box-sizing: border-box;

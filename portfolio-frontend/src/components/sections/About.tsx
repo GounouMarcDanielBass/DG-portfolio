@@ -9,7 +9,7 @@ export function About() {
     <section id="about" className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-12">
-          <p className="font-mono text-xs text-muted-foreground/50 tracking-wider mb-3 transition-all duration-300 hover:text-primary hover:drop-shadow-[0_0_6px_var(--primary)] cursor-default">
+          <p className="font-mono text-sm text-muted-foreground/50 tracking-wider mb-3 transition-all duration-300 hover:text-primary hover:drop-shadow-[0_0_6px_var(--primary)] cursor-default">
             {'//'} about_me
           </p>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
@@ -22,9 +22,11 @@ export function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <div className="relative">
             <div className="aspect-[4/5] rounded-2xl overflow-hidden border border-border bg-card">
-              <div className="w-full h-full bg-gradient-to-br from-primary/10 to-primary/10 flex items-center justify-center text-muted-foreground">
-                <span className="text-sm">Image placeholder</span>
-              </div>
+              <img
+                src="/prof1.png"
+                alt="Gounou Marc Daniel"
+                className="w-full h-full object-cover object-top"
+              />
             </div>
             <div className="absolute -bottom-4 -right-4 px-4 py-2 rounded-xl border border-border bg-card shadow-lg">
               <p className="text-2xl font-bold font-display text-primary">4+</p>
@@ -47,11 +49,10 @@ export function About() {
             <p className="text-muted-foreground leading-relaxed text-base">
               What drives me? Clean code that ships. Interfaces that feel intuitive.
               And technology that serves people who actually need it &mdash; not just those who can afford it.
-              I&apos;m currently pursuing a Master&apos;s in Artificial Intelligence to deepen that mission.
             </p>
 
             <p className="text-muted-foreground leading-relaxed text-base">
-              When I&apos;m not training models or debugging state, I&apos;m making music as a professional musician.
+              When I&apos;m not training models or debugging state, I&apos;m pursuing other interests like music.
               I believe creativity and logic are the same thing &mdash; just in different languages.
             </p>
 

@@ -36,7 +36,7 @@ export default function ProjectsArchive() {
   }
 
   return (
-    <div className="py-20">
+    <div className="py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="mb-8">
           <div className="flex items-center gap-2 text-sm text-muted-foreground mb-2">
@@ -45,7 +45,7 @@ export default function ProjectsArchive() {
             <span className="text-foreground">Portfolio</span>
           </div>
           <div className="flex items-center gap-4">
-            <h1 className="text-3xl md:text-4xl font-bold font-serif tracking-tight bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">Project Archive</h1>
+            <h1 className="text-3xl md:text-4xl font-bold text-foreground">Project Archive</h1>
             <Badge className="text-sm">{filtered.length} Projects</Badge>
           </div>
         </div>
@@ -87,13 +87,13 @@ export default function ProjectsArchive() {
                         <img src={project.image_url} alt={project.title}
                           className="h-full w-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-110" />
                       ) : (
-                        <div className="h-full w-full bg-gradient-to-br from-primary/10 to-blue-500/10 flex items-center justify-center text-muted-foreground text-sm">No image</div>
+                        <div className="h-full w-full bg-gradient-to-br from-primary/10 to-primary/10 flex items-center justify-center text-muted-foreground text-sm">No image</div>
                       )}
                       <div className="absolute inset-0 bg-background/60 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                         <div className="flex gap-3">
-                          <span className="bg-white/90 text-gray-900 px-3 py-1.5 rounded-lg font-medium shadow-lg text-sm">View Details</span>
+                          <span className="bg-background/90 text-foreground px-3 py-1.5 rounded-lg font-medium shadow-lg text-sm">View Details</span>
                           {project.project_url && project.project_url !== '#' && (
-                            <span className="bg-blue-600 text-white px-3 py-1.5 rounded-lg font-medium shadow-lg text-sm flex items-center gap-1.5">
+                            <span className="bg-primary/90 text-primary-foreground px-3 py-1.5 rounded-lg font-medium shadow-lg text-sm flex items-center gap-1.5">
                               <ExternalLink className="w-3.5 h-3.5" /> Live
                             </span>
                           )}

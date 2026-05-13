@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Phone, MapPin, Mail } from 'lucide-react'
+import { ContactAnimation } from '@/components/shared/ContactAnimation'
 
 export function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', phone: '', message: '' })
@@ -19,7 +20,7 @@ export function Contact() {
     <section id="contact" className="py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="text-center mb-12">
-          <p className="font-mono text-xs text-muted-foreground/50 tracking-wider mb-3 transition-all duration-300 hover:text-primary hover:drop-shadow-[0_0_6px_var(--primary)] cursor-default">
+          <p className="font-mono text-sm text-muted-foreground/50 tracking-wider mb-3 transition-all duration-300 hover:text-primary hover:drop-shadow-[0_0_6px_var(--primary)] cursor-default">
             {'//'} get_in_touch
           </p>
           <h2 className="font-display text-3xl md:text-4xl font-bold">
@@ -59,11 +60,7 @@ export function Contact() {
               </div>
             </div>
 
-            <div className="h-[200px] rounded-xl border border-border bg-card overflow-hidden">
-              <div className="w-full h-full bg-gradient-to-br from-primary/5 via-transparent to-primary/5 flex items-center justify-center text-muted-foreground text-sm">
-                3D ambient scene placeholder
-              </div>
-            </div>
+            <ContactAnimation />
           </div>
 
           <div>

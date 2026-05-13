@@ -1,11 +1,12 @@
 import { HeroGlowEffect } from '@/components/shared/HeroGlowEffect'
 import { SplineScene } from '@/components/shared/SplineScene'
+import { Spotlight } from '@/components/shared/Spotlight'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 
 export function Hero() {
   return (
-    <section id="home" className="relative z-0 flex min-h-screen w-full flex-col items-center justify-center overflow-hidden bg-background">
+    <section id="home" className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden bg-background">
       <HeroGlowEffect />
 
       {/* Spline 3D as full background */}
