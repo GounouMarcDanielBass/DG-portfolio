@@ -3,7 +3,6 @@ import { useProjects } from '@/hooks/useProjects'
 import { Badge } from '@/components/ui/badge'
 import { ArrowRight, ExternalLink, Sparkles } from 'lucide-react'
 import { motion } from 'framer-motion'
-import { SectionHeading } from '@/components/shared/SectionHeading'
 
 export function ProjectsSection({ onOpenProject }: { onOpenProject: (project: Record<string, unknown>) => void }) {
   const { projects, loading, error } = useProjects()
@@ -12,7 +11,16 @@ export function ProjectsSection({ onOpenProject }: { onOpenProject: (project: Re
   return (
     <section id="portfolio" className="py-20 relative z-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
-        <SectionHeading subtitle="Recent Work" title="Showcasing My Projects" />
+        <div className="text-center mb-12">
+          <p className="font-mono text-xs text-muted-foreground/50 tracking-wider mb-3 transition-all duration-300 hover:text-primary hover:drop-shadow-[0_0_6px_var(--primary)] cursor-default">
+            ls ./projects
+          </p>
+          <h2 className="font-display text-3xl md:text-4xl font-bold">
+            <span className="bg-gradient-to-r from-primary to-blue-400 bg-clip-text text-transparent">
+              Featured Work
+            </span>
+          </h2>
+        </div>
 
         {loading && <div className="flex justify-center"><span className="loader" /></div>}
         {error && <p className="text-center text-red-400">Could not load. Ensure API is running.</p>}
@@ -34,7 +42,7 @@ export function ProjectsSection({ onOpenProject }: { onOpenProject: (project: Re
                     <img src={project.image_url} alt={project.title}
                       className="h-full w-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-110" />
                   ) : (
-                    <div className="h-full w-full bg-gradient-to-br from-primary/10 to-blue-500/10 flex items-center justify-center text-muted-foreground text-sm">
+                    <div className="h-full w-full bg-gradient-to-br from-primary/10 to-primary/10 flex items-center justify-center text-muted-foreground text-sm">
                       No image
                     </div>
                   )}
@@ -48,7 +56,7 @@ export function ProjectsSection({ onOpenProject }: { onOpenProject: (project: Re
                       <motion.span
                         initial={{ y: -20, opacity: 0 }}
                         whileInView={{ y: 0, opacity: 1 }}
-                        className="bg-white/90 text-gray-900 px-3 py-1.5 rounded-lg font-medium shadow-lg cursor-pointer text-sm"
+                        className="bg-background/90 text-foreground px-3 py-1.5 rounded-lg font-medium shadow-lg cursor-pointer text-sm"
                         onClick={(e) => { e.stopPropagation(); onOpenProject(project as unknown as Record<string, unknown>) }}
                       >
                         View Details
@@ -60,7 +68,7 @@ export function ProjectsSection({ onOpenProject }: { onOpenProject: (project: Re
                           href={project.project_url as string}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="bg-blue-600 text-white px-3 py-1.5 rounded-lg font-medium shadow-lg text-sm flex items-center gap-1.5"
+                          className="bg-primary/90 text-primary-foreground px-3 py-1.5 rounded-lg font-medium shadow-lg text-sm flex items-center gap-1.5"
                           onClick={(e) => e.stopPropagation()}
                         >
                           <ExternalLink className="w-3.5 h-3.5" /> Live
