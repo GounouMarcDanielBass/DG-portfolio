@@ -1,5 +1,4 @@
 {
-  "buildCommand": "cd portfolio-frontend && npm run build",
-  "outputDirectory": "portfolio-frontend/dist",
+  "rootDirectory": "portfolio-frontend",
   "framework": "vite"
 }
