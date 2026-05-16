@@ -644,8 +644,3 @@ When rebuilding with a new template, ensure these files/assets are preserved or 
 9. **Comments** require authentication. The comment form is hidden behind an auth gate showing "Login to post a comment."
 
 10. **The contact form** submits to `assets/mail/contact.php` which may not be functional. Consider replacing with a service like EmailJS, Formspree, or a custom API endpoint.
-
-
-NB : avant de commencer, tu vas run le projet d'abord et me donner le lien, avant de commencer a modifier, pour que je vois les modifications en temps réel
-
-en fait cest le meme fontend mais en version initiale... tu vas garder les icones, images (que je vais changer par les miennes après)... breffff tu vas juste effectuer une mise à jour des textes, et rendre le site dynamique en fonction du backend présent, mais l'aspect du site me paraît déjà pro et m'arrange.

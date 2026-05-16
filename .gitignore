@@ -25,6 +25,9 @@ legacy/
 *.swp
 *.swo
 
+# Build output
+dist/
+
 # OS files
 .DS_Store
 Thumbs.db
