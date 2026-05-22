@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { X, Heart, MessageCircle } from 'lucide-react'
-import { useAuth } from '@/contexts/AuthContext'
-import { useComments } from '@/hooks/useComments'
+import { useAuth } from '../../contexts/AuthContext'
+import { useComments } from '../../hooks/useComments'
 
 interface BlogModalProps {
   open: boolean

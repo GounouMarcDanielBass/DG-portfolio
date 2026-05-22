@@ -1,5 +1,5 @@
 import { useCallback, useRef, useState } from 'react'
-import { useThemeContext } from '@/contexts/ThemeContext'
+import { useThemeContext } from '../../contexts/ThemeContext'
 
 type CurtainPhase = 'idle' | 'falling' | 'rising'
 

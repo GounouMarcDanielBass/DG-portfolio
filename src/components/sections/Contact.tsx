@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Phone, MapPin, Mail } from 'lucide-react'
-import { ContactAnimation } from '@/components/shared/ContactAnimation'
+import { ContactAnimation } from '../../components/shared/ContactAnimation'
 
 export function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', phone: '', message: '' })

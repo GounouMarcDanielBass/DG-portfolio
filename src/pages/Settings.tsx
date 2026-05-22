@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import { useAuth } from '@/contexts/AuthContext'
-import { useProfile } from '@/hooks/useProfile'
-import { supabase } from '@/lib/supabase'
+import { useAuth } from '../contexts/AuthContext'
+import { useProfile } from '../hooks/useProfile'
+import { supabase } from '../lib/supabase'
 
 export default function Settings() {
   const { user } = useAuth()

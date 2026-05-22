@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { useSpecializations } from '@/hooks/useSpecializations'
+import { useSpecializations } from '../../hooks/useSpecializations'
 import { motion } from 'framer-motion'
 import {
   Code, Cpu, Database, Cloud, Globe, Shield, Smartphone, Palette,

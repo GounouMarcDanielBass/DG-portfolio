@@ -1,4 +1,4 @@
-import { TestimonialCarousel } from '@/components/shared/TestimonialCarousel'
+import { TestimonialCarousel } from '../../components/shared/TestimonialCarousel'
 
 export function Testimonials() {
   return <TestimonialCarousel />

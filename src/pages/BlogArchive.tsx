@@ -1,9 +1,9 @@
 import { useState, useMemo } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { usePosts } from '@/hooks/usePosts'
-import { useSpecializations } from '@/hooks/useSpecializations'
-import { BlogModal } from '@/components/shared/BlogModal'
-import { Badge } from '@/components/ui/badge'
+import { usePosts } from '../hooks/usePosts'
+import { useSpecializations } from '../hooks/useSpecializations'
+import { BlogModal } from '../components/shared/BlogModal'
+import { Badge } from '../components/ui/badge'
 import { Heart, Home, MessageCircle, MoveRight } from 'lucide-react'
 
 const ITEMS_PER_PAGE = 6

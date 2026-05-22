@@ -1,9 +1,9 @@
 import { useState, useMemo } from 'react'
 import { useSearchParams } from 'react-router-dom'
-import { useProjects } from '@/hooks/useProjects'
-import { useSpecializations } from '@/hooks/useSpecializations'
-import { ProjectModal } from '@/components/shared/ProjectModal'
-import { Badge } from '@/components/ui/badge'
+import { useProjects } from '../hooks/useProjects'
+import { useSpecializations } from '../hooks/useSpecializations'
+import { ProjectModal } from '../components/shared/ProjectModal'
+import { Badge } from '../components/ui/badge'
 import { Home, ArrowRight, ExternalLink } from 'lucide-react'
 import { motion } from 'framer-motion'
 

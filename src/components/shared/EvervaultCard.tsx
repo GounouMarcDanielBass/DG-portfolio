@@ -1,6 +1,6 @@
 import { useMotionValue, useMotionTemplate, motion } from 'framer-motion'
 import { useState, useEffect } from 'react'
-import { cn } from '@/lib/utils'
+import { cn } from '../../lib/utils'
 
 function generateRandomString(length: number) {
   const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789'

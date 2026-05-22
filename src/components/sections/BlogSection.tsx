@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { usePosts } from '@/hooks/usePosts'
+import { usePosts } from '../../hooks/usePosts'
 import { MoveRight, Heart, MessageCircle } from 'lucide-react'
 
 export function BlogSection({ onOpenPost }: { onOpenPost: (post: Record<string, unknown>) => void }) {

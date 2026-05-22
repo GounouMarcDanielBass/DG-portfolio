@@ -1,14 +1,14 @@
 import { lazy, Suspense } from 'react'
 import { Routes, Route } from 'react-router-dom'
-import { Layout } from '@/components/layout/Layout'
-import { ProtectedRoute } from '@/components/shared/ProtectedRoute'
-import { AdminRoute } from '@/components/shared/AdminRoute'
+import { Layout } from './components/layout/Layout'
+import { ProtectedRoute } from './components/shared/ProtectedRoute'
+import { AdminRoute } from './components/shared/AdminRoute'
 
-const Home = lazy(() => import('@/pages/Home'))
-const ProjectsArchive = lazy(() => import('@/pages/ProjectsArchive'))
-const BlogArchive = lazy(() => import('@/pages/BlogArchive'))
-const Admin = lazy(() => import('@/pages/Admin'))
-const Settings = lazy(() => import('@/pages/Settings'))
+const Home = lazy(() => import('./pages/Home'))
+const ProjectsArchive = lazy(() => import('./pages/ProjectsArchive'))
+const BlogArchive = lazy(() => import('./pages/BlogArchive'))
+const Admin = lazy(() => import('./pages/Admin'))
+const Settings = lazy(() => import('./pages/Settings'))
 
 function PageLoader() {
   return (

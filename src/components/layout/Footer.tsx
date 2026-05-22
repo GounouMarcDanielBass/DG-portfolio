@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from 'framer-motion'
-import { Logo } from '@/components/shared/Logo'
+import { Logo } from '../../components/shared/Logo'
 
 const footerLinks = [
   {

@@ -1,6 +1,6 @@
-import { HeroGlowEffect } from '@/components/shared/HeroGlowEffect'
-import { SplineScene } from '@/components/shared/SplineScene'
-import { Spotlight } from '@/components/shared/Spotlight'
+import { HeroGlowEffect } from '../../components/shared/HeroGlowEffect'
+import { SplineScene } from '../../components/shared/SplineScene'
+import { Spotlight } from '../../components/shared/Spotlight'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 

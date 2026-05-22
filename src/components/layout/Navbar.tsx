@@ -1,9 +1,9 @@
 import { useState, useRef, useEffect } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { ThemeToggle } from '@/components/shared/ThemeToggle'
-import { useAuth } from '@/contexts/AuthContext'
+import { ThemeToggle } from '../../components/shared/ThemeToggle'
+import { useAuth } from '../../contexts/AuthContext'
 import { Menu, X, House, Briefcase, FileText, Mail } from 'lucide-react'
-import { Logo } from '@/components/shared/Logo'
+import { Logo } from '../../components/shared/Logo'
 
 const navLinks = [
   { href: '/', label: 'Home', icon: House },

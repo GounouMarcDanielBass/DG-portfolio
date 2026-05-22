@@ -3,8 +3,8 @@ import { Outlet } from 'react-router-dom'
 import { Navbar } from './Navbar'
 import { SideNav } from './SideNav'
 import { Footer } from './Footer'
-import { AuthModal } from '@/components/shared/AuthModal'
-import { ParticleWave } from '@/components/shared/ParticleWave'
+import { AuthModal } from '../../components/shared/AuthModal'
+import { ParticleWave } from '../../components/shared/ParticleWave'
 
 export function Layout() {
   const [authOpen, setAuthOpen] = useState(false)
