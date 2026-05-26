@@ -134,5 +134,19 @@ export const api = {
     })
     if (!res.ok) throw new Error('Failed to update profile')
     return res.json()
-  }
+  },
+
+  // Contact form
+  sendContactMessage: async (data: { name: string; email: string; phone: string; message: string }) => {
+    const res = await fetch(`${API_BASE}/contact`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data),
+    })
+    if (!res.ok) {
+      const body = await res.json().catch(() => ({}))
+      throw new Error(body.error || 'Failed to send message')
+    }
+    return res.json()
+  },
 }

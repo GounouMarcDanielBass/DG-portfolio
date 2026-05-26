@@ -1,19 +1,35 @@
-import { useState } from 'react'
-import { Phone, MapPin, Mail } from 'lucide-react'
+import { useState, type FormEvent } from 'react'
+import { Phone, MapPin, Mail, Send, AlertCircle } from 'lucide-react'
+import { api } from '../../lib/api'
 import { ContactAnimation } from '../../components/shared/ContactAnimation'
+
+type FormState = 'idle' | 'loading' | 'success' | 'error'
 
 export function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', phone: '', message: '' })
-  const [sent, setSent] = useState(false)
+  const [company, setCompany] = useState('')
+  const [formState, setFormState] = useState<FormState>('idle')
+  const [errorMsg, setErrorMsg] = useState('')
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault()
-    fetch('/assets/mail/contact.php', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams(formData as Record<string, string>),
-    }).catch(() => {})
-    setSent(true)
+    setFormState('loading')
+    setErrorMsg('')
+
+    try {
+      await api.sendContactMessage(formData)
+      setFormState('success')
+    } catch (err: unknown) {
+      setErrorMsg(err instanceof Error ? err.message : 'Something went wrong. Please try again.')
+      setFormState('error')
+    }
+  }
+
+  const handleReset = () => {
+    setFormData({ name: '', email: '', phone: '', message: '' })
+    setCompany('')
+    setFormState('idle')
+    setErrorMsg('')
   }
 
   return (
@@ -64,13 +80,29 @@ export function Contact() {
           </div>
 
           <div>
-            {sent ? (
+            {formState === 'success' ? (
               <div className="p-8 rounded-xl border border-border bg-card text-center">
                 <p className="text-lg text-primary font-medium">Message sent!</p>
                 <p className="text-sm text-muted-foreground mt-2">I&apos;ll get back to you soon.</p>
+                <button
+                  onClick={handleReset}
+                  className="mt-4 text-sm text-muted-foreground hover:text-primary underline underline-offset-4 cursor-pointer"
+                >
+                  Send another message
+                </button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-4">
+              <form onSubmit={handleSubmit} className="space-y-4" noValidate>
+                <div className="hidden" aria-hidden="true">
+                  <input
+                    type="text"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    value={company}
+                    onChange={e => setCompany(e.target.value)}
+                  />
+                </div>
+
                 <div className="grid grid-cols-2 gap-4">
                   <div>
                     <input
@@ -78,6 +110,7 @@ export function Contact() {
                       placeholder="Name"
                       value={formData.name}
                       onChange={e => setFormData(prev => ({ ...prev, name: e.target.value }))}
+                      maxLength={100}
                       className="w-full px-4 py-3 rounded-lg bg-secondary border border-input text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-ring"
                     />
                   </div>
@@ -103,15 +136,33 @@ export function Contact() {
                   required
                   placeholder="Message *"
                   rows={5}
+                  maxLength={5000}
                   value={formData.message}
                   onChange={e => setFormData(prev => ({ ...prev, message: e.target.value }))}
                   className="w-full px-4 py-3 rounded-lg bg-secondary border border-input text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-ring resize-none"
                 />
+                {formState === 'error' && (
+                  <div className="flex items-center gap-2 text-red-400 text-sm">
+                    <AlertCircle className="w-4 h-4 shrink-0" />
+                    <span>{errorMsg}</span>
+                  </div>
+                )}
                 <button
                   type="submit"
-                  className="w-full py-3 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity cursor-pointer"
+                  disabled={formState === 'loading'}
+                  className="w-full py-3 rounded-full bg-primary text-primary-foreground font-medium hover:opacity-90 transition-opacity cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed flex items-center justify-center gap-2"
                 >
-                  Get in Touch
+                  {formState === 'loading' ? (
+                    <>
+                      <span className="inline-block w-4 h-4 border-2 border-primary-foreground/30 border-t-primary-foreground rounded-full animate-spin" />
+                      Sending...
+                    </>
+                  ) : (
+                    <>
+                      <Send className="w-4 h-4" />
+                      Get in Touch
+                    </>
+                  )}
                 </button>
               </form>
             )}

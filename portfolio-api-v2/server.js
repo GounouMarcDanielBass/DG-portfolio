@@ -19,6 +19,100 @@ const supabase = createClient(supabaseUrl, supabaseKey);
 // Multer Setup (Memory Storage for forwarding to Supabase)
 const upload = multer({ storage: multer.memoryStorage() });
 
+// ==========================================
+// 0. CONTACT EMAIL
+// ==========================================
+const nodemailer = require('nodemailer');
+
+const transporter = nodemailer.createTransport({
+  service: 'gmail',
+  auth: {
+    user: process.env.GMAIL_USER,
+    pass: process.env.GMAIL_APP_PASSWORD,
+  },
+});
+
+// Rate limit: 5 submissions per hour per IP
+const contactHits = new Map();
+const RATE_LIMIT_WINDOW_MS = 60 * 60 * 1000;
+const RATE_LIMIT_MAX = 5;
+
+function rateLimit(req, res, next) {
+  const ip = req.headers['x-forwarded-for']?.split(',')[0]?.trim()
+    || req.socket.remoteAddress;
+  const now = Date.now();
+  const windowStart = now - RATE_LIMIT_WINDOW_MS;
+  const timestamps = (contactHits.get(ip) || []).filter(t => t > windowStart);
+
+  if (timestamps.length >= RATE_LIMIT_MAX) {
+    return res.status(429).json({ error: 'Too many requests. Try again later.' });
+  }
+
+  timestamps.push(now);
+  contactHits.set(ip, timestamps);
+  next();
+}
+
+function sanitize(str) {
+  return (str || '').replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g, '').trim();
+}
+
+app.post('/api/contact', rateLimit, async (req, res) => {
+  try {
+    let { name, email, phone, message, company } = req.body;
+
+    // Honeypot: bots fill this hidden field
+    if (company) {
+      return res.json({ ok: true });
+    }
+
+    name = sanitize(name);
+    email = sanitize(email);
+    phone = sanitize(phone);
+    message = sanitize(message);
+
+    // Validation
+    const errors = [];
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) errors.push('Valid email is required.');
+    if (!message || message.length < 10) errors.push('Message must be at least 10 characters.');
+    if (message && message.length > 5000) errors.push('Message is too long.');
+    if (name && name.length > 100) errors.push('Name is too long.');
+    if (errors.length) {
+      return res.status(400).json({ error: errors.join(' ') });
+    }
+
+    const toEmail = process.env.ADMIN_EMAIL || 'marcdanielbassgounou@gmail.com';
+
+    await transporter.sendMail({
+      from: `"Portfolio Form" <${process.env.GMAIL_USER}>`,
+      to: toEmail,
+      replyTo: email,
+      subject: name ? `Portfolio message from ${name}` : 'Portfolio message',
+      text: [
+        `From: ${name || 'Anonymous'}`,
+        `Email: ${email}`,
+        phone ? `Phone: ${phone}` : '',
+        '',
+        '—',
+        message,
+      ].filter(Boolean).join('\n'),
+      html: [
+        '<h2>New portfolio message</h2>',
+        `<p><strong>From:</strong> ${name ? name.replace(/</g, '&lt;') : 'Anonymous'}</p>`,
+        `<p><strong>Email:</strong> <a href="mailto:${email}">${email.replace(/</g, '&lt;')}</a></p>`,
+        phone ? `<p><strong>Phone:</strong> ${phone.replace(/</g, '&lt;')}</p>` : '',
+        '<hr/>',
+        `<p>${message.replace(/</g, '&lt;').replace(/\n/g, '<br/>')}</p>`,
+      ].filter(Boolean).join('\n'),
+    });
+
+    res.json({ ok: true });
+  } catch (error) {
+    console.error('[Contact] Error:', error.message);
+    res.status(500).json({ error: 'Failed to send message.' });
+  }
+});
+
 // Basic Health Check
 app.get('/', (req, res) => res.send('Portfolio API v2 is running...'));
 
