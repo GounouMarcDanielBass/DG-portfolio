@@ -17,7 +17,7 @@ export function Contact() {
     setErrorMsg('')
 
     try {
-      await api.sendContactMessage(formData)
+      await api.sendContactMessage({ ...formData, company })
       setFormState('success')
     } catch (err: unknown) {
       setErrorMsg(err instanceof Error ? err.message : 'Something went wrong. Please try again.')

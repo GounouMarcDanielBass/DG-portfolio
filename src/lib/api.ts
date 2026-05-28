@@ -137,7 +137,7 @@ export const api = {
   },
 
   // Contact form
-  sendContactMessage: async (data: { name: string; email: string; phone: string; message: string }) => {
+  sendContactMessage: async (data: { name: string; email: string; phone: string; message: string; company?: string }) => {
     const res = await fetch(`${API_BASE}/contact`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
